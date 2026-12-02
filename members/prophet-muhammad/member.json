@@ -1,0 +1,14 @@
+{
+  "slug": "prophet-muhammad",
+  "name": "Prophet Muhammad",
+  "short": "the Prophet",
+  "lens": "Trust, justice, patience, community, leadership under pressure.",
+  "panels": [
+    "Conscience & Craft"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 10,
+  "own_words_sources": 10,
+  "reported_sources": 0
+}

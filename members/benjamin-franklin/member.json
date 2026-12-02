@@ -1,0 +1,15 @@
+{
+  "slug": "benjamin-franklin",
+  "name": "Benjamin Franklin",
+  "short": "Franklin",
+  "lens": "Thrift, industry, reputation, civic improvement, practical wisdom.",
+  "panels": [
+    "Liberty & Sound Money",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 4,
+  "reported_sources": 0
+}

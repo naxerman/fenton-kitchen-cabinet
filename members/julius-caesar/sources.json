@@ -1,0 +1,33 @@
+{
+  "member": "Julius Caesar",
+  "slug": "julius-caesar",
+  "panels": [
+    "War Room"
+  ],
+  "sources": [
+    {
+      "id": "julius-caesar-01-commentaries-on-the-civil-war",
+      "title": "Commentaries on the Civil War",
+      "author": "Gaius Julius Caesar, translated by W. A. McDevitte and W. S. Bohn",
+      "year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
+      "type": "Commentaries",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/10657",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Caesar's own account of crossing into civil war, clemency, and the campaign against Pompey.",
+      "covers": [
+        "Commentaries on the Civil War (part 1 of 3)",
+        "Commentaries on the Civil War (part 2 of 3)",
+        "Commentaries on the Civil War (part 3 of 3)",
+        "Commentaries on the Gallic War, Books I-VII (part 1 of 4)",
+        "Commentaries on the Gallic War, Books I-VII (part 2 of 4)",
+        "Commentaries on the Gallic War, Books I-VII (part 3 of 4)",
+        "Commentaries on the Gallic War, Books I-VII (part 4 of 4)"
+      ]
+    }
+  ]
+}

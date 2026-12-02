@@ -1,0 +1,93 @@
+{
+  "member": "Benjamin Franklin",
+  "slug": "benjamin-franklin",
+  "panels": [
+    "Liberty & Sound Money",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "id": "benjamin-franklin-01-complete-works-in-philosophy-politics-and-morals",
+      "title": "Complete Works in Philosophy, Politics and Morals",
+      "author": "Benjamin Franklin",
+      "year": "1706-1790 (ed. 1806)",
+      "type": "Collected essays and letters",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/48136",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Franklin's essays, letters and papers on commerce, money, politics, science and morals.",
+      "covers": [
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 1 of 6)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 2 of 6)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 3 of 6)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 4 of 6)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 5 of 6)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 1 (part 6 of 6)"
+      ]
+    },
+    {
+      "id": "benjamin-franklin-02-complete-works-in-philosophy-politics-and-morals",
+      "title": "Complete Works in Philosophy, Politics and Morals",
+      "author": "Benjamin Franklin",
+      "year": "1706-1790 (ed. 1806)",
+      "type": "Collected essays and letters",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/48137",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Franklin's essays, letters and papers on commerce, money, politics, science and morals.",
+      "covers": [
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 1 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 2 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 3 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 4 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 5 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 6 of 7)",
+        "Complete Works in Philosophy, Politics and Morals, Vol. 2 (part 7 of 7)"
+      ]
+    },
+    {
+      "id": "benjamin-franklin-03-the-way-to-wealth-father-abraham-s-speech-from-p",
+      "title": "The Way to Wealth (Father Abraham's Speech, from Poor Richard Improved)",
+      "author": "Benjamin Franklin (as Richard Saunders)",
+      "year": "1758",
+      "type": "Essay (Poor Richard)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/43855",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "Franklin's compilation of Poor Richard's proverbs on industry, frugality, debt and prudence."
+    },
+    {
+      "id": "benjamin-franklin-04-autobiography-of-benjamin-franklin",
+      "title": "Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "year": "1771-1790 (pub. 1791-1868)",
+      "type": "Autobiography",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Franklin's own account of his rise as printer, businessman, civic entrepreneur and public figure, including his thirteen virtues.",
+      "covers": [
+        "Autobiography of Benjamin Franklin (part 1 of 4)",
+        "Autobiography of Benjamin Franklin (part 2 of 4)",
+        "Autobiography of Benjamin Franklin (part 3 of 4)",
+        "Autobiography of Benjamin Franklin (part 4 of 4)"
+      ]
+    }
+  ]
+}

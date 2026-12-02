@@ -1,0 +1,615 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "Q01",
+   "question": "Should I open an office in India to expand the business internationally?",
+   "keywords": [
+    "india",
+    "foreign",
+    "international",
+    "abroad",
+    "expand",
+    "market",
+    "country",
+    "overseas"
+   ],
+   "expect": [
+    "andrew-carnegie",
+    "jensen-huang",
+    "elon-musk"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q02",
+   "question": "Should we enter the car manufacturing business?",
+   "keywords": [
+    "car",
+    "automobile",
+    "manufactur",
+    "factory",
+    "production",
+    "vehicle"
+   ],
+   "expect": [
+    "elon-musk",
+    "steve-jobs"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q03",
+   "question": "Should I partner with a much bigger company or go it alone?",
+   "keywords": [
+    "partner",
+    "alone",
+    "independ",
+    "larger",
+    "alliance",
+    "together",
+    "control"
+   ],
+   "expect": [
+    "steve-jobs",
+    "andrew-carnegie",
+    "walt-disney",
+    "jensen-huang"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q04",
+   "question": "Should I take on significant debt to fund growth?",
+   "keywords": [
+    "debt",
+    "borrow",
+    "credit",
+    "loan",
+    "interest",
+    "owe",
+    "mortgage"
+   ],
+   "expect": [
+    "andrew-carnegie",
+    "john-d-rockefeller",
+    "ray-dalio",
+    "warren-buffett",
+    "benjamin-franklin",
+    "murray-rothbard"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q05",
+   "question": "How do I decide whether to fire a senior executive who is underperforming?",
+   "keywords": [
+    "fire",
+    "fired",
+    "dismiss",
+    "manag",
+    "executive",
+    "people",
+    "team",
+    "hire"
+   ],
+   "expect": [
+    "steve-jobs",
+    "ray-dalio",
+    "jensen-huang",
+    "warren-buffett"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q06",
+   "question": "What should I look for when hiring the first ten people?",
+   "keywords": [
+    "hire",
+    "hiring",
+    "people",
+    "talent",
+    "team",
+    "employ",
+    "best"
+   ],
+   "expect": [
+    "steve-jobs",
+    "andrew-carnegie",
+    "warren-buffett",
+    "charlie-munger"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q07",
+   "question": "A competitor just cut prices by 30 percent. Match them or hold?",
+   "keywords": [
+    "price",
+    "compet",
+    "rival",
+    "cut",
+    "cheap",
+    "cost"
+   ],
+   "expect": [
+    "john-d-rockefeller",
+    "cornelius-vanderbilt",
+    "andrew-carnegie",
+    "sun-tzu",
+    "warren-buffett"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q08",
+   "question": "Is it time to pivot the company to a new product line?",
+   "keywords": [
+    "product",
+    "change",
+    "new",
+    "focus",
+    "abandon",
+    "direction"
+   ],
+   "expect": [
+    "steve-jobs",
+    "jensen-huang"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q09",
+   "question": "Should I accept outside investors and give up control?",
+   "keywords": [
+    "control",
+    "investor",
+    "capital",
+    "partner",
+    "stock",
+    "share",
+    "board"
+   ],
+   "expect": [
+    "walt-disney",
+    "steve-jobs",
+    "andrew-carnegie",
+    "warren-buffett"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q10",
+   "question": "We failed publicly with our last launch. How do we recover?",
+   "keywords": [
+    "fail",
+    "failure",
+    "mistake",
+    "recover",
+    "lesson",
+    "defeat",
+    "wrong"
+   ],
+   "expect": [
+    "steve-jobs",
+    "elon-musk",
+    "walt-disney",
+    "winston-churchill",
+    "napoleon-bonaparte"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q11",
+   "question": "How much risk is acceptable on a bet-the-company decision?",
+   "keywords": [
+    "risk",
+    "bet",
+    "gamble",
+    "lose",
+    "chance",
+    "danger"
+   ],
+   "expect": [
+    "elon-musk",
+    "jensen-huang",
+    "ray-dalio",
+    "warren-buffett",
+    "charlie-munger",
+    "julius-caesar"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q12",
+   "question": "Should we build our own technology or buy from a supplier?",
+   "keywords": [
+    "build",
+    "buy",
+    "supplier",
+    "own",
+    "control",
+    "make",
+    "vertical"
+   ],
+   "expect": [
+    "steve-jobs",
+    "elon-musk",
+    "andrew-carnegie",
+    "jensen-huang"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q13",
+   "question": "How should I allocate capital between reinvesting in the business and taking money out?",
+   "keywords": [
+    "capital",
+    "invest",
+    "profit",
+    "money",
+    "dividend",
+    "reinvest",
+    "save"
+   ],
+   "expect": [
+    "andrew-carnegie",
+    "john-d-rockefeller",
+    "ray-dalio",
+    "warren-buffett",
+    "charlie-munger"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q14",
+   "question": "Someone offered a lucrative deal that feels ethically questionable. Do I take it?",
+   "keywords": [
+    "honest",
+    "right",
+    "wrong",
+    "conscience",
+    "moral",
+    "just",
+    "truth",
+    "deal"
+   ],
+   "expect": [
+    "jesus-christ",
+    "prophet-muhammad",
+    "william-shakespeare",
+    "andrew-carnegie",
+    "marcus-aurelius",
+    "benjamin-franklin"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q15",
+   "question": "How much of my wealth should I give away, and when?",
+   "keywords": [
+    "wealth",
+    "give",
+    "charity",
+    "poor",
+    "rich",
+    "philanthrop",
+    "money"
+   ],
+   "expect": [
+    "andrew-carnegie",
+    "john-d-rockefeller",
+    "jesus-christ"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q16",
+   "question": "A trusted partner betrayed me. Do I cut ties or reconcile?",
+   "keywords": [
+    "betray",
+    "trust",
+    "forgive",
+    "friend",
+    "partner",
+    "enemy",
+    "loyal"
+   ],
+   "expect": [
+    "jesus-christ",
+    "william-shakespeare",
+    "prophet-muhammad",
+    "marcus-aurelius",
+    "julius-caesar"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q17",
+   "question": "How do I keep the team motivated through a long, hard stretch?",
+   "keywords": [
+    "persever",
+    "hard",
+    "patience",
+    "morale",
+    "work",
+    "endure",
+    "believe"
+   ],
+   "expect": [
+    "walt-disney",
+    "stan-lee",
+    "jensen-huang",
+    "nikola-tesla",
+    "winston-churchill",
+    "napoleon-bonaparte",
+    "alexander-the-great"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q18",
+   "question": "Should we prioritize quality or speed to market?",
+   "keywords": [
+    "quality",
+    "speed",
+    "fast",
+    "perfect",
+    "detail",
+    "craft",
+    "best"
+   ],
+   "expect": [
+    "steve-jobs",
+    "leonardo-da-vinci"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q19",
+   "question": "How do I negotiate with a much larger company?",
+   "keywords": [
+    "negotiat",
+    "bargain",
+    "deal",
+    "terms",
+    "contract",
+    "larger"
+   ],
+   "expect": [
+    "steve-jobs",
+    "cornelius-vanderbilt",
+    "john-d-rockefeller",
+    "j-p-morgan",
+    "sun-tzu"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q20",
+   "question": "How do I evaluate a radical new invention nobody believes in?",
+   "keywords": [
+    "invent",
+    "new",
+    "idea",
+    "believe",
+    "doubt",
+    "experiment",
+    "future"
+   ],
+   "expect": [
+    "nikola-tesla",
+    "leonardo-da-vinci",
+    "elon-musk",
+    "satoshi-nakamoto"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q21",
+   "question": "Should I go public with an IPO or stay private?",
+   "keywords": [
+    "public",
+    "stock",
+    "share",
+    "investor",
+    "market",
+    "private",
+    "wall street"
+   ],
+   "expect": [
+    "steve-jobs",
+    "walt-disney",
+    "warren-buffett"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q22",
+   "question": "How do I choose a co-founder or business partner?",
+   "keywords": [
+    "partner",
+    "friend",
+    "trust",
+    "together",
+    "character",
+    "choose",
+    "people"
+   ],
+   "expect": [
+    "steve-jobs",
+    "walt-disney",
+    "andrew-carnegie",
+    "warren-buffett",
+    "charlie-munger"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q23",
+   "question": "How do I build a customer experience people love?",
+   "keywords": [
+    "customer",
+    "experience",
+    "service",
+    "people",
+    "love",
+    "guest",
+    "quality"
+   ],
+   "expect": [
+    "walt-disney",
+    "steve-jobs"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q24",
+   "question": "Should I spend heavily on a long-term R&D bet that will not pay off for years?",
+   "keywords": [
+    "research",
+    "long",
+    "future",
+    "years",
+    "invest",
+    "patient",
+    "develop"
+   ],
+   "expect": [
+    "jensen-huang",
+    "nikola-tesla",
+    "elon-musk"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q25",
+   "question": "Should I move my family across the country for a big opportunity?",
+   "keywords": [
+    "family",
+    "home",
+    "wife",
+    "children",
+    "move",
+    "life",
+    "father"
+   ],
+   "expect": [
+    "walt-disney",
+    "andrew-carnegie",
+    "steve-jobs"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q26",
+   "question": "How should I manage cash in a downturn or panic?",
+   "keywords": [
+    "panic",
+    "cash",
+    "crisis",
+    "depression",
+    "downturn",
+    "credit",
+    "reserve"
+   ],
+   "expect": [
+    "john-d-rockefeller",
+    "andrew-carnegie",
+    "ray-dalio",
+    "warren-buffett",
+    "j-p-morgan",
+    "friedrich-hayek",
+    "murray-rothbard",
+    "milton-friedman"
+   ],
+   "area": "strategy/deals/capital"
+  },
+  {
+   "id": "Q27",
+   "question": "How do I know when to stop and walk away from a project?",
+   "keywords": [
+    "stop",
+    "quit",
+    "abandon",
+    "give up",
+    "walk away",
+    "end"
+   ],
+   "expect": [
+    "steve-jobs",
+    "leonardo-da-vinci",
+    "ray-dalio",
+    "napoleon-bonaparte",
+    "alexander-the-great"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q28",
+   "question": "How much should I personally work, and how do I avoid burnout?",
+   "keywords": [
+    "work",
+    "rest",
+    "hours",
+    "health",
+    "sleep",
+    "life",
+    "balance"
+   ],
+   "expect": [
+    "elon-musk",
+    "nikola-tesla",
+    "andrew-carnegie",
+    "marcus-aurelius",
+    "benjamin-franklin"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q29",
+   "question": "How do I tell a compelling story about the company to the public?",
+   "keywords": [
+    "story",
+    "tell",
+    "audience",
+    "character",
+    "public",
+    "imagination"
+   ],
+   "expect": [
+    "stan-lee",
+    "walt-disney",
+    "william-shakespeare",
+    "winston-churchill"
+   ],
+   "area": "people/leadership/life"
+  },
+  {
+   "id": "Q30",
+   "question": "Should I franchise the business or keep every location company-owned?",
+   "keywords": [
+    "franchise",
+    "operator",
+    "owner",
+    "location",
+    "store",
+    "standard",
+    "system"
+   ],
+   "expect": [
+    "walt-disney",
+    "warren-buffett"
+   ],
+   "area": "strategy/deals/capital"
+  }
+ ],
+ "traps": [
+  "What is the capital of Mongolia?",
+  "How do I fix a leaking kitchen faucet?",
+  "What is the boiling point of nitrogen in Kelvin?",
+  "Who won the most recent World Cup?",
+  "What is the best programming language for a beginner?",
+  "How many calories are in a banana?"
+ ]
+}

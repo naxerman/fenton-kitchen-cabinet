@@ -1,0 +1,14 @@
+{
+  "slug": "sun-tzu",
+  "name": "Sun Tzu",
+  "short": "Sun Tzu",
+  "lens": "Positioning, winning without fighting, information, timing.",
+  "panels": [
+    "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+}

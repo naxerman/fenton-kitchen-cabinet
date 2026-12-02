@@ -1,0 +1,14 @@
+{
+  "slug": "william-shakespeare",
+  "name": "William Shakespeare",
+  "short": "Shakespeare",
+  "lens": "Human nature, ambition, loyalty, betrayal, consequence.",
+  "panels": [
+    "Conscience & Craft"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 13,
+  "own_words_sources": 13,
+  "reported_sources": 0
+}

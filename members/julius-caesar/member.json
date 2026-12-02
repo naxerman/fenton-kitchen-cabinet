@@ -1,0 +1,14 @@
+{
+  "slug": "julius-caesar",
+  "name": "Julius Caesar",
+  "short": "Caesar",
+  "lens": "Speed, audacity, logistics, narrative control.",
+  "panels": [
+    "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 1,
+  "own_words_sources": 1,
+  "reported_sources": 0
+}

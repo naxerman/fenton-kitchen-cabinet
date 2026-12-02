@@ -1,0 +1,60 @@
+{
+  "member": "Sun Tzu",
+  "slug": "sun-tzu",
+  "panels": [
+    "War Room"
+  ],
+  "sources": [
+    {
+      "id": "sun-tzu-01-the-book-of-war-ca",
+      "title": "The Book of War: Captain E. F. Calthrop's translation of Sun Tzu (Sonshi) and Wu Tzu, 1908",
+      "author": "Sun Tzu and Wu Tzu, translated by Capt. E. F. Calthrop",
+      "year": "c. 500 BC (Calthrop tr. 1908)",
+      "type": "Treatise (alternate translation, with introduction)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://archive.org/details/bookofwarmilitar00suntuoft",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": false,
+      "description": "Second public-domain English translation of Sun Tzu (Calthrop, 1908), phrased differently from Giles, plus the Wu Tzu military classic and Calthrop's introduction; gives the retrieval system a second wording of each maxim."
+    },
+    {
+      "id": "sun-tzu-02-the-art-of-war-lionel-giles-translation-basic-te",
+      "title": "The Art of War (Lionel Giles translation, basic text)",
+      "author": "Sun Tzu, translated by Lionel Giles",
+      "year": "c. 500 BC (Giles tr. 1910)",
+      "type": "Treatise",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/17405",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "The complete thirteen chapters in the standard public-domain Giles translation, without commentary."
+    },
+    {
+      "id": "sun-tzu-03-the-art-of-war-complete-giles-1910-edition-with-",
+      "title": "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes",
+      "author": "Sun Tzu, translated by Lionel Giles, with commentators and notes",
+      "year": "c. 500 BC (Giles tr. 1910)",
+      "type": "Treatise with commentary (own-words text interleaved with commentary)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://archive.org/details/artofwaroldestmi00suntuoft",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Complete Giles 1910 scholarly edition: the translation interleaved with the traditional commentators (Cao Cao, Du Mu, Zhang Yu and others) and Giles's critical notes. Commentary is not Sun Tzu's own words; the translation lines are.",
+      "covers": [
+        "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes (part 1 of 4)",
+        "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes (part 2 of 4)",
+        "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes (part 3 of 4)",
+        "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes (part 4 of 4)"
+      ]
+    }
+  ]
+}

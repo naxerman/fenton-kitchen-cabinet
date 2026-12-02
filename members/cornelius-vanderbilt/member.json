@@ -1,0 +1,14 @@
+{
+  "slug": "cornelius-vanderbilt",
+  "name": "Cornelius Vanderbilt",
+  "short": "Vanderbilt",
+  "lens": "Ruthless competition, price wars, control of transport networks.",
+  "panels": [
+    "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": true,
+  "sources": 4,
+  "own_words_sources": 0,
+  "reported_sources": 4
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "napoleon-bonaparte",
+  "name": "Napoleon Bonaparte",
+  "short": "Bonaparte",
+  "lens": "Speed, concentration of force, morale, decisive action.",
+  "panels": [
+    "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+}

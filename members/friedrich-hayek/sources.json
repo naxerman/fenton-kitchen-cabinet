@@ -1,0 +1,63 @@
+{
+  "member": "Friedrich Hayek",
+  "slug": "friedrich-hayek",
+  "panels": [
+    "Liberty & Sound Money"
+  ],
+  "sources": [
+    {
+      "id": "friedrich-hayek-01-the-road-to-serfdom-condensed-edition",
+      "title": "The Road to Serfdom (condensed edition)",
+      "author": "Friedrich August von Hayek",
+      "year": "1944 (IEA condensed ed.)",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/Road%20to%20serfdom.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": true,
+      "description": "His central argument that central planning erodes freedom and puts the worst on top.",
+      "covers": [
+        "The Road to Serfdom (condensed edition) (part 1 of 2)",
+        "The Road to Serfdom (condensed edition) (part 2 of 2)"
+      ]
+    },
+    {
+      "id": "friedrich-hayek-02-the-pretence-of-knowledge-nobel-prize-lecture",
+      "title": "The Pretence of Knowledge (Nobel Prize Lecture)",
+      "author": "Friedrich August von Hayek",
+      "year": "1974",
+      "type": "Lecture",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/",
+      "alt_urls": [],
+      "host": "www.nobelprize.org",
+      "fetch": "html",
+      "partial": false,
+      "description": "His Nobel lecture on the limits of expert knowledge and planning."
+    },
+    {
+      "id": "friedrich-hayek-03-denationalisation-of-money-the-argument-refined",
+      "title": "Denationalisation of Money - The Argument Refined",
+      "author": "Friedrich August von Hayek",
+      "year": "1976 (3rd ed. 1990)",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": true,
+      "description": "His case for competing private currencies.",
+      "covers": [
+        "Denationalisation of Money - The Argument Refined (part 1 of 3)",
+        "Denationalisation of Money - The Argument Refined (part 2 of 3)",
+        "Denationalisation of Money - The Argument Refined (part 3 of 3)"
+      ]
+    }
+  ]
+}

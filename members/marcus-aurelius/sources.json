@@ -1,0 +1,31 @@
+{
+  "member": "Marcus Aurelius",
+  "slug": "marcus-aurelius",
+  "panels": [
+    "Conscience & Craft",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "id": "marcus-aurelius-01-thoughts-meditations-george-long-translation",
+      "title": "Thoughts (Meditations), George Long translation",
+      "author": "Marcus Aurelius Antoninus, translated by George Long",
+      "year": "c. 170-180 (Long tr. 1862)",
+      "type": "Private notebook (Meditations)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/15877",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "The emperor's private notes to himself on judgment, duty, adversity and self-command.",
+      "covers": [
+        "Thoughts (Meditations), George Long translation (part 1 of 4)",
+        "Thoughts (Meditations), George Long translation (part 2 of 4)",
+        "Thoughts (Meditations), George Long translation (part 3 of 4)",
+        "Thoughts (Meditations), George Long translation (part 4 of 4)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "leonardo-da-vinci",
+  "name": "Leonardo da Vinci",
+  "short": "Leonardo",
+  "lens": "Curiosity, observation, craft, cross-discipline thinking.",
+  "panels": [
+    "Builders"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 4,
+  "reported_sources": 0
+}

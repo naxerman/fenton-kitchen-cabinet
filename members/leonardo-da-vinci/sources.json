@@ -1,0 +1,79 @@
+{
+  "member": "Leonardo da Vinci",
+  "slug": "leonardo-da-vinci",
+  "panels": [
+    "Builders"
+  ],
+  "sources": [
+    {
+      "id": "leonardo-da-vinci-01-a-treatise-on-painting-rigaud-translation-on-wik",
+      "title": "A Treatise on Painting (Rigaud translation on Wikisource)",
+      "author": "Leonardo da Vinci",
+      "year": "1802",
+      "type": "Treatise",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://en.wikisource.org/wiki/A_Treatise_on_Painting",
+      "alt_urls": [],
+      "host": "en.wikisource.org",
+      "fetch": "wikisource",
+      "partial": false,
+      "description": "Leonardo's Treatise on Painting in a public-domain English translation, his own teaching on how to see and paint."
+    },
+    {
+      "id": "leonardo-da-vinci-02-the-notebooks-of-leonardo-da-vinci-richter",
+      "title": "The Notebooks of Leonardo da Vinci (Richter)",
+      "author": "Leonardo da Vinci, translated by Jean Paul Richter",
+      "year": "1888",
+      "type": "Notebooks",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/5000",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Leonardo's own anatomical and physiological notes, in his voice, from the Richter edition.",
+      "covers": [
+        "Anatomy, Zoology and Physiology (Richter)",
+        "Fables, Jests, Prophecies and Later Notes (Richter)",
+        "Notes on Painting (Richter)",
+        "Notes on Places: Italy, France, the Mediterranean and the Levant (Richter)",
+        "Notes on Sculpture and Architecture (Richter)",
+        "Philosophical Maxims, Morals and Polemics (Richter)",
+        "The Earth, Sun, Moon and Waters (Richter)",
+        "The Notebooks of Leonardo da Vinci (Complete, Richter translation)"
+      ]
+    },
+    {
+      "id": "leonardo-da-vinci-03-the-notebooks-of-leonardo-da-vinci",
+      "title": "The Notebooks of Leonardo da Vinci, Volume 2 (Richter translation)",
+      "author": "Leonardo da Vinci, translated by Jean Paul Richter",
+      "year": "1888",
+      "type": "Notebooks",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/4999",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "Volume 2 of Richter's public-domain edition of Leonardo's notebooks, continuing the artist's own notes and maxims."
+    },
+    {
+      "id": "leonardo-da-vinci-04-thoughts-on-art-and-life",
+      "title": "Thoughts on Art and Life",
+      "author": "Leonardo da Vinci, translated by Maurice Baring",
+      "year": "1906",
+      "type": "Selections from the notebooks",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/29904",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "A public-domain 1906 selection of Leonardo's own thoughts on art and life, drawn from the notebooks."
+    }
+  ]
+}

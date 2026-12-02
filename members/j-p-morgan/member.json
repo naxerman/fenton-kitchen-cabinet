@@ -1,0 +1,14 @@
+{
+  "slug": "j-p-morgan",
+  "name": "J. P. Morgan",
+  "short": "Morgan",
+  "lens": "Character as the basis of credit, deal-making, rescuing systems.",
+  "panels": [
+    "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 3,
+  "reported_sources": 1
+}

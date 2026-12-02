@@ -1,0 +1,14 @@
+{
+  "slug": "warren-buffett",
+  "name": "Warren Buffett",
+  "short": "Buffett",
+  "lens": "Capital allocation, circle of competence, patience, integrity.",
+  "panels": [
+    "Money & Deals"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 41,
+  "own_words_sources": 41,
+  "reported_sources": 0
+}

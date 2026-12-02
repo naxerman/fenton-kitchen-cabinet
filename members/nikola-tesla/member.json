@@ -1,0 +1,14 @@
+{
+  "slug": "nikola-tesla",
+  "name": "Nikola Tesla",
+  "short": "Tesla",
+  "lens": "Invention, imagination, persistence, the cost of being early.",
+  "panels": [
+    "Builders"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 23,
+  "own_words_sources": 23,
+  "reported_sources": 0
+}

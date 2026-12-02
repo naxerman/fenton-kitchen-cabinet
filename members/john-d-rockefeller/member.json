@@ -1,0 +1,14 @@
+{
+  "slug": "john-d-rockefeller",
+  "name": "John D. Rockefeller",
+  "short": "Rockefeller",
+  "lens": "Efficiency, cost discipline, consolidation, giving.",
+  "panels": [
+    "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 14,
+  "own_words_sources": 11,
+  "reported_sources": 3
+}

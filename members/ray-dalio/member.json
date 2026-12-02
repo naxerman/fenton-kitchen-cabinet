@@ -1,0 +1,15 @@
+{
+  "slug": "ray-dalio",
+  "name": "Ray Dalio",
+  "short": "Dalio",
+  "lens": "Principles, radical transparency, debt cycles, believability-weighted decisions.",
+  "panels": [
+    "Money & Deals",
+    "Leadership"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 11,
+  "own_words_sources": 11,
+  "reported_sources": 0
+}

@@ -1,0 +1,69 @@
+{
+  "member": "Cornelius Vanderbilt",
+  "slug": "cornelius-vanderbilt",
+  "panels": [
+    "Money & Deals"
+  ],
+  "sources": [
+    {
+      "id": "cornelius-vanderbilt-01-john-o-choules-the-cruise-of-the-steam-yacht-nor",
+      "title": "John O. Choules, The Cruise of the Steam Yacht North Star (1854): passages on Mr. Vanderbilt",
+      "author": "John Overton Choules",
+      "year": "1854",
+      "type": "Contemporary travel narrative (excerpted passages with his speeches and remarks)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/cruiseofsteamyac00chou",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Passages from the chaplain's account of Vanderbilt's 1853 family voyage to Europe, including his reported remarks and toasts in his own voice."
+    },
+    {
+      "id": "cornelius-vanderbilt-02-newspaper-coverage-of-commodore-vanderbilt-s-wil",
+      "title": "Newspaper coverage of Commodore Vanderbilt's will",
+      "author": "Contemporary U.S. newspapers (Library of Congress, Chronicling America)",
+      "year": "1877",
+      "type": "Contemporary newspaper coverage of the will",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://www.loc.gov/collections/chronicling-america/",
+      "alt_urls": [],
+      "host": "www.loc.gov",
+      "fetch": "manual",
+      "partial": false,
+      "description": "January 1877 public-domain newspaper reports of the Commodore's death and the publication of his will, which print the terms of the will and contemporary accounts of its reading."
+    },
+    {
+      "id": "cornelius-vanderbilt-03-newspaper-coverage-of-the-vanderbilt-will-probat",
+      "title": "Newspaper coverage of the Vanderbilt will probate and contest",
+      "author": "Contemporary U.S. newspapers (Library of Congress, Chronicling America)",
+      "year": "1877",
+      "type": "Contemporary newspaper coverage of probate testimony",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://www.loc.gov/collections/chronicling-america/",
+      "alt_urls": [],
+      "host": "www.loc.gov",
+      "fetch": "manual",
+      "partial": false,
+      "description": "1877 public-domain newspaper reports of the probate of Commodore Vanderbilt's will and the contest among the heirs, including contemporary coverage of testimony in the surrogate's court."
+    },
+    {
+      "id": "cornelius-vanderbilt-04-the-book-of-daniel-drew-1910-passages-on-commodo",
+      "title": "The Book of Daniel Drew (1910): passages on Commodore Vanderbilt",
+      "author": "Bouck White (Drew's reported memoir)",
+      "year": "1910",
+      "type": "Contemporary recollection (excerpted paragraphs with quoted speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/bookofdanieldrew00whit",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Paragraphs from a contemporary's memoir that quote or describe Vanderbilt's own words and dealings, extracted by name; reported speech as recorded by the author."
+    }
+  ]
+}

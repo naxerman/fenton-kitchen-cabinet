@@ -1,0 +1,148 @@
+{
+ "member": "Jesus Christ",
+ "slug": "jesus-christ",
+ "panels": [
+  "Conscience & Craft"
+ ],
+ "sources": [
+  {
+   "id": "jesus-christ-01-the-king-james-bible-gospels-parables-and-discou",
+   "title": "The King James Bible (Gospels, parables and discourses)",
+   "author": "King James Version (public-domain English Bible)",
+   "year": "1611",
+   "type": "Teaching",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "alt_urls": [],
+   "host": "www.gutenberg.org",
+   "fetch": "gutenberg",
+   "partial": true,
+   "description": "A compilation of the parable-rich KJV chapters, where Jesus teaches through stories in his own recorded words.",
+   "covers": [
+    "Selected Parables of Jesus (King James Version)",
+    "The Farewell Discourses (John 13-17, King James Version)",
+    "The Gospel According to Saint John (King James Version)",
+    "The Gospel According to Saint Luke (King James Version)",
+    "The Gospel According to Saint Mark (King James Version)",
+    "The Gospel According to Saint Matthew (King James Version)",
+    "The Passion and Resurrection (Four Gospels, King James Version)",
+    "The Public Ministry of Jesus (John 1-12, King James Version)",
+    "The Sermon on the Mount (Matthew 5-7, King James Version)",
+    "The Sermon on the Plain (Luke 6, King James Version)"
+   ],
+   "extract": {
+    "between": [
+     "^The Gospel According to Saint Matthew$",
+     "^The Acts of the Apostles$"
+    ]
+   },
+   "note": "Only the four Gospels are used. Narration is included, so quote cards from this text are labelled by their source, not as red-letter speech."
+  },
+  {
+   "id": "jesus-christ-02-thomas-jefferson-the-life-and-morals-of-jesus-of",
+   "title": "Thomas Jefferson - The Life and Morals of Jesus of Nazareth (the Jefferson Bible)",
+   "author": "Jesus of Nazareth, compiled by Thomas Jefferson from the Gospels",
+   "year": "1904",
+   "type": "Gospel compilation",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://archive.org/details/lifemoralsofjesu00jeff",
+   "alt_urls": [],
+   "host": "archive.org",
+   "fetch": "archive",
+   "partial": false,
+   "description": "Jefferson's public-domain compilation of Jesus's moral teaching extracted from the Gospels, useful as a compact record of those sayings."
+  },
+  {
+   "id": "jesus-christ-03-words-of-jesus-acts-world-english-bible-red-lett",
+   "title": "Words of Jesus - Acts (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in Acts",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  },
+  {
+   "id": "jesus-christ-04-words-of-jesus-john-world-english-bible-red-lett",
+   "title": "Words of Jesus - John (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in the Gospel of John",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  },
+  {
+   "id": "jesus-christ-05-words-of-jesus-luke-world-english-bible-red-lett",
+   "title": "Words of Jesus - Luke (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in the Gospel of Luke",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  },
+  {
+   "id": "jesus-christ-06-words-of-jesus-mark-world-english-bible-red-lett",
+   "title": "Words of Jesus - Mark (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in the Gospel of Mark",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  },
+  {
+   "id": "jesus-christ-07-words-of-jesus-matthew-world-english-bible-red-l",
+   "title": "Words of Jesus - Matthew (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in the Gospel of Matthew",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  },
+  {
+   "id": "jesus-christ-08-words-of-jesus-revelation-world-english-bible-re",
+   "title": "Words of Jesus - Revelation (World English Bible, red-letter extract)",
+   "author": "Jesus of Nazareth, as recorded in Revelation",
+   "year": "c. AD 30 (WEB tr.)",
+   "type": "Scripture extract (words of Jesus only)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/find/details.php?id=eng-web",
+   "alt_urls": [],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+  }
+ ]
+}

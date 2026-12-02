@@ -1,0 +1,15 @@
+{
+  "slug": "marcus-aurelius",
+  "name": "Marcus Aurelius",
+  "short": "Marcus Aurelius",
+  "lens": "Duty, equanimity, judgment under pressure, treating people fairly.",
+  "panels": [
+    "Conscience & Craft",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 1,
+  "own_words_sources": 1,
+  "reported_sources": 0
+}

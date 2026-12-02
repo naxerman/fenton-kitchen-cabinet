@@ -1,0 +1,14 @@
+{
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "short": "Musk",
+  "lens": "Engineering ambition, first-principles cost thinking, capital-intensive bets.",
+  "panels": [
+    "Builders"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 6,
+  "own_words_sources": 6,
+  "reported_sources": 0
+}

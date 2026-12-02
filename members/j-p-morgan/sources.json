@@ -1,0 +1,69 @@
+{
+  "member": "J. P. Morgan",
+  "slug": "j-p-morgan",
+  "panels": [
+    "Money & Deals"
+  ],
+  "sources": [
+    {
+      "id": "j-p-morgan-01-henry-clews-twenty-eight-years-in-wall-street-18",
+      "title": "Henry Clews, Twenty-Eight Years in Wall Street (1887): passages on J. P. Morgan",
+      "author": "Henry Clews",
+      "year": "1887",
+      "type": "Contemporary recollection (excerpted paragraphs with quoted speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/twentyeightyears00clewrich",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Paragraphs from a contemporary's memoir that quote or describe Morgan's own words and dealings; reported speech as recorded by the author."
+    },
+    {
+      "id": "j-p-morgan-02-testimony-before-the-pujo-committee-money-trust-",
+      "title": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 1 of 2)",
+      "author": "J. Pierpont Morgan (questioned by Samuel Untermyer, counsel)",
+      "year": "1912",
+      "type": "Congressional testimony (Q&A transcript)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://fraser.stlouisfed.org/title/money-trust-investigation-80/part-15-23671",
+      "alt_urls": [],
+      "host": "fraser.stlouisfed.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Morgan's only extended on-record statement of his views: character as the basis of credit, control, competition and combination. Questions are counsel's; answers are Morgan's."
+    },
+    {
+      "id": "j-p-morgan-03-testimony-before-the-pujo-committee-money-trust-",
+      "title": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 2 of 2)",
+      "author": "J. Pierpont Morgan (questioned by Samuel Untermyer, counsel)",
+      "year": "1912",
+      "type": "Congressional testimony (Q&A transcript)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://fraser.stlouisfed.org/title/money-trust-investigation-80/part-15-23671",
+      "alt_urls": [],
+      "host": "fraser.stlouisfed.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Morgan's only extended on-record statement of his views: character as the basis of credit, control, competition and combination. Questions are counsel's; answers are Morgan's."
+    },
+    {
+      "id": "j-p-morgan-04-letter-from-messrs-j-p-morgan-co-to-the-pujo-com",
+      "title": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
+      "author": "J. P. Morgan & Co.",
+      "year": "1913",
+      "type": "Firm letter to Congress (official)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://archive.org/details/letterfrommessrs00jpmorich",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": false,
+      "description": "The Morgan firm's written statement of its principles on credit, concentration of money and character, submitted to the House Banking and Currency subcommittee after J. P. Morgan's testimony."
+    }
+  ]
+}

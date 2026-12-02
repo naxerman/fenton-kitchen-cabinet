@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "alexander-the-great",
+  "name": "Alexander the Great",
+  "short": "Alexander",
+  "lens": "Boldness, leading from the front, loyalty of troops, ambition.",
+  "panels": [
+   "War Room"
+  ],
+  "living": false,
+  "reported_only": true,
+  "sources": 6,
+  "own_words_sources": 0,
+  "reported_sources": 6
+ },
+ {
+  "slug": "andrew-carnegie",
+  "name": "Andrew Carnegie",
+  "short": "Carnegie",
+  "lens": "Cost-cutting, vertical integration, the gospel of wealth, giving it away.",
+  "panels": [
+   "Money & Deals",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 24,
+  "own_words_sources": 24,
+  "reported_sources": 0
+ },
+ {
+  "slug": "benjamin-franklin",
+  "name": "Benjamin Franklin",
+  "short": "Franklin",
+  "lens": "Thrift, industry, reputation, civic improvement, practical wisdom.",
+  "panels": [
+   "Liberty & Sound Money",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 4,
+  "reported_sources": 0
+ },
+ {
+  "slug": "charlie-munger",
+  "name": "Charlie Munger",
+  "short": "Munger",
+  "lens": "Inversion, incentives, avoiding stupidity, mental models.",
+  "panels": [
+   "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+ },
+ {
+  "slug": "cornelius-vanderbilt",
+  "name": "Cornelius Vanderbilt",
+  "short": "Vanderbilt",
+  "lens": "Ruthless competition, price wars, control of transport networks.",
+  "panels": [
+   "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": true,
+  "sources": 4,
+  "own_words_sources": 0,
+  "reported_sources": 4
+ },
+ {
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "short": "Musk",
+  "lens": "Engineering ambition, first-principles cost thinking, capital-intensive bets.",
+  "panels": [
+   "Builders"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 6,
+  "own_words_sources": 6,
+  "reported_sources": 0
+ },
+ {
+  "slug": "friedrich-hayek",
+  "name": "Friedrich Hayek",
+  "short": "Hayek",
+  "lens": "Dispersed knowledge, spontaneous order, sound money, limits of planning.",
+  "panels": [
+   "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+ },
+ {
+  "slug": "j-p-morgan",
+  "name": "J. P. Morgan",
+  "short": "Morgan",
+  "lens": "Character as the basis of credit, deal-making, rescuing systems.",
+  "panels": [
+   "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 3,
+  "reported_sources": 1
+ },
+ {
+  "slug": "jensen-huang",
+  "name": "Jensen Huang",
+  "short": "Huang",
+  "lens": "Betting on a platform, resilience, flat organisations, hard-won conviction.",
+  "panels": [
+   "Builders",
+   "Leadership"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 9,
+  "own_words_sources": 9,
+  "reported_sources": 0
+ },
+ {
+  "slug": "jesus-christ",
+  "name": "Jesus Christ",
+  "short": "Jesus",
+  "lens": "Service, forgiveness, humility, integrity, how to treat people.",
+  "panels": [
+   "Conscience & Craft"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 8,
+  "own_words_sources": 8,
+  "reported_sources": 0
+ },
+ {
+  "slug": "john-d-rockefeller",
+  "name": "John D. Rockefeller",
+  "short": "Rockefeller",
+  "lens": "Efficiency, cost discipline, consolidation, giving.",
+  "panels": [
+   "Money & Deals"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 14,
+  "own_words_sources": 11,
+  "reported_sources": 3
+ },
+ {
+  "slug": "julius-caesar",
+  "name": "Julius Caesar",
+  "short": "Caesar",
+  "lens": "Speed, audacity, logistics, narrative control.",
+  "panels": [
+   "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 1,
+  "own_words_sources": 1,
+  "reported_sources": 0
+ },
+ {
+  "slug": "leonardo-da-vinci",
+  "name": "Leonardo da Vinci",
+  "short": "Leonardo",
+  "lens": "Curiosity, observation, craft, cross-discipline thinking.",
+  "panels": [
+   "Builders"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 4,
+  "reported_sources": 0
+ },
+ {
+  "slug": "marcus-aurelius",
+  "name": "Marcus Aurelius",
+  "short": "Marcus Aurelius",
+  "lens": "Duty, equanimity, judgment under pressure, treating people fairly.",
+  "panels": [
+   "Conscience & Craft",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 1,
+  "own_words_sources": 1,
+  "reported_sources": 0
+ },
+ {
+  "slug": "milton-friedman",
+  "name": "Milton Friedman",
+  "short": "Friedman",
+  "lens": "Incentives, inflation, free markets, the cost of regulation.",
+  "panels": [
+   "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 23,
+  "own_words_sources": 23,
+  "reported_sources": 0
+ },
+ {
+  "slug": "murray-rothbard",
+  "name": "Murray Rothbard",
+  "short": "Rothbard",
+  "lens": "Voluntary exchange, the state as coercion, money and banking, entrepreneurship.",
+  "panels": [
+   "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 4,
+  "own_words_sources": 4,
+  "reported_sources": 0
+ },
+ {
+  "slug": "napoleon-bonaparte",
+  "name": "Napoleon Bonaparte",
+  "short": "Bonaparte",
+  "lens": "Speed, concentration of force, morale, decisive action.",
+  "panels": [
+   "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+ },
+ {
+  "slug": "nikola-tesla",
+  "name": "Nikola Tesla",
+  "short": "Tesla",
+  "lens": "Invention, imagination, persistence, the cost of being early.",
+  "panels": [
+   "Builders"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 23,
+  "own_words_sources": 23,
+  "reported_sources": 0
+ },
+ {
+  "slug": "prophet-muhammad",
+  "name": "Prophet Muhammad",
+  "short": "the Prophet",
+  "lens": "Trust, justice, patience, community, leadership under pressure.",
+  "panels": [
+   "Conscience & Craft"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 10,
+  "own_words_sources": 10,
+  "reported_sources": 0
+ },
+ {
+  "slug": "ray-dalio",
+  "name": "Ray Dalio",
+  "short": "Dalio",
+  "lens": "Principles, radical transparency, debt cycles, believability-weighted decisions.",
+  "panels": [
+   "Money & Deals",
+   "Leadership"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 11,
+  "own_words_sources": 11,
+  "reported_sources": 0
+ },
+ {
+  "slug": "satoshi-nakamoto",
+  "name": "Satoshi Nakamoto",
+  "short": "Nakamoto",
+  "lens": "Trustless systems, sound money, cryptographic proof over institutional promises.",
+  "panels": [
+   "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 6,
+  "own_words_sources": 6,
+  "reported_sources": 0
+ },
+ {
+  "slug": "stan-lee",
+  "name": "Stan Lee",
+  "short": "Lee",
+  "lens": "Storytelling, audience, creative collaboration, showmanship.",
+  "panels": [
+   "Builders"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 14,
+  "own_words_sources": 14,
+  "reported_sources": 0
+ },
+ {
+  "slug": "steve-jobs",
+  "name": "Steve Jobs",
+  "short": "Jobs",
+  "lens": "Focus, taste, product obsession, hiring the best, saying no.",
+  "panels": [
+   "Builders",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 7,
+  "own_words_sources": 7,
+  "reported_sources": 0
+ },
+ {
+  "slug": "sun-tzu",
+  "name": "Sun Tzu",
+  "short": "Sun Tzu",
+  "lens": "Positioning, winning without fighting, information, timing.",
+  "panels": [
+   "War Room"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 3,
+  "own_words_sources": 3,
+  "reported_sources": 0
+ },
+ {
+  "slug": "walt-disney",
+  "name": "Walt Disney",
+  "short": "Disney",
+  "lens": "Imagination at scale, quality, risking everything on a vision.",
+  "panels": [
+   "Builders",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 11,
+  "own_words_sources": 11,
+  "reported_sources": 0
+ },
+ {
+  "slug": "warren-buffett",
+  "name": "Warren Buffett",
+  "short": "Buffett",
+  "lens": "Capital allocation, circle of competence, patience, integrity.",
+  "panels": [
+   "Money & Deals"
+  ],
+  "living": true,
+  "reported_only": false,
+  "sources": 41,
+  "own_words_sources": 41,
+  "reported_sources": 0
+ },
+ {
+  "slug": "william-shakespeare",
+  "name": "William Shakespeare",
+  "short": "Shakespeare",
+  "lens": "Human nature, ambition, loyalty, betrayal, consequence.",
+  "panels": [
+   "Conscience & Craft"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 13,
+  "own_words_sources": 13,
+  "reported_sources": 0
+ },
+ {
+  "slug": "winston-churchill",
+  "name": "Winston Churchill",
+  "short": "Churchill",
+  "lens": "Persistence, morale, plain speech, leadership in crisis.",
+  "panels": [
+   "War Room",
+   "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 9,
+  "own_words_sources": 9,
+  "reported_sources": 0
+ }
+]

@@ -1,0 +1,14 @@
+{
+  "slug": "milton-friedman",
+  "name": "Milton Friedman",
+  "short": "Friedman",
+  "lens": "Incentives, inflation, free markets, the cost of regulation.",
+  "panels": [
+    "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 23,
+  "own_words_sources": 23,
+  "reported_sources": 0
+}

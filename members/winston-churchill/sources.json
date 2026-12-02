@@ -1,0 +1,194 @@
+{
+  "member": "Winston Churchill",
+  "slug": "winston-churchill",
+  "panels": [
+    "War Room",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "id": "winston-churchill-01-the-story-of-the-malakand-field-force",
+      "title": "The Story of the Malakand Field Force",
+      "author": "Winston S. Churchill",
+      "year": "1898",
+      "type": "War memoir",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/9404",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Churchill's first book: frontier war, risk and judgment in the field.",
+      "covers": [
+        "The Story of the Malakand Field Force (part 1 of 4)",
+        "The Story of the Malakand Field Force (part 2 of 4)",
+        "The Story of the Malakand Field Force (part 3 of 4)",
+        "The Story of the Malakand Field Force (part 4 of 4)"
+      ]
+    },
+    {
+      "id": "winston-churchill-02-the-river-war",
+      "title": "The River War",
+      "author": "Winston S. Churchill",
+      "year": "1899",
+      "type": "War history",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/4943",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Churchill's account of the Sudan reconquest: logistics, railways, command and empire.",
+      "covers": [
+        "The River War (part 1 of 6)",
+        "The River War (part 2 of 6)",
+        "The River War (part 3 of 6)",
+        "The River War (part 4 of 6)",
+        "The River War (part 5 of 6)",
+        "The River War (part 6 of 6)"
+      ]
+    },
+    {
+      "id": "winston-churchill-03-london-to-ladysmith-via-pretoria",
+      "title": "London to Ladysmith via Pretoria",
+      "author": "Winston S. Churchill",
+      "year": "1900",
+      "type": "War memoir",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/14426",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Despatches including his capture and escape in the Boer War.",
+      "covers": [
+        "London to Ladysmith via Pretoria (part 1 of 4)",
+        "London to Ladysmith via Pretoria (part 2 of 4)",
+        "London to Ladysmith via Pretoria (part 3 of 4)",
+        "London to Ladysmith via Pretoria (part 4 of 4)"
+      ]
+    },
+    {
+      "id": "winston-churchill-04-my-african-journey",
+      "title": "My African Journey",
+      "author": "Winston S. Churchill",
+      "year": "1908",
+      "type": "Travel memoir",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/43035",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Colonial under-secretary's observations on development, railways and governance.",
+      "covers": [
+        "My African Journey (part 1 of 2)",
+        "My African Journey (part 2 of 2)"
+      ]
+    },
+    {
+      "id": "winston-churchill-05-liberalism-and-the-social-problem-speeches-1906-",
+      "title": "Liberalism and the Social Problem (speeches 1906-1909)",
+      "author": "Winston S. Churchill",
+      "year": "1909",
+      "type": "Speeches",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/18419",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Churchill's own collected speeches on free trade, taxation, social insurance and the state.",
+      "covers": [
+        "Liberalism and the Social Problem (speeches 1906-1909) (part 1 of 4)",
+        "Liberalism and the Social Problem (speeches 1906-1909) (part 2 of 4)",
+        "Liberalism and the Social Problem (speeches 1906-1909) (part 3 of 4)",
+        "Liberalism and the Social Problem (speeches 1906-1909) (part 4 of 4)"
+      ]
+    },
+    {
+      "id": "winston-churchill-06-the-world-crisis",
+      "title": "The World Crisis",
+      "author": "Winston S. Churchill",
+      "year": "1923",
+      "type": "History / memoir",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/59794",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Churchill's own account of the Admiralty and the road to war.",
+      "covers": [
+        "The World Crisis, Vol. 1 (1911-1914) (part 1 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 2 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 3 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 4 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 5 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 6 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 7 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 8 of 9)",
+        "The World Crisis, Vol. 1 (1911-1914) (part 9 of 9)"
+      ]
+    },
+    {
+      "id": "winston-churchill-07-house-of-commons-speeches-1925-1942-hansard-own-",
+      "title": "House of Commons speeches 1925-1942 (Hansard, own contributions only)",
+      "author": "Winston S. Churchill",
+      "year": "1925-1942",
+      "type": "Parliamentary speeches",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://api.parliament.uk/historic-hansard/people/mr-winston-churchill",
+      "alt_urls": [],
+      "host": "api.parliament.uk",
+      "fetch": "manual",
+      "partial": true,
+      "description": "His key Commons speeches on capital, leadership in crisis, and accountability."
+    },
+    {
+      "id": "winston-churchill-08-a-roving-commission-my-early-life-u-s-edition",
+      "title": "A Roving Commission - My Early Life (U.S. edition)",
+      "author": "Winston S. Churchill",
+      "year": "1930",
+      "type": "Autobiography",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://archive.org/details/rovingcommissino001321mbp",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Churchill's autobiography to 1908: schooling failures, risk-taking, self-education, war and politics.",
+      "covers": [
+        "A Roving Commission - My Early Life (U.S. edition) (part 1 of 6)",
+        "A Roving Commission - My Early Life (U.S. edition) (part 2 of 6)",
+        "A Roving Commission - My Early Life (U.S. edition) (part 3 of 6)",
+        "A Roving Commission - My Early Life (U.S. edition) (part 4 of 6)",
+        "A Roving Commission - My Early Life (U.S. edition) (part 5 of 6)",
+        "A Roving Commission - My Early Life (U.S. edition) (part 6 of 6)"
+      ]
+    },
+    {
+      "id": "winston-churchill-09-house-of-commons-speeches-1942-1947-hansard-own-",
+      "title": "House of Commons speeches 1942-1947 (Hansard, own contributions only) (part 2)",
+      "author": "Winston S. Churchill",
+      "year": "1942-1947",
+      "type": "Parliamentary speeches",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://api.parliament.uk/historic-hansard/people/mr-winston-churchill",
+      "alt_urls": [],
+      "host": "api.parliament.uk",
+      "fetch": "manual",
+      "partial": true,
+      "description": "His key Commons speeches on capital, leadership in crisis, and accountability."
+    }
+  ]
+}

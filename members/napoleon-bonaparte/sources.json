@@ -1,0 +1,65 @@
+{
+  "member": "Napoleon Bonaparte",
+  "slug": "napoleon-bonaparte",
+  "panels": [
+    "War Room"
+  ],
+  "sources": [
+    {
+      "id": "napoleon-bonaparte-01-napoleon-s-letters-to-josephine-tr-henry-foljamb",
+      "title": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
+      "author": "Napoleon Bonaparte; edited and translated by Henry Foljambe Hall",
+      "year": "1796-1812 (tr. 1901)",
+      "type": "Letters",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/37499",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "His own letters from the Italian campaign onward; editor's notes are labelled as the editor's.",
+      "covers": [
+        "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall) (part 1 of 4)",
+        "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall) (part 2 of 4)",
+        "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall) (part 3 of 4)",
+        "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall) (part 4 of 4)"
+      ]
+    },
+    {
+      "id": "napoleon-bonaparte-02-napoleon-s-appeal-to-the-british-nation-on-his-t",
+      "title": "Napoleon's Appeal to the British Nation on his Treatment at Saint Helena",
+      "author": "Napoleon I, with Charles-Tristan de Montholon",
+      "year": "1817",
+      "type": "Statement (dictated)",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/50118",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "Napoleon's protest from exile, dictated with Montholon."
+    },
+    {
+      "id": "napoleon-bonaparte-03-napoleon-s-maxims-of-war-the-78-maxims-only-edit",
+      "title": "Napoleon's Maxims of War (the 78 maxims only, editor's notes removed)",
+      "author": "Napoleon Bonaparte (maxims compiled from his writings; tr. Col. D'Aguilar)",
+      "year": "1831 (tr.)",
+      "type": "Maxims",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/50750",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "The 78 maxims of war on their own, so retrieval hits his words rather than the compiler's notes.",
+      "covers": [
+        "Napoleon's Maxims of War (the 78 maxims only, editor's notes removed)",
+        "The Officer's Manual - Napoleon's Maxims of War, with the compiler's notes (part 1 of 2)",
+        "The Officer's Manual - Napoleon's Maxims of War, with the compiler's notes (part 2 of 2)"
+      ]
+    }
+  ]
+}

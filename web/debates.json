@@ -1,0 +1,14 @@
+[
+ {"id":"d01","title":"Is debt a tool or a trap?","motion":"Should a builder borrow to grow?","a":"andrew-carnegie","b":"warren-buffett"},
+ {"id":"d02","title":"Founder or crowd?","motion":"Does a great company need one driven founder at the helm?","a":"steve-jobs","b":"benjamin-franklin"},
+ {"id":"d03","title":"Sound money","motion":"Why does the quality of money matter?","a":"friedrich-hayek","b":"satoshi-nakamoto"},
+ {"id":"d04","title":"Speed or patience?","motion":"When should you move fast and when should you wait?","a":"napoleon-bonaparte","b":"charlie-munger"},
+ {"id":"d05","title":"Competition","motion":"Is competition a virtue or a waste?","a":"john-d-rockefeller","b":"milton-friedman"},
+ {"id":"d06","title":"How to lead people","motion":"Is a leader respected for being feared or being trusted?","a":"julius-caesar","b":"marcus-aurelius"},
+ {"id":"d07","title":"Inventors and money","motion":"Should an inventor chase the market or the idea?","a":"nikola-tesla","b":"elon-musk"},
+ {"id":"d08","title":"Wealth and duty","motion":"What do the rich owe everyone else, if anything?","a":"andrew-carnegie","b":"murray-rothbard"},
+ {"id":"d09","title":"Principles","motion":"Are written principles worth more than good instincts?","a":"ray-dalio","b":"leonardo-da-vinci"},
+ {"id":"d10","title":"Stories and scale","motion":"How do you build something people love?","a":"walt-disney","b":"stan-lee"},
+ {"id":"d11","title":"War and strategy","motion":"Is the best victory the one never fought?","a":"sun-tzu","b":"winston-churchill"},
+ {"id":"d12","title":"Hardware to empire","motion":"What does it take to build the picks and shovels of a new era?","a":"jensen-huang","b":"cornelius-vanderbilt"}
+]

@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cabinet member (member.json)",
+  "type": "object",
+  "required": ["slug", "name", "short", "lens", "panels", "living", "reported_only"],
+  "properties": {
+    "slug": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+    "name": {"type": "string", "minLength": 2},
+    "short": {"type": "string", "minLength": 2},
+    "lens": {"type": "string", "minLength": 10, "maxLength": 160},
+    "panels": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "living": {"type": "boolean"},
+    "reported_only": {"type": "boolean"}
+  }
+}

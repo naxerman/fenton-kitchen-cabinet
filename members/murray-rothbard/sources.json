@@ -1,0 +1,83 @@
+{
+  "member": "Murray Rothbard",
+  "slug": "murray-rothbard",
+  "panels": [
+    "Liberty & Sound Money"
+  ],
+  "sources": [
+    {
+      "id": "murray-rothbard-01-what-has-government-done-to-our-money",
+      "title": "What Has Government Done to Our Money?",
+      "author": "Murray N. Rothbard",
+      "year": "1963",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": true,
+      "description": "Money's market origin, inflation and how to return to sound money.",
+      "covers": [
+        "What Has Government Done to Our Money? (part 1 of 2)",
+        "What Has Government Done to Our Money? (part 2 of 2)"
+      ]
+    },
+    {
+      "id": "murray-rothbard-02-anatomy-of-the-state",
+      "title": "Anatomy of the State",
+      "author": "Murray N. Rothbard",
+      "year": "1974",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/anatomy-of-the-state.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": false,
+      "description": "His short classic on what the state is and how it sustains itself."
+    },
+    {
+      "id": "murray-rothbard-03-the-mystery-of-banking",
+      "title": "The Mystery of Banking",
+      "author": "Murray N. Rothbard",
+      "year": "1983 (2nd ed. 2008)",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/Mystery%20of%20Banking_2.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": true,
+      "description": "Money and banking explained from first principles.",
+      "covers": [
+        "The Mystery of Banking (part 1 of 4)",
+        "The Mystery of Banking (part 2 of 4)",
+        "The Mystery of Banking (part 3 of 4)",
+        "The Mystery of Banking (part 4 of 4)"
+      ]
+    },
+    {
+      "id": "murray-rothbard-04-the-case-against-the-fed",
+      "title": "The Case Against the Fed",
+      "author": "Murray N. Rothbard",
+      "year": "1994",
+      "type": "Book (free official edition)",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://cdn.mises.org/The%20Case%20Against%20the%20Fed_3.pdf",
+      "alt_urls": [],
+      "host": "cdn.mises.org",
+      "fetch": "pdf",
+      "partial": true,
+      "description": "Fractional-reserve banking, the Fed's origins and what can be done.",
+      "covers": [
+        "The Case Against the Fed (part 1 of 2)",
+        "The Case Against the Fed (part 2 of 2)"
+      ]
+    }
+  ]
+}

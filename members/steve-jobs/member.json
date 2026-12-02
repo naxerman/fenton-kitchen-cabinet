@@ -1,0 +1,15 @@
+{
+  "slug": "steve-jobs",
+  "name": "Steve Jobs",
+  "short": "Jobs",
+  "lens": "Focus, taste, product obsession, hiring the best, saying no.",
+  "panels": [
+    "Builders",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 7,
+  "own_words_sources": 7,
+  "reported_sources": 0
+}

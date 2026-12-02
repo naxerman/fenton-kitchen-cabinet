@@ -1,0 +1,14 @@
+{
+  "slug": "alexander-the-great",
+  "name": "Alexander the Great",
+  "short": "Alexander",
+  "lens": "Boldness, leading from the front, loyalty of troops, ambition.",
+  "panels": [
+    "War Room"
+  ],
+  "living": false,
+  "reported_only": true,
+  "sources": 6,
+  "own_words_sources": 0,
+  "reported_sources": 6
+}

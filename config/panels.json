@@ -1,0 +1,108 @@
+[
+ {
+  "name": "Money & Deals",
+  "description": "Capital, deals, competition and cost.",
+  "members": [
+   "andrew-carnegie",
+   "charlie-munger",
+   "cornelius-vanderbilt",
+   "j-p-morgan",
+   "john-d-rockefeller",
+   "ray-dalio",
+   "warren-buffett"
+  ]
+ },
+ {
+  "name": "Leadership",
+  "description": "Hiring, leading, motivating, recovering.",
+  "members": [
+   "andrew-carnegie",
+   "benjamin-franklin",
+   "jensen-huang",
+   "marcus-aurelius",
+   "ray-dalio",
+   "steve-jobs",
+   "walt-disney",
+   "winston-churchill"
+  ]
+ },
+ {
+  "name": "Builders",
+  "description": "Products, invention and ambition.",
+  "members": [
+   "elon-musk",
+   "jensen-huang",
+   "leonardo-da-vinci",
+   "nikola-tesla",
+   "stan-lee",
+   "steve-jobs",
+   "walt-disney"
+  ]
+ },
+ {
+  "name": "Liberty & Sound Money",
+  "description": "Sound money, individual liberty and limited power.",
+  "members": [
+   "benjamin-franklin",
+   "friedrich-hayek",
+   "milton-friedman",
+   "murray-rothbard",
+   "satoshi-nakamoto"
+  ]
+ },
+ {
+  "name": "War Room",
+  "description": "Strategy, speed, morale and conflict.",
+  "members": [
+   "alexander-the-great",
+   "julius-caesar",
+   "napoleon-bonaparte",
+   "sun-tzu",
+   "winston-churchill"
+  ]
+ },
+ {
+  "name": "Conscience & Craft",
+  "description": "Character, duty and human nature.",
+  "members": [
+   "jesus-christ",
+   "marcus-aurelius",
+   "prophet-muhammad",
+   "william-shakespeare"
+  ]
+ },
+ {
+  "name": "Full Cabinet",
+  "description": "Everyone.",
+  "members": [
+   "alexander-the-great",
+   "andrew-carnegie",
+   "benjamin-franklin",
+   "charlie-munger",
+   "cornelius-vanderbilt",
+   "elon-musk",
+   "friedrich-hayek",
+   "j-p-morgan",
+   "jensen-huang",
+   "jesus-christ",
+   "john-d-rockefeller",
+   "julius-caesar",
+   "leonardo-da-vinci",
+   "marcus-aurelius",
+   "milton-friedman",
+   "murray-rothbard",
+   "napoleon-bonaparte",
+   "nikola-tesla",
+   "prophet-muhammad",
+   "ray-dalio",
+   "satoshi-nakamoto",
+   "stan-lee",
+   "steve-jobs",
+   "sun-tzu",
+   "walt-disney",
+   "warren-buffett",
+   "william-shakespeare",
+   "winston-churchill"
+  ]
+ }
+]

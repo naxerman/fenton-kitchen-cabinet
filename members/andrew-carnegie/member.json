@@ -1,0 +1,15 @@
+{
+  "slug": "andrew-carnegie",
+  "name": "Andrew Carnegie",
+  "short": "Carnegie",
+  "lens": "Cost-cutting, vertical integration, the gospel of wealth, giving it away.",
+  "panels": [
+    "Money & Deals",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 24,
+  "own_words_sources": 24,
+  "reported_sources": 0
+}

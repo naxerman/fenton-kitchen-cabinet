@@ -1,0 +1,100 @@
+{
+ "member": "Elon Musk",
+ "slug": "elon-musk",
+ "panels": [
+  "Builders"
+ ],
+ "sources": [
+  {
+   "id": "elon-musk-01-ted-2013-the-mind-behind-tesla-spacex-solarcity",
+   "title": "TED 2013 - The Mind Behind Tesla, SpaceX, SolarCity",
+   "author": "Elon Musk, interviewed by Chris Anderson",
+   "year": "2013",
+   "type": "Interview transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity?view=transcript",
+   "alt_urls": [],
+   "host": "www.ted.com",
+   "fetch": "html",
+   "partial": false,
+   "description": "Official TED conversation in which Musk explains why he built Tesla, SpaceX and SolarCity."
+  },
+  {
+   "id": "elon-musk-02-making-life-multiplanetary-iac-adelaide-28-septe",
+   "title": "Making Life Multiplanetary (IAC Adelaide, 28 September 2017)",
+   "author": "Elon Musk",
+   "year": "2017",
+   "type": "Official abridged transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.spacex.com/sites/spacex/files/making_life_multiplanetary_transcript_2017.pdf",
+   "alt_urls": [],
+   "host": "www.spacex.com",
+   "fetch": "manual",
+   "partial": false,
+   "description": "Musk's own IAC presentation on reusable rockets, BFR/Starship, and how to pay for a multi-planet species.",
+   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+  },
+  {
+   "id": "elon-musk-03-ted-2017-the-future-we-re-building-and-boring",
+   "title": "TED 2017 - The Future We're Building and Boring",
+   "author": "Elon Musk, interviewed by Chris Anderson",
+   "year": "2017",
+   "type": "Interview transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.ted.com/talks/elon_musk_the_future_we_re_building_and_boring?view=transcript",
+   "alt_urls": [],
+   "host": "www.ted.com",
+   "fetch": "html",
+   "partial": false,
+   "description": "Official TED conversation on tunnels, Tesla, reusable rockets, and a multi-planet future."
+  },
+  {
+   "id": "elon-musk-04-lex-fridman-podcast-neuralink-ai-autopilot-and-t",
+   "title": "Lex Fridman Podcast - Neuralink, AI, Autopilot, and the Pale Blue Dot",
+   "author": "Elon Musk, interviewed by Lex Fridman",
+   "year": "2019",
+   "type": "Interview transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://lexfridman.com/wordpress/wp-content/uploads/2019/11/elon_musk_lex_fridman_2_transcript.pdf",
+   "alt_urls": [],
+   "host": "lexfridman.com",
+   "fetch": "pdf",
+   "partial": false,
+   "description": "An official host-posted conversation in Musk's own words on Neuralink, AI, Autopilot, and exploration."
+  },
+  {
+   "id": "elon-musk-05-lex-fridman-podcast-400-war-ai-aliens-politics-p",
+   "title": "Lex Fridman Podcast 400 - War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
+   "author": "Elon Musk, interviewed by Lex Fridman",
+   "year": "2023",
+   "type": "Interview transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://lexfridman.com/elon-musk-4-transcript/",
+   "alt_urls": [],
+   "host": "lexfridman.com",
+   "fetch": "html",
+   "partial": false,
+   "description": "A long official host-posted conversation in Musk's own words on AI, politics, Tesla, and his operating style."
+  },
+  {
+   "id": "elon-musk-06-lex-fridman-podcast-438-neuralink-and-the-future",
+   "title": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
+   "author": "Elon Musk and the Neuralink team, interviewed by Lex Fridman",
+   "year": "2024",
+   "type": "Interview transcript",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/",
+   "alt_urls": [],
+   "host": "lexfridman.com",
+   "fetch": "html",
+   "partial": false,
+   "description": "Musk's own extended discussion of Neuralink, alongside his team, in an official host-posted transcript."
+  }
+ ]
+}

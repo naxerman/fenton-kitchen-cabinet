@@ -1,0 +1,22 @@
+{
+  "member": "Full Name",
+  "slug": "your-member-slug",
+  "panels": ["Leadership"],
+  "sources": [
+    {
+      "id": "your-member-slug-01-title-of-work",
+      "title": "Title of the work",
+      "author": "Full Name",
+      "year": "1900",
+      "type": "Book",
+      "role": "own-words",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/0000",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": false,
+      "description": "Why this source is useful, in one sentence."
+    }
+  ]
+}

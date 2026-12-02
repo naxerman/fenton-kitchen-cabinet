@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fenton Kitchen Cabinet</title>
+<meta name="description" content="Pull up a chair at a table of history's builders. Every quote is verified word for word against its source.">
+<meta name="theme-color" content="#14213d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <img src="logo.svg" alt="" width="40" height="40">
+  <div><h1>Fenton Kitchen Cabinet</h1><p class="tag">Ask the table. Get only what they actually said.</p></div>
+  <button id="btn-settings" class="ghost" aria-haspopup="dialog">Key &amp; model</button>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="ask" class="on">Ask</button>
+  <button role="tab" data-tab="qotd">Quote of the day</button>
+  <button role="tab" data-tab="debate">Debate of the week</button>
+  <button role="tab" data-tab="venice">Use in Venice</button>
+</nav>
+
+<main>
+<section id="picker" aria-label="Who is at the table">
+  <div class="row between">
+    <h2>At the table <span id="count" class="muted"></span></h2>
+    <div class="row gap">
+      <button id="sel-all" class="ghost">Select all</button>
+      <button id="sel-none" class="ghost">None</button>
+      <button id="share-table" class="ghost" title="Copy a link to this exact table">Copy table link</button>
+    </div>
+  </div>
+  <div id="panels" class="chips" aria-label="Preset panels"></div>
+  <input id="filter" type="search" placeholder="Filter members" aria-label="Filter members">
+  <div id="members" class="grid"></div>
+</section>
+
+<section id="tab-ask" class="tab on">
+  <form id="ask-form">
+    <label for="q">Your question</label>
+    <textarea id="q" rows="3" placeholder="Should I hire for talent or for fit? How do I think about a big acquisition? What do you do after a failure?"></textarea>
+    <div class="row gap">
+      <button type="submit" class="primary" id="go">Ask the cabinet</button>
+      <span id="mode" class="muted"></span>
+    </div>
+  </form>
+  <div id="status" class="muted" aria-live="polite"></div>
+  <div id="results"></div>
+</section>
+
+<section id="tab-qotd" class="tab"><div id="qotd"></div></section>
+<section id="tab-debate" class="tab"><div id="debate"></div></section>
+
+<section id="tab-venice" class="tab">
+  <h2>Use this table in Venice</h2>
+  <p>Venice Minds can host the same cabinet inside Venice. Copy the instructions below into your Mind's <b>Settings &rarr; System Prompt</b>. The text already lists the members you ticked above, so your Mind opens with that table.</p>
+  <div class="row gap"><button id="copy-mind" class="primary">Copy Mind instructions</button><a id="venice-guide" href="#" target="_blank" rel="noopener">Setup guide</a></div>
+  <textarea id="mind-text" rows="14" readonly></textarea>
+</section>
+</main>
+
+<footer>
+  <p>Quotes come only from the sources listed on each card. A quote is shown only if it matches its source text exactly; otherwise that member stays silent. Framing lines are the record-keeper's, never the person's.</p>
+  <p class="muted">Your key stays in this browser and is sent only to the endpoint you choose. <a id="flag-link" href="#" hidden target="_blank" rel="noopener">Flag a quote</a></p>
+</footer>
+
+<dialog id="settings">
+  <form method="dialog" id="settings-form">
+    <h2>Key &amp; model</h2>
+    <p class="muted">Optional. Without a key you still get the closest verbatim passage from each member. With a key, an AI record-keeper picks the best passage for your question; the quote is still cut from the source by the page, never typed by the AI.</p>
+    <label>Provider
+      <select id="provider">
+        <option value="https://api.venice.ai/api/v1">Venice</option>
+        <option value="https://api.openai.com/v1">OpenAI</option>
+        <option value="https://openrouter.ai/api/v1">OpenRouter</option>
+        <option value="">Custom (OpenAI-compatible)</option>
+      </select>
+    </label>
+    <label>Base URL <input id="base" type="url" placeholder="https://.../v1"></label>
+    <label>API key <input id="key" type="password" autocomplete="off" placeholder="paste your own key"></label>
+    <label class="inline"><input id="remember" type="checkbox"> Remember on this device</label>
+    <label>Model <input id="model" list="models" placeholder="model id"></label>
+    <datalist id="models"></datalist>
+    <div class="row gap"><button type="button" id="load-models" class="ghost">Load model list</button><span id="settings-msg" class="muted"></span></div>
+    <div class="row gap end"><button value="cancel" class="ghost">Close</button><button value="save" class="primary" id="save-settings">Save</button></div>
+  </form>
+</dialog>
+
+<dialog id="card-dialog">
+  <form method="dialog">
+    <canvas id="card-canvas" width="1200" height="675"></canvas>
+    <div class="row gap wrap">
+      <select id="card-size"><option value="wide">Wide 1200x675 (X post)</option><option value="square">Square 1080x1080</option></select>
+      <button type="button" id="card-download" class="primary">Download PNG</button>
+      <button type="button" id="card-share" class="ghost">Share</button>
+      <a id="card-x" class="btn ghost" target="_blank" rel="noopener">Post on X</a>
+      <button value="close" class="ghost">Close</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

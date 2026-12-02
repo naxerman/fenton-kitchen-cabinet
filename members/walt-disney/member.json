@@ -1,0 +1,15 @@
+{
+  "slug": "walt-disney",
+  "name": "Walt Disney",
+  "short": "Disney",
+  "lens": "Imagination at scale, quality, risking everything on a vision.",
+  "panels": [
+    "Builders",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 11,
+  "own_words_sources": 11,
+  "reported_sources": 0
+}

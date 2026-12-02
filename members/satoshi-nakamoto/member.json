@@ -1,0 +1,14 @@
+{
+  "slug": "satoshi-nakamoto",
+  "name": "Satoshi Nakamoto",
+  "short": "Nakamoto",
+  "lens": "Trustless systems, sound money, cryptographic proof over institutional promises.",
+  "panels": [
+    "Liberty & Sound Money"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 6,
+  "own_words_sources": 6,
+  "reported_sources": 0
+}

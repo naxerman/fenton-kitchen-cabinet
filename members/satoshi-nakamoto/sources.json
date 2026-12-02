@@ -1,0 +1,99 @@
+{
+  "member": "Satoshi Nakamoto",
+  "slug": "satoshi-nakamoto",
+  "panels": [
+    "Liberty & Sound Money"
+  ],
+  "sources": [
+    {
+      "id": "satoshi-nakamoto-01-bitcoin-a-peer-to-peer-electronic-cash-system-wh",
+      "title": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
+      "author": "Satoshi Nakamoto",
+      "year": "2008",
+      "type": "White paper",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://bitcoin.org/bitcoin.pdf",
+      "alt_urls": [],
+      "host": "bitcoin.org",
+      "fetch": "pdf",
+      "partial": false,
+      "description": "The original design paper; problem, mechanism and incentive design in his own words."
+    },
+    {
+      "id": "satoshi-nakamoto-02-emails-of-satoshi-nakamoto-cryptography-and-bitc",
+      "title": "Emails of Satoshi Nakamoto (cryptography and bitcoin-list mailing lists, and correspondents)",
+      "author": "Satoshi Nakamoto",
+      "year": "2008-2011",
+      "type": "Emails",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://satoshi.nakamotoinstitute.org/emails/",
+      "alt_urls": [],
+      "host": "satoshi.nakamotoinstitute.org",
+      "fetch": "manual",
+      "partial": false,
+      "description": "All emails attributed to Satoshi in the SNI archive, quoted text removed."
+    },
+    {
+      "id": "satoshi-nakamoto-03-forum-posts-of-satoshi-nakamoto-2009-02-11-to-20",
+      "title": "Forum posts of Satoshi Nakamoto, 2009-02-11 to 2010-06-26 (part 1 of 4)",
+      "author": "Satoshi Nakamoto",
+      "year": "2009-2010",
+      "type": "Forum posts",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://satoshi.nakamotoinstitute.org/posts/",
+      "alt_urls": [],
+      "host": "satoshi.nakamotoinstitute.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Satoshi's own forum posts (P2P Foundation, Bitcointalk), each with date and thread; others' quoted text removed."
+    },
+    {
+      "id": "satoshi-nakamoto-04-forum-posts-of-satoshi-nakamoto-2010-06-26-to-20",
+      "title": "Forum posts of Satoshi Nakamoto, 2010-06-26 to 2010-08-13 (part 2 of 4)",
+      "author": "Satoshi Nakamoto",
+      "year": "2010-2010",
+      "type": "Forum posts",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://satoshi.nakamotoinstitute.org/posts/",
+      "alt_urls": [],
+      "host": "satoshi.nakamotoinstitute.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Satoshi's own forum posts (P2P Foundation, Bitcointalk), each with date and thread; others' quoted text removed."
+    },
+    {
+      "id": "satoshi-nakamoto-05-forum-posts-of-satoshi-nakamoto-2010-08-13-to-20",
+      "title": "Forum posts of Satoshi Nakamoto, 2010-08-13 to 2010-12-10 (part 3 of 4)",
+      "author": "Satoshi Nakamoto",
+      "year": "2010-2010",
+      "type": "Forum posts",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://satoshi.nakamotoinstitute.org/posts/",
+      "alt_urls": [],
+      "host": "satoshi.nakamotoinstitute.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Satoshi's own forum posts (P2P Foundation, Bitcointalk), each with date and thread; others' quoted text removed."
+    },
+    {
+      "id": "satoshi-nakamoto-06-forum-posts-of-satoshi-nakamoto-2010-12-10-to-20",
+      "title": "Forum posts of Satoshi Nakamoto, 2010-12-10 to 2014-03-07 (part 4 of 4)",
+      "author": "Satoshi Nakamoto",
+      "year": "2010-2014",
+      "type": "Forum posts",
+      "role": "own-words",
+      "access": "free-official",
+      "url": "https://satoshi.nakamotoinstitute.org/posts/",
+      "alt_urls": [],
+      "host": "satoshi.nakamotoinstitute.org",
+      "fetch": "manual",
+      "partial": true,
+      "description": "Satoshi's own forum posts (P2P Foundation, Bitcointalk), each with date and thread; others' quoted text removed."
+    }
+  ]
+}

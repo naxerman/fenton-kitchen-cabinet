@@ -1,0 +1,9 @@
+{
+  "slug": "your-member-slug",
+  "name": "Full Name",
+  "short": "Surname",
+  "lens": "One line: what this person's record is useful for.",
+  "panels": ["Leadership"],
+  "living": false,
+  "reported_only": false
+}

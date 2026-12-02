@@ -1,0 +1,15 @@
+{
+  "slug": "winston-churchill",
+  "name": "Winston Churchill",
+  "short": "Churchill",
+  "lens": "Persistence, morale, plain speech, leadership in crisis.",
+  "panels": [
+    "War Room",
+    "Leadership"
+  ],
+  "living": false,
+  "reported_only": false,
+  "sources": 9,
+  "own_words_sources": 9,
+  "reported_sources": 0
+}

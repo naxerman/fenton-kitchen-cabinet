@@ -1,0 +1,133 @@
+{
+  "member": "Alexander the Great",
+  "slug": "alexander-the-great",
+  "panels": [
+    "War Room"
+  ],
+  "sources": [
+    {
+      "id": "alexander-the-great-01-mccrindle-the-invasion-of-india-by-alexander-the",
+      "title": "McCrindle, The Invasion of India by Alexander the Great (reported speech)",
+      "author": "Arrian, Quintus Curtius Rufus, Diodorus, Plutarch and Justin, translated by J. W. McCrindle",
+      "year": "1893 (McCrindle tr. of Arrian, Q. Curtius, Diodorus, Plutarch, Justin)",
+      "type": "Ancient histories in translation (reported speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/66388",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Translated ancient accounts of the Indian campaign, including Quintus Curtius. Alexander left no surviving writings. Every word attributed to him in this file is AS REPORTED BY the named ANCIENT AUTHOR of each section (Arrian, Curtius, Diodorus, Plutarch, Justin), writing about 300-450 years after his death; treat as reported speech, never as his own pen.",
+      "covers": [
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 1 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 2 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 3 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 4 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 5 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 6 of 7)",
+        "McCrindle - The Invasion of India by Alexander the Great (reported speech incl. Quintus Curtius) (part 7 of 7)"
+      ]
+    },
+    {
+      "id": "alexander-the-great-02-diodorus-siculus-historical-library",
+      "title": "Diodorus Siculus, Historical Library",
+      "author": "Diodorus Siculus, translated by G. Booth",
+      "year": "c. 30 BC (tr. Booth, 1814)",
+      "type": "Ancient history (reported speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/historicallibra00bootgoog",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": true,
+      "description": "Diodorus' continuous account of Alexander's whole reign (Book XVII), including his speeches and decisions as Diodorus reports them.",
+      "covers": [
+        "Diodorus Siculus, Historical Library, Book XVII: Alexander the Great (Booth translation) (part 1 of 2)",
+        "Diodorus Siculus, Historical Library, Book XVII: Alexander the Great (Booth translation) (part 2 of 2)"
+      ]
+    },
+    {
+      "id": "alexander-the-great-03-plutarch-apophthegms-of-kings-and-great-commande",
+      "title": "Plutarch, Apophthegms of Kings and Great Commanders: the sayings of Alexander (Goodwin translation)",
+      "author": "Plutarch, reporting Alexander's sayings",
+      "year": "c. AD 100 (tr. Goodwin, 1878)",
+      "type": "Ancient collection of sayings (reported speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/plutarchsmorals01plut",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": false,
+      "description": "Plutarch's collection of Alexander's one-line replies and decisions, quoted as reported (Alexander's own spoken words as the ancient source gives them).",
+      "covers": [
+        "Plutarch, Apophthegms of Kings and Great Commanders: the sayings of Alexander (Goodwin translation)",
+        "Plutarch, On the Fortune or Virtue of Alexander the Great (both orations, Goodwin translation)"
+      ]
+    },
+    {
+      "id": "alexander-the-great-04-plutarch-life-of-alexander-reported-speech",
+      "title": "Plutarch - Life of Alexander (reported speech)",
+      "author": "Plutarch, translated by Aubrey Stewart and George Long",
+      "year": "c. AD 100 (tr. Stewart and Long, 1892)",
+      "type": "Ancient biography (reported speech)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/14140",
+      "alt_urls": [],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Plutarch's character-focused life, rich in anecdotes and sayings. Alexander left no surviving writings. Every word attributed to him in this file is AS REPORTED BY PLUTARCH, writing about 400 years after his death; treat as reported speech, never as his own pen.",
+      "covers": [
+        "Plutarch - Life of Alexander (reported speech) (part 1 of 3)",
+        "Plutarch - Life of Alexander (reported speech) (part 2 of 3)",
+        "Plutarch - Life of Alexander (reported speech) (part 3 of 3)"
+      ]
+    },
+    {
+      "id": "alexander-the-great-05-arrian-the-anabasis-of-alexander-tr-chinnock-and",
+      "title": "Arrian, The Anabasis of Alexander (tr. Chinnock) and related reported speech",
+      "author": "Compiled from Arrian (tr. Chinnock) and Plutarch (tr. Stewart and Long)",
+      "year": "c. AD 100-130 (PD trs. 1884-1892)",
+      "type": "Reported speech (verbatim excerpts)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://www.gutenberg.org/ebooks/46976",
+      "alt_urls": [
+        "https://www.gutenberg.org/ebooks/14140"
+      ],
+      "host": "www.gutenberg.org",
+      "fetch": "gutenberg",
+      "partial": true,
+      "description": "Alexander's direct speech only, each excerpt labelled with the ancient author who reports it. Alexander left no surviving writings. Every word attributed to him in this file is AS REPORTED BY the ancient author named on each excerpt (Arrian or Plutarch), writing about about 400-450 years after his death; treat as reported speech, never as his own pen.",
+      "covers": [
+        "Alexander's Reported Words - verbatim speeches and sayings as reported by Arrian and Plutarch",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 1 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 2 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 3 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 4 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 5 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 6 of 7)",
+        "Arrian - The Anabasis of Alexander (reported speech) (part 7 of 7)"
+      ]
+    },
+    {
+      "id": "alexander-the-great-06-justin-s-epitome-of-trogus-books-11-and-12-alexa",
+      "title": "Justin's Epitome of Trogus, Books 11 and 12: Alexander the Great (Watson translation)",
+      "author": "Justin (epitome of Pompeius Trogus), translated by J. S. Watson",
+      "year": "c. AD 200 (tr. Watson, 1853)",
+      "type": "Ancient history (reported speech, speeches in indirect and direct form)",
+      "role": "reported",
+      "access": "public-domain",
+      "url": "https://archive.org/details/justincorneliusn00watsuoft",
+      "alt_urls": [],
+      "host": "archive.org",
+      "fetch": "archive",
+      "partial": false,
+      "description": "Third independent ancient account of Alexander's reign (Justin, Books 11-12) including the speeches and exchanges Trogus gave him."
+    }
+  ]
+}
