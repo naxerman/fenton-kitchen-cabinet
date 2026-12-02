@@ -69,8 +69,8 @@ docs/                guides, member roster, 60-second demo script
 ## Known gaps
 
 - **Thin libraries.** Cornelius Vanderbilt and Alexander the Great exist only as words reported by others (labelled "as reported by"). J. P. Morgan, John D. Rockefeller, Sun Tzu, Marcus Aurelius, Julius Caesar, Napoleon Bonaparte, Walt Disney, Charlie Munger, Elon Musk, Steve Jobs and Friedrich Hayek have few free sources. Contributions that add sources are welcome.
-- **Manual sources.** Some listed sources are index pages or collections (a speeches archive, a compiled quotes page). `fetch.py` reports them as `manual`; add the text by hand or skip them.
-- **Partial sources.** For sources marked `partial` (for example, a gospel where only the spoken lines count), extraction rules are not yet automated, so those texts are used whole and the passage picker prefers first-person lines.
+- **Manual sources.** 43 listed sources are still index pages, collections, or downloads that need a hand step. `fetch.py` reports them as `manual`; add the text by hand or skip them.
+- **Partial sources.** Jesus's spoken lines are now a red-letter extract (KJV and World English Bible, with verse citations). Other sources marked `partial` (for example Hansard, own contributions only) are not yet extracted automatically.
 - **Venice Minds cannot run the exact-match check in code.** Their protection is the copy-only instruction plus the passage number and source line. Use the CLI or the web demo for the hard guarantee.
 
 ## Contributing

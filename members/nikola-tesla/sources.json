@@ -226,10 +226,9 @@
    "url": "https://en.wikisource.org/wiki/The_Problem_of_Increasing_Human_Energy",
    "alt_urls": [],
    "host": "en.wikisource.org",
-   "fetch": "manual",
+   "fetch": "wikisource",
    "partial": false,
-   "description": "Tesla's own Century Magazine essay, from a clean public-domain Wikisource transcription.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "description": "Tesla's own Century Magazine essay, from a clean public-domain Wikisource transcription."
   },
   {
    "id": "nikola-tesla-16-the-problem-of-increasing-human-energy",
@@ -239,13 +238,13 @@
    "type": "Article",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/tesla-1900-the-problem-of-increasing-human-energy",
+   "url": "https://en.wikisource.org/wiki/The_Problem_of_Increasing_Human_Energy",
    "alt_urls": [],
-   "host": "archive.org",
+   "host": "en.wikisource.org",
    "fetch": "manual",
    "partial": false,
    "description": "Tesla's own Century Magazine essay on energy, invention, and the future of civilization.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Duplicate of the Wikisource text; not fetched twice."
   },
   {
    "id": "nikola-tesla-17-talking-with-planets",

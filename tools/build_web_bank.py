@@ -80,13 +80,18 @@ def build(slug, cap_pd, cap_free):
         # skip front matter (prefaces, translators' and editors' introductions) in long public-domain books
         if meta[c["source_id"]]["access"] == "public-domain" and span[c["source_id"]] > 100_000 and c["start"] < 0.04 * span[c["source_id"]]:
             continue
-        for p in passages(c["text"]):
-            per.setdefault(c["source_id"], {})[p] = score(p)
+        texts = [c["text"]] if c.get("ref") else list(passages(c["text"]))
+        recs = per.setdefault(c["source_id"], {})
+        for psg in texts:
+            sc = score(psg) + (1.5 if c.get("ref") and c.get("in_gospels") is not False else 0)
+            prev = recs.get(psg)
+            if prev is None or sc > prev[0]:
+                recs[psg] = (sc, c.get("ref"), c.get("in_gospels"))
     picked = {}
     for sid, d in per.items():
         free = meta[sid]["access"] == "free-official"
-        ranked = sorted(d.items(), key=lambda kv: -kv[1])
-        picked[sid] = [p for p, sc in ranked if sc > 1.0][: (cap_free if free else cap_pd)]
+        ranked = sorted(d.items(), key=lambda kv: -kv[1][0])
+        picked[sid] = [(p, info[1], info[2]) for p, info in ranked if info[0] > 1.0][: (cap_free if free else cap_pd)]
     # round-robin so no single book dominates, within the caps
     out, seen = [], set()
     total_cap = {True: cap_free, False: cap_pd}
@@ -96,13 +101,18 @@ def build(slug, cap_pd, cap_free):
         for sid in list(picked):
             if not picked[sid]:
                 continue
-            p = picked[sid].pop(0)
+            p, ref, in_gospels = picked[sid].pop(0)
             free = meta[sid]["access"] == "free-official"
             if p in seen or counts[free] >= total_cap[free]:
                 continue
             seen.add(p)
             counts[free] += 1
-            out.append({"id": hashlib.sha1((sid + p).encode()).hexdigest()[:10], "s": sid, "t": p})
+            item = {"id": hashlib.sha1((sid + p).encode()).hexdigest()[:10], "s": sid, "t": p}
+            if ref:
+                item["ref"] = ref
+            if in_gospels is False:
+                item["in_gospels"] = False
+            out.append(item)
     used = {o["s"] for o in out}
     sources = {s: {k: meta[s].get(k, "") for k in ("title", "author", "year", "url", "access", "role")} for s in used}
     return {"slug": slug, "sources": sources, "passages": out}

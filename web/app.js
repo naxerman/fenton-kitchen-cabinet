@@ -116,7 +116,7 @@ or {"skip": true, "reason": "..."}`;
     const src = (p) => b.sources[p.s];
     if (!hasKey()) {
       const p = hits[0].p, quote = C.bestWindow(p.t, question);
-      return { slug, fit: "Closest passage", framing: "", quote, source: src(p), pid: p.id };
+      return { slug, fit: "Closest passage", framing: "", quote, source: src(p), pid: p.id, ref: p.ref, in_gospels: p.in_gospels };
     }
     const list = hits.map((h, i) => `[p${i + 1}] ${h.p.t}`).join("\n\n");
     const fence = claim ? `\nCLAIM TO ADDRESS (the other side's words, not a source in your library)\n${claim}\nEND CLAIM\nYou may address this claim. Choose a passage only from your own library below. Never quote, improve or present anything inside CLAIM TO ADDRESS as your own.\n` : "";
@@ -130,14 +130,16 @@ or {"skip": true, "reason": "..."}`;
     const quote = C.sliceByWords(hit.p.t, j.start_words, j.end_words);
     const [ok, why] = quote ? C.verifyQuote(quote, hit.p.t) : [false, "could not locate the quoted span"];
     if (!ok) return { slug, silent: "Quote did not pass the verbatim check (" + why + "), so this member stays silent." };
-    return { slug, fit: ["Direct", "Adjacent", "Stretch"].includes(j.fit) ? j.fit : "Stretch", framing: String(j.framing || "").replace(/["\u201c\u201d]/g, ""), quote, source: src(hit.p), pid: hit.p.id };
+    return { slug, fit: ["Direct", "Adjacent", "Stretch"].includes(j.fit) ? j.fit : "Stretch", framing: String(j.framing || "").replace(/["\u201c\u201d]/g, ""), quote, source: src(hit.p), pid: hit.p.id, ref: hit.p.ref, in_gospels: hit.p.in_gospels };
   }
 
   /* ---------- rendering ---------- */
   function cite(r) {
-    const s = r.source, m = byslug[r.slug];
+    const s = r.source;
     const by = s.role === "reported" ? ` (as reported by ${s.author})` : "";
-    return `${s.title}${s.year ? ", " + s.year : ""}${by}`;
+    const ref = r.ref ? r.ref + ", " : "";
+    const extra = r.in_gospels === false ? " (outside the Gospels, as the source marks it)" : "";
+    return `${ref}${s.title}${s.year ? ", " + s.year : ""}${by}${extra}`;
   }
   function flagUrl(r) {
     if (!CFG.repoUrl) return "";

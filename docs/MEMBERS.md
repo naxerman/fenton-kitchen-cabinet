@@ -13,7 +13,7 @@
 | Friedrich Hayek | Dispersed knowledge, spontaneous order, sound money, limits of planning. | Liberty & Sound Money | 3 | 3 | 0 |
 | J. P. Morgan | Character as the basis of credit, deal-making, rescuing systems. | Money & Deals | 4 | 0 | 1 |
 | Jensen Huang | Betting on a platform, resilience, flat organisations, hard-won conviction. | Builders, Leadership | 9 | 9 | 0 |
-| Jesus Christ | Service, forgiveness, humility, integrity, how to treat people. | Conscience & Craft | 8 | 0 | 0 |
+| Jesus Christ | Service, forgiveness, humility, integrity, how to treat people. | Conscience & Craft | 10 | 0 | 0 |
 | John D. Rockefeller | Efficiency, cost discipline, consolidation, giving. | Money & Deals | 14 | 0 | 3 |
 | Julius Caesar | Speed, audacity, logistics, narrative control. | War Room | 1 | 0 | 0 |
 | Leonardo da Vinci | Curiosity, observation, craft, cross-discipline thinking. | Builders | 4 | 0 | 0 |

@@ -89,10 +89,15 @@ class Cabinet:
             framing = re.sub(r"[\"\u201c\u201d]", "", framing)
         src = library.sources(slug, self.root).get(chunk["source_id"], {})
         quote = re.sub(r"\s+", " ", quote).strip()
+        cite = dict(author=src.get("author", ""), title=src.get("title", ""), year=src.get("year", ""),
+                    url=src.get("url", ""), chunk_id=chunk["chunk_id"])
+        if chunk.get("ref"):
+            cite["ref"] = chunk["ref"]
+            if chunk.get("in_gospels") is False:
+                cite["in_gospels"] = False
         return dict(member=m["name"], slug=slug, status="answer", fit=fit, quote=quote, framing=framing,
                     reported=(chunk.get("role") == "reported"),
-                    citation=dict(author=src.get("author", ""), title=src.get("title", ""), year=src.get("year", ""),
-                                  url=src.get("url", ""), chunk_id=chunk["chunk_id"]),
+                    citation=cite,
                     verified=True)
 
     def _closest(self, slug, m, chunk, question):
@@ -113,10 +118,15 @@ class Cabinet:
         if chunk.get("role") == "context" or quote not in chunk["text"]:
             return dict(member=m["name"], slug=slug, status="silent", reason="no clean passage")
         src = library.sources(slug, self.root).get(chunk["source_id"], {})
+        cite = dict(author=src.get("author", ""), title=src.get("title", ""), year=src.get("year", ""),
+                    url=src.get("url", ""), chunk_id=chunk["chunk_id"])
+        if chunk.get("ref"):
+            cite["ref"] = chunk["ref"]
+            if chunk.get("in_gospels") is False:
+                cite["in_gospels"] = False
         return dict(member=m["name"], slug=slug, status="answer", fit="Stretch", quote=re.sub(r"\s+", " ", quote).strip(),
                     framing="Closest passage by keyword match; no model was used.", reported=(chunk.get("role") == "reported"),
-                    citation=dict(author=src.get("author", ""), title=src.get("title", ""), year=src.get("year", ""),
-                                  url=src.get("url", ""), chunk_id=chunk["chunk_id"]), verified=True)
+                    citation=cite, verified=True)
 
     def ask(self, question, slugs, claim=None):
         with ThreadPoolExecutor(max_workers=8) as ex:
@@ -144,7 +154,9 @@ def render(result):
         lines.append(who)
         tag = " (as reported)" if a.get("reported") else ""
         lines.append(f'  "{a["quote"]}"{tag}')
-        lines.append(f"  {c['author']}, {c['title']}, {c['year']}  <{c['url']}>")
+        ref = f"{c['ref']}, " if c.get("ref") else ""
+        extra = "" if c.get("in_gospels") is not False else " (outside the Gospels, as the source marks it)"
+        lines.append(f"  {ref}{c['author']}, {c['title']}, {c['year']}{extra}  <{c['url']}>")
         lines.append(f"  Clerk's note (not {a['member']}'s words): {a['framing']}")
         lines.append("  Verified: exact match to source text")
         lines.append("")

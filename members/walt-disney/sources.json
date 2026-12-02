@@ -14,10 +14,10 @@
    "type": "Government testimony",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://www.govinfo.gov/app/details/GOVPUB-Y1_2-ac427e66cdd2ff1a0945ec0810c70859",
+   "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y1_2-ac427e66cdd2ff1a0945ec0810c70859/html/GOVPUB-Y1_2-ac427e66cdd2ff1a0945ec0810c70859.htm",
    "alt_urls": [],
    "host": "www.govinfo.gov",
-   "fetch": "manual",
+   "fetch": "html",
    "partial": true,
    "description": "Disney's own sworn testimony about his studio, wartime films, the 1941 strike, and his views on labor and politics — one of the longest statements in his own words in the public record."
   },

@@ -20,14 +20,18 @@ INLINE_SOURCE = re.compile(r"^\[Source: .*\]\s*$", re.M)
 
 BOILER = re.compile(r"(Trending|Subscribe|Sign up|Sign in|Newsletter|Cookie|Advertisement|Read More|Read more|Related (Stories|Articles|Posts)|"
                     r"Share this|Privacy Policy|Terms of (Use|Service)|All [Rr]ights [Rr]eserved|\u00a9|Follow us|Click here|Skip to (main )?content|"
-                    r"Most Popular|Recommended|Leave a comment|Posted (by|on)|Tweet\b|Pinterest|Facebook|Instagram|Back to top)")
+                    r"Most Popular|Recommended|Leave a comment|Posted (by|on)|Tweet\b|Pinterest|Facebook|Instagram|Back to top|"
+                    r"Manage Consent|technical storage or access|View preferences|Save preferences|We use cookies|Accept  Deny)")
+
+VERSE_LINE = re.compile(r"^\[([^\]|]+)(?:\s*\|\s*in_gospels:(true|false))?\]\s+(.*)$", re.M)
 
 
 def split_units(body: str):
     """Yield (start, end) spans of paragraphs; very long paragraphs are split on sentence ends."""
     for m in re.finditer(r"\S[\s\S]*?(?=\n\s*\n|\Z)", body):
         s, e = m.start(), m.end()
-        if BOILER.search(body[s:e]) and e - s < 1500:
+        span = body[s:e]
+        if BOILER.search(span) and (e - s < 2000 or span.lower().count("consent") + span.lower().count("cookie") >= 2):
             continue
         if e - s <= TARGET:
             yield s, e
@@ -56,6 +60,12 @@ def chunk_text(body: str):
         yield cur_s, cur_e
 
 
+def verse_units(body: str):
+    """Yield (start, end, ref, in_gospels) for lines like '[Matthew 5:3-12 | in_gospels:true] Blessed...'."""
+    for m in VERSE_LINE.finditer(body):
+        yield m.start(3), m.end(3), m.group(1).strip(), (m.group(2) != "false")
+
+
 def extract(body: str, rule: dict) -> str:
     """Keep only the part of a long text between two heading lines (the last match of each), e.g. the Gospels in a whole Bible."""
     start_pat, end_pat = rule["between"]
@@ -82,12 +92,21 @@ def build(slug: str, root: Path = ROOT, corpus="corpus", index="index"):
             body = INLINE_SOURCE.sub("", raw[m.end():] if m else raw)
             if info.get("extract"):
                 body = extract(body, info["extract"])
-            for i, (s, e) in enumerate(chunk_text(body), 1):
+            if info.get("format") == "verses":
+                units = list(verse_units(body))
+            else:
+                units = [(s, e, None, None) for s, e in chunk_text(body)]
+            for i, (s, e, ref, in_gospels) in enumerate(units, 1):
                 text = body[s:e].strip()
-                if len(text) < 80:
+                min_len = 40 if ref else 80
+                if len(text) < min_len:
                     continue
-                f.write(json.dumps({"chunk_id": f"{path.stem}:{i:05d}", "member": slug, "source_id": path.stem,
-                                    "role": "context" if CONTEXT.search(text) else role, "start": s, "end": e, "text": text}) + "\n")
+                rec = {"chunk_id": f"{path.stem}:{i:05d}", "member": slug, "source_id": path.stem,
+                       "role": "context" if CONTEXT.search(text) else role, "start": s, "end": e, "text": text}
+                if ref:
+                    rec["ref"] = ref
+                    rec["in_gospels"] = bool(in_gospels)
+                f.write(json.dumps(rec) + "\n")
                 n += 1
     return n
 

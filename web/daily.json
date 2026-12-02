@@ -1,962 +1,846 @@
 [
-{
-"member": "andrew-carnegie",
-"quote": "I do not believe, up to that time, I had ever spoken a bad word in my life and seldom heard one. I knew nothing of the base and the vile. Fortunately I had always been brought in contact with good people.",
-"passage_id": "7b2936b99b",
-"source": "Autobiography of Andrew Carnegie",
-"year": "1920",
-"url": "https://www.gutenberg.org/ebooks/17976"
-},
-{
-"member": "benjamin-franklin",
-"quote": "My extraordinary quickness in composing always procured me such work as was most urgent, and which is commonly best paid; and thus my time passed away in a very pleasant manner.",
-"passage_id": "919f0ed843",
-"source": "Complete Works in Philosophy, Politics and Morals",
-"year": "1706-1790 (ed. 1806)",
-"url": "https://www.gutenberg.org/ebooks/48136"
-},
-{
-"member": "charlie-munger",
-"quote": "I drink Diet Coke. I'm sure Diet Coke shortens my life a little. But I don't give a damn if they – the last week of lying there unconscious is the way It's only the good part of life I want anyway.",
-"passage_id": "c34aefe4cc",
-"source": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-"year": "2023",
-"url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html"
-},
-{
-"member": "elon-musk",
-"quote": "We were just really trying to make people's lives easier with autonomy, but now that you mention it, I think it will be an eyeopener to people about robotics. Because most people have never seen a robot and there are hundreds of thousands of Teslas.",
-"passage_id": "7c7e1e0fac",
-"source": "Lex Fridman Podcast - Neuralink, AI, Autopilot, and the Pale Blue Dot",
-"year": "2019",
-"url": "https://lexfridman.com/wordpress/wp-content/uploads/2019/11/elon_musk_lex_fridman_2_transcript.pdf"
-},
-{
-"member": "friedrich-hayek",
-"quote": "If we strive for money, it is because money offers us the widest choice in enjoying the fruits of our efforts – once earned, we are free to spend the money as we wish.",
-"passage_id": "582ba70e6d",
-"source": "The Road to Serfdom (condensed edition)",
-"year": "1944 (IEA condensed ed.)",
-"url": "https://cdn.mises.org/Road%20to%20serfdom.pdf"
-},
-{
-"member": "j-p-morgan",
-"quote": "Still another consideration inducing large corpora- tions to appoint fiscal agents is that frequently such corporations are obliged to undertake operations of such magnitude and complexity over a series of years, that they must invoke uninterruptedly the best finan- cial advice obtainable.",
-"passage_id": "0c878f9ee8",
-"source": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
-"year": "1913",
-"url": "https://archive.org/details/letterfrommessrs00jpmorich"
-},
-{
-"member": "jensen-huang",
-"quote": "I try really hard not to have Outlook manage my life. We purposefully decide what kind of things that we want to do, we want to work on. So I try to live a life of purpose and I manage my time accordingly.",
-"passage_id": "aa592fa488",
-"source": "Stripe Sessions 2024 - A Conversation with NVIDIA's Jensen Huang",
-"year": "2024",
-"url": "https://stripe.com/sessions/2024/a-conversation-with-nvidias-jensen-huang"
-},
-{
-"member": "jesus-christ",
-"quote": "Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.",
-"passage_id": "7ebbd8e666",
-"source": "The King James Bible (Gospels, parables and discourses)",
-"year": "1611",
-"url": "https://www.gutenberg.org/ebooks/10"
-},
-{
-"member": "john-d-rockefeller",
-"quote": "Here, again, I feel that I may speak frankly and express my personal faith in its success, since I am not a member of the board, and have never attended a meeting, and the work is all done by others.",
-"passage_id": "5dd8b5a39d",
-"source": "Random Reminiscences of Men and Events",
-"year": "1909",
-"url": "https://www.gutenberg.org/ebooks/17090"
-},
-{
-"member": "julius-caesar",
-"quote": "Officers were appointed to collect it, not only in the cities, but in almost every village and fort: and whosoever of them acted with the greatest rigour and inhumanity, was esteemed the best man, and best citizen.",
-"passage_id": "05817f415f",
-"source": "Commentaries on the Civil War",
-"year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
-"url": "https://www.gutenberg.org/ebooks/10657"
-},
-{
-"member": "leonardo-da-vinci",
-"quote": "Virtue is our true wealth and the true reward of its possessor; it cannot be lost, it never deserts us until life leaves us. Hold property and external riches with fear; they often leave their possessor scorned and mocked at for having lost them.",
-"passage_id": "f47346269b",
-"source": "Thoughts on Art and Life",
-"year": "1906",
-"url": "https://www.gutenberg.org/ebooks/29904"
-},
-{
-"member": "marcus-aurelius",
-"quote": "I see that my child is sick. I do see; but that he is in danger, I do not see. Thus then always abide by the first appearances, and add nothing thyself from within, and then nothing happens to thee.",
-"passage_id": "080ab48cd4",
-"source": "Thoughts (Meditations), George Long translation",
-"year": "c. 170-180 (Long tr. 1862)",
-"url": "https://www.gutenberg.org/ebooks/15877"
-},
-{
-"member": "milton-friedman",
-"quote": "We have, it could be said, two people here and whenever two people always agree and have the same thinking, one of them at least is doing a part of the other's thinking and I do not expect people to agree with me every time.",
-"passage_id": "8efd1f6cbd",
-"source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
-"year": "1964",
-"url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
-},
-{
-"member": "murray-rothbard",
-"quote": "A most important truth about money now emerges from our discussion: money is a commodity. Learning this simple lesson is one of the world’s most important tasks. So often have people talked about money as something much more or less than this.",
-"passage_id": "2e9469ae02",
-"source": "What Has Government Done to Our Money?",
-"year": "1963",
-"url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf"
-},
-{
-"member": "napoleon-bonaparte",
-"quote": "You must know that I ought, that I can, consider only the success of my enterprise. If I could consult my heart I should be with you, or you with me; for you would be most unjust if you doubted my love and entire affection.",
-"passage_id": "0621b3b226",
-"source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
-"year": "1796-1812 (tr. 1901)",
-"url": "https://www.gutenberg.org/ebooks/37499"
-},
-{
-"member": "nikola-tesla",
-"quote": "The truth about this is that we need stimulants to do our best work under present living conditions, and that we must exercise moderation and control our appetites and inclinations in every direction.",
-"passage_id": "52000de67d",
-"source": "My Inventions",
-"year": "1919",
-"url": "https://en.wikisource.org/wiki/My_Inventions"
-},
-{
-"member": "prophet-muhammad",
-"quote": "The original audience of Mohammad’s speeches: Arabian characteristics in desert-life and town-life, poetry and religion. Mohammad’s early life, person and habits, call to preach, and work at Mekka.",
-"passage_id": "e5a409c26c",
-"source": "The Speeches and Table-Talk of the Prophet Mohammad",
-"year": "1882",
-"url": "https://www.gutenberg.org/ebooks/58426"
-},
-{
-"member": "ray-dalio",
-"quote": "A small group had concentrated into their own hands an almost complete control over other people's property, other people's money, other people's labor, other people's lives.",
-"passage_id": "0555bb00e5",
-"source": "Populism: The Phenomenon",
-"year": "2017",
-"url": "https://economicprinciples.org/downloads/bw-populism-the-phenomenon.pdf?direct=1"
-},
-{
-"member": "satoshi-nakamoto",
-"quote": "Nodes work all at once with little coordination. They do not need to be identified, since messages are not routed to any particular place and only need to be delivered on a best effort basis.",
-"passage_id": "2ec0e51dc2",
-"source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
-"year": "2008",
-"url": "https://bitcoin.org/bitcoin.pdf"
-},
-{
-"member": "stan-lee",
-"quote": "You know, I'd have to go back and re-read it. As I say, there's probably something wrong with me, because I know most people are always thinking in terms of the best and their favorite, and it's something that I almost never think about.",
-"passage_id": "0060004531",
-"source": "Hello, Culture Lovers - Stan Lee at James Madison University (The Comics Journal)",
-"year": "1978",
-"url": "https://www.tcj.com/hello-culture-lovers-stan-the-man-raps-with-marvel-maniacs-at-james-madison-university/"
-},
-{
-"member": "steve-jobs",
-"quote": "I mean, I grew up fairly middle-class, lower middle-class, and I never really cared much about money. And Apple was so successful early on in life that I was very lucky that I didn’t have to care about money then.",
-"passage_id": "c5c56dfdf8",
-"source": "All Things Digital D5 - Bill Gates and Steve Jobs",
-"year": "2007",
-"url": "https://allthingsd.com/20070531/d5-gates-jobs-transcript"
-},
-{
-"member": "sun-tzu",
-"quote": "Hence, when able to attack, we must seem unable; when using our forces, we must seem inactive; when we are near, we must make the enemy believe we are far away; when far away, we must make him believe we are near.",
-"passage_id": "a4f9bdb557",
-"source": "The Art of War (Lionel Giles translation, basic text)",
-"year": "c. 500 BC (Giles tr. 1910)",
-"url": "https://www.gutenberg.org/ebooks/17405"
-},
-{
-"member": "walt-disney",
-"quote": "I came out here and my first thing was that Roy had helped me and I wanted Roy and I to be partners, that was all, I mean, we just wanted to be partners—I wanted it.",
-"passage_id": "9362d65880",
-"source": "In Walt's Own Words: His Brother Roy (Pete Martin interview excerpts)",
-"year": "2014",
-"url": "https://www.waltdisney.org/blog/walts-own-words-his-brother-roy"
-},
-{
-"member": "warren-buffett",
-"quote": "All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks. (The two best investments were wedding rings.",
-"passage_id": "cb1fabb257",
-"source": "Berkshire Hathaway Chairman's Letters 2010",
-"year": "2010",
-"url": "https://www.berkshirehathaway.com/letters/letters.html"
-},
-{
-"member": "winston-churchill",
-"quote": "Never once did I see his composure disturbed. He never opened up, never unbent. Never once, until a very dark day for me, did I learn that my work had met with favour in his eyes.",
-"passage_id": "f6a0f559c9",
-"source": "The World Crisis",
-"year": "1923",
-"url": "https://www.gutenberg.org/ebooks/59794"
-},
-{
-"member": "andrew-carnegie",
-"quote": "If any Government did, the people would not be slow to repeat the needed lesson that we of our race have government of the people, for the people, and by the people, and Governments are only agents.",
-"passage_id": "5b16136514",
-"source": "Speech at the Annual Meeting of the Peace Society, Guildhall, London, 24 May 1910",
-"year": "1910",
-"url": "https://archive.org/details/speechatannualme00carn"
-},
-{
-"member": "benjamin-franklin",
-"quote": "From this period I began to contract acquaintance with such young people of the town as were fond of reading, and spent my evenings with them agreeably, while at the same time I gained money by my industry, and, thanks to my frugality, lived contented.",
-"passage_id": "0f2a367f67",
-"source": "Complete Works in Philosophy, Politics and Morals",
-"year": "1706-1790 (ed. 1806)",
-"url": "https://www.gutenberg.org/ebooks/48136"
-},
-{
-"member": "charlie-munger",
-"quote": "I was just awestruck by Lon Fuller. I have never been awestruck by any other teacher in my whole life, including some gifted mathematicians and physicists who did some remarkable things. But Fuller really, really had an impact-- he really changed my life.",
-"passage_id": "2ce7e3d6e3",
-"source": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-"year": "2023",
-"url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html"
-},
-{
-"member": "elon-musk",
-"quote": "We were doing four person quake tournaments and I was the second best person on the team and the actual best person that… We were actually winning, we would’ve come first, except the best person on the team.",
-"passage_id": "c23b3357c6",
-"source": "Lex Fridman Podcast 400 - War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
-"year": "2023",
-"url": "https://lexfridman.com/elon-musk-4-transcript/"
-},
-{
-"member": "friedrich-hayek",
-"quote": "The correlation between aggregate demand and total employment, for instance, may only be approximate, but as it is the only one on which we have quantitative data, it is accepted as the only causal connection that counts.",
-"passage_id": "ed9ab89a74",
-"source": "The Pretence of Knowledge (Nobel Prize Lecture)",
-"year": "1974",
-"url": "https://www.nobelprize.org/prizes/economic-sciences/1974/hayek/lecture/"
-},
-{
-"member": "j-p-morgan",
-"quote": "Such an idea excites the public mind to demand the correction of a fancied situation which does not and, in our belief, never can exist.",
-"passage_id": "0e2e306c9d",
-"source": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
-"year": "1913",
-"url": "https://archive.org/details/letterfrommessrs00jpmorich"
-},
-{
-"member": "jensen-huang",
-"quote": "There are people in the financing business, and we’d rather work with all the people in the financing business than be a financier ourselves. Our goal is to focus on what we do, keep our business model as simple as possible, and support our ecosystem.",
-"passage_id": "a7f903752e",
-"source": "Dwarkesh Patel Podcast - Jensen Huang on TPU competition, China, and NVIDIA's supply-chain moat",
-"year": "2025",
-"url": "https://dwarkesh.com/p/jensen-huang"
-},
-{
-"member": "jesus-christ",
-"quote": "To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.",
-"passage_id": "7ebbd8e666",
-"source": "The King James Bible (Gospels, parables and discourses)",
-"year": "1611",
-"url": "https://www.gutenberg.org/ebooks/10"
-},
-{
-"member": "john-d-rockefeller",
-"quote": "Our successful business men as a class, and the exceptions only prove the truth of the assertion, have a high standard of honour. I have sometimes been tempted to say that our clergymen could gain by knowing the essentials of business life better.",
-"passage_id": "af6bfc0c24",
-"source": "Random Reminiscences of Men and Events",
-"year": "1909",
-"url": "https://www.gutenberg.org/ebooks/17090"
-},
-{
-"member": "julius-caesar",
-"quote": "Nothing was omitted which could be thought of for the ornament of the gates, roads, and every place through which Caesar was to pass. All the people with their children went out to meet him.",
-"passage_id": "d1ccd7f28f",
-"source": "Commentaries on the Civil War",
-"year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
-"url": "https://www.gutenberg.org/ebooks/10657"
-},
-{
-"member": "leonardo-da-vinci",
-"quote": "Virtue is our true wealth and the true reward of its possessor; it cannot be lost, it never deserts us until life leaves us.",
-"passage_id": "f47346269b",
-"source": "Thoughts on Art and Life",
-"year": "1906",
-"url": "https://www.gutenberg.org/ebooks/29904"
-},
-{
-"member": "marcus-aurelius",
-"quote": "I do see; but that he is in danger, I do not see. Thus then always abide by the first appearances, and add nothing thyself from within, and then nothing happens to thee.",
-"passage_id": "080ab48cd4",
-"source": "Thoughts (Meditations), George Long translation",
-"year": "c. 170-180 (Long tr. 1862)",
-"url": "https://www.gutenberg.org/ebooks/15877"
-},
-{
-"member": "milton-friedman",
-"quote": "I t handles hundreds of billions of dollars of Government money every year. I t makes no report on its expenditures. I t doesn't make any report to the Government of the cancellation and destruction of money, paper money.",
-"passage_id": "b7ff217da0",
-"source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
-"year": "1964",
-"url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
-},
-{
-"member": "murray-rothbard",
-"quote": "Money, they insist, is diﬀerent; it must be supplied by government and regulated by government. They never think of state control of money as interference in the free market; a free market in money is unthinkable to them.",
-"passage_id": "7634611a61",
-"source": "What Has Government Done to Our Money?",
-"year": "1963",
-"url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf"
-},
-{
-"member": "napoleon-bonaparte",
-"quote": "Far from you I cannot live, the happiness of my life is near my gentle Josephine. Think of me! Write me often, very often: in absence it is the only remedy: it is cruel, but, I hope, will be only temporary.",
-"passage_id": "200c14c3f5",
-"source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
-"year": "1796-1812 (tr. 1901)",
-"url": "https://www.gutenberg.org/ebooks/37499"
-},
-{
-"member": "nikola-tesla",
-"quote": "Thomson of my work, but I must confess that in his conclusion he makes a most astounding statement as to the motives of his critical remarks. I have never for a moment thought that his remarks would be dictated by anything but friendly motives.",
-"passage_id": "87ba3d98b2",
-"source": "Experiments with Alternate Currents of Very High Frequency and Their Application to Methods of Artificial Illumination",
-"year": "1891",
-"url": "https://en.wikisource.org/wiki/Experiments_with_Alternate_Currents_of_Very_High_Frequency_and_Their_Application_to_Methods_of_Artificial_Illumination"
-},
-{
-"member": "prophet-muhammad",
-"quote": "The Korān is capable of adequate representation in small compass and approximately chronological order. The original audience of Mohammad’s speeches: Arabian characteristics in desert-life and town-life, poetry and religion. Mohammad’s early life, person and habits, call to preach, and work at Mekka.",
-"passage_id": "e5a409c26c",
-"source": "The Speeches and Table-Talk of the Prophet Mohammad",
-"year": "1882",
-"url": "https://www.gutenberg.org/ebooks/58426"
-},
-{
-"member": "ray-dalio",
-"quote": "I am, however, confident that people who prefer savoring life over working hard will work and produce differently in ways that we should understand.",
-"passage_id": "4454438ff9",
-"source": "The Great Powers Index: 2024",
-"year": "2024",
-"url": "https://economicprinciples.org/downloads/DalioRay_Power_Index_Appendix.pdf?direct=1"
-},
-{
-"member": "satoshi-nakamoto",
-"quote": "The network is robust in its unstructured simplicity. Nodes work all at once with little coordination. They do not need to be identified, since messages are not routed to any particular place and only need to be delivered on a best effort basis.",
-"passage_id": "2ec0e51dc2",
-"source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
-"year": "2008",
-"url": "https://bitcoin.org/bitcoin.pdf"
-},
-{
-"member": "stan-lee",
-"quote": "As I say, there's probably something wrong with me, because I know most people are always thinking in terms of the best and their favorite, and it's something that I almost never think about.",
-"passage_id": "0060004531",
-"source": "Hello, Culture Lovers - Stan Lee at James Madison University (The Comics Journal)",
-"year": "1978",
-"url": "https://www.tcj.com/hello-culture-lovers-stan-the-man-raps-with-marvel-maniacs-at-james-madison-university/"
-},
-{
-"member": "steve-jobs",
-"quote": "I have a great respect for incremental improvement, and I’ve done that sort of thing in my life, but I’ve always been attracted to the more revolutionary changes. I don’t know why.",
-"passage_id": "7f81e3c0ab",
-"source": "Rolling Stone Interview - Steve Jobs in 1994",
-"year": "1994",
-"url": "https://www.rollingstone.com/culture/culture-news/steve-jobs-in-1994-the-rolling-stone-interview-237824/"
-},
-{
-"member": "sun-tzu",
-"quote": "Hence, when able to attack, we must seem unable; when using our forces, we must seem inactive; when we are near, we must make the enemy believe we are far away; when far away, we must make him believe we are near.",
-"passage_id": "1d2039b294",
-"source": "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes",
-"year": "c. 500 BC (Giles tr. 1910)",
-"url": "https://archive.org/details/artofwaroldestmi00suntuoft"
-},
-{
-"member": "walt-disney",
-"quote": "Next time we’ll continue our tour by heading over to the Rivers of America in Frontierland to explore the Mark Twain Riverboat and the Golden Horseshoe Saloon… That is unless the Holiday Season leads us off our itinerary to discover yet another Disneyland Quintessential Classic!",
-"passage_id": "082e6143db",
-"source": "Walt Disney Family Museum: 1954 television introduction and Snow White Grotto remarks",
-"year": "1954",
-"url": "https://www.waltdisney.org/blog/disneyland-quintessential-classics-snow-white"
-},
-{
-"member": "warren-buffett",
-"quote": "If we lose money on our derivatives, it will be my fault. Our derivatives dealings require our counterparties to make payments to us when contracts are initiated. Berkshire therefore always holds the money, which leaves us assuming no meaningful counterparty risk.",
-"passage_id": "d94174fe5f",
-"source": "Berkshire Hathaway Chairman's Letters 2008",
-"year": "2008",
-"url": "https://www.berkshirehathaway.com/letters/letters.html"
-},
-{
-"member": "winston-churchill",
-"quote": "In retrospect these years form not only the least agreeable, but the only barren and unhappy period of my life. I was happy as a child with my toys in my nursery. I have been happier every year since I became a man.",
-"passage_id": "faa4f2607f",
-"source": "A Roving Commission - My Early Life (U.S. edition)",
-"year": "1930",
-"url": "https://archive.org/details/rovingcommissino001321mbp"
-},
-{
-"member": "andrew-carnegie",
-"quote": "The man who never makes mistakes never makes anything. The only point the wise man guards is not to make the same mistake twice; the first time never counts with the successful man.",
-"passage_id": "5a9e4b300a",
-"source": "James Watt",
-"year": "1905",
-"url": "https://archive.org/details/jameswatt00carnuoft"
-},
-{
-"member": "benjamin-franklin",
-"quote": "Franklin has indeed now and then acquainted me of your welfare, which I am always glad to hear of. It is, I fear, partly, if not altogether, my fault, that our correspondence has not been regularly continued.",
-"passage_id": "c708e32525",
-"source": "Complete Works in Philosophy, Politics and Morals",
-"year": "1706-1790 (ed. 1806)",
-"url": "https://www.gutenberg.org/ebooks/48137"
-},
-{
-"member": "charlie-munger",
-"quote": "I have never been awestruck by any other teacher in my whole life, including some gifted mathematicians and physicists who did some remarkable things. But Fuller really, really had an impact-- he really changed my life. He almost made me a law professor.",
-"passage_id": "2ce7e3d6e3",
-"source": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-"year": "2023",
-"url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html"
-},
-{
-"member": "elon-musk",
-"quote": "We were doing four person quake tournaments and I was the second best person on the team and the actual best person that… We were actually winning, we would’ve come first, except the best person on the team. His computer crashed halfway through the game.",
-"passage_id": "c23b3357c6",
-"source": "Lex Fridman Podcast 400 - War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
-"year": "2023",
-"url": "https://lexfridman.com/elon-musk-4-transcript/"
-},
-{
-"member": "friedrich-hayek",
-"quote": "Hence some freedom in choosing our work is probably even more important for our happiness than freedom to spend our income during our hours of leisure. Even in the best of worlds this freedom will be limited.",
-"passage_id": "323cdf760e",
-"source": "The Road to Serfdom (condensed edition)",
-"year": "1944 (IEA condensed ed.)",
-"url": "https://cdn.mises.org/Road%20to%20serfdom.pdf"
-},
-{
-"member": "j-p-morgan",
-"quote": "When it is remembered that literally hundreds of corporations in this country are now obliged to borrow annually sums of a million dollars and upwards apiece, it is obvious that the size of our banks must grow to keep pace with this demand.",
-"passage_id": "f608b41dab",
-"source": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
-"year": "1913",
-"url": "https://archive.org/details/letterfrommessrs00jpmorich"
-},
-{
-"member": "jensen-huang",
-"quote": "Somehow, I’ve always found... I want to say joy, but that’s not quite right. I just, everything that I was doing, I wanted to do the best I could.",
-"passage_id": "5f2d81a9dc",
-"source": "Stripe Sessions 2024 - A Conversation with NVIDIA's Jensen Huang",
-"year": "2024",
-"url": "https://stripe.com/sessions/2024/a-conversation-with-nvidias-jensen-huang"
-},
-{
-"member": "jesus-christ",
-"quote": "Jesus answered. Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the trutlL Every one that is of the truth heareth my voice.",
-"passage_id": "b9fd3457c1",
-"source": "Thomas Jefferson - The Life and Morals of Jesus of Nazareth (the Jefferson Bible)",
-"year": "1904",
-"url": "https://archive.org/details/lifemoralsofjesu00jeff"
-},
-{
-"member": "john-d-rockefeller",
-"quote": "Of detail work I feel I have done my full share. As I began my business life as a bookkeeper, I learned to have great respect for figures and facts, no matter how small they were.",
-"passage_id": "912b52f0ec",
-"source": "Random Reminiscences of Men and Events",
-"year": "1909",
-"url": "https://www.gutenberg.org/ebooks/17090"
-},
-{
-"member": "julius-caesar",
-"quote": "Nothing was omitted which could be thought of for the ornament of the gates, roads, and every place through which Caesar was to pass. All the people with their children went out to meet him. Sacrifices were offered up in every quarter.",
-"passage_id": "d1ccd7f28f",
-"source": "Commentaries on the Civil War",
-"year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
-"url": "https://www.gutenberg.org/ebooks/10657"
-},
-{
-"member": "leonardo-da-vinci",
-"quote": "I cannot here enter into the remarkable history of this work; I can only give an account of what has been preserved to us of Leonardo's scheme and preparations for executing it.",
-"passage_id": "7dc5f852cd",
-"source": "The Notebooks of Leonardo da Vinci (Richter)",
-"year": "1888",
-"url": "https://www.gutenberg.org/ebooks/5000"
-},
-{
-"member": "marcus-aurelius",
-"quote": "Throwing away then all things, hold to these only which are few; and besides, bear in mind that every man lives only this present time, which is an indivisible point, and that all the rest of his life is either past or it is uncertain.",
-"passage_id": "58868697b4",
-"source": "Thoughts (Meditations), George Long translation",
-"year": "c. 170-180 (Long tr. 1862)",
-"url": "https://www.gutenberg.org/ebooks/15877"
-},
-{
-"member": "milton-friedman",
-"quote": "I am not sure it is the best device for doing it. I t seems to me that by and large, however, we should use that monetary instrument which has the best chance of helping us on economic stability.",
-"passage_id": "5bf3bc5d90",
-"source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
-"year": "1964",
-"url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
-},
-{
-"member": "murray-rothbard",
-"quote": "Money, moreover, is the economic area most encrusted and entangled with centuries of government meddling. Many people—many economists—usually devoted to the free market stop short at money. Money, they insist, is diﬀerent; it must be supplied by government and regulated by government.",
-"passage_id": "7634611a61",
-"source": "What Has Government Done to Our Money?",
-"year": "1963",
-"url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf"
-},
-{
-"member": "napoleon-bonaparte",
-"quote": "You must know me very ill! I cannot believe it! You to whom nature has given intelligence, tenderness, and beauty, you who alone can rule my heart, you who doubtless know only too well the unlimited power you hold over me!",
-"passage_id": "5268619b89",
-"source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
-"year": "1796-1812 (tr. 1901)",
-"url": "https://www.gutenberg.org/ebooks/37499"
-},
-{
-"member": "nikola-tesla",
-"quote": "Possibly, had it not been for that early powerful impression, I might not have followed up the little spark I obtained with my coil and never developed my best invention, the true history of which I'll tell here for the first time.",
-"passage_id": "9016e4387b",
-"source": "My Inventions",
-"year": "1919",
-"url": "https://en.wikisource.org/wiki/My_Inventions"
-},
-{
-"member": "prophet-muhammad",
-"quote": "The original audience of Mohammad’s speeches: Arabian characteristics in desert-life and town-life, poetry and religion. Mohammad’s early life, person and habits, call to preach, and work at Mekka. The three periods of Mekka speeches.",
-"passage_id": "e5a409c26c",
-"source": "The Speeches and Table-Talk of the Prophet Mohammad",
-"year": "1882",
-"url": "https://www.gutenberg.org/ebooks/58426"
-},
-{
-"member": "ray-dalio",
-"quote": "I am, however, confident that people who prefer savoring life over working hard will work and produce differently in ways that we should understand.",
-"passage_id": "9ecc762274",
-"source": "Productivity and Structural Reform: Why Countries Succeed and Fail",
-"year": "2013",
-"url": "https://economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf?direct=1"
-},
-{
-"member": "satoshi-nakamoto",
-"quote": "Each node works on finding a difficult proof-of-work for its block. When a node finds a proof-of-work, it broadcasts the block to all nodes. Nodes accept the block only if all transactions in it are valid and not already spent.",
-"passage_id": "0297b34f92",
-"source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
-"year": "2008",
-"url": "https://bitcoin.org/bitcoin.pdf"
-},
-{
-"member": "stan-lee",
-"quote": "I hated teenagers in comics because they were always sidekicks. And I always felt if I were a superhero, there's no way I'd pal around with some teenager, you know. At the very least people would talk.",
-"passage_id": "98bbf0b811",
-"source": "Morning Edition - Stan Lee on Realism in the World of Comic Heroes",
-"year": "2006",
-"url": "https://text.npr.org/6684820"
-},
-{
-"member": "steve-jobs",
-"quote": "I have a great respect for incremental improvement, and I’ve done that sort of thing in my life, but I’ve always been attracted to the more revolutionary changes. I don’t know why. Because they’re harder.",
-"passage_id": "7f81e3c0ab",
-"source": "Rolling Stone Interview - Steve Jobs in 1994",
-"year": "1994",
-"url": "https://www.rollingstone.com/culture/culture-news/steve-jobs-in-1994-the-rolling-stone-interview-237824/"
-},
-{
-"member": "sun-tzu",
-"quote": "There are always roads that must be avoided ; forces that must not be attacked ; castles that must not be besieged ; ground that must not be chosen for encounter ; orders from the lord that must not be obeyed.",
-"passage_id": "c27a8cd267",
-"source": "The Book of War: Captain E. F. Calthrop's translation of Sun Tzu (Sonshi) and Wu Tzu, 1908",
-"year": "c. 500 BC (Calthrop tr. 1908)",
-"url": "https://archive.org/details/bookofwarmilitar00suntuoft"
-},
-{
-"member": "walt-disney",
-"quote": "Roy, not knowing the business, he didn’t know what we were in. But Roy had a faith in me—the same as he did when I was in Kansas City and he’d send me those checks.",
-"passage_id": "4dddf955f3",
-"source": "In Walt's Own Words: His Brother Roy (Pete Martin interview excerpts)",
-"year": "2014",
-"url": "https://www.waltdisney.org/blog/walts-own-words-his-brother-roy"
-},
-{
-"member": "warren-buffett",
-"quote": "All things considered, the third best investment I ever made was the purchase of my home, though I would have made far more money had I instead rented and used the purchase money to buy stocks.",
-"passage_id": "cb1fabb257",
-"source": "Berkshire Hathaway Chairman's Letters 2010",
-"year": "2010",
-"url": "https://www.berkshirehathaway.com/letters/letters.html"
-},
-{
-"member": "winston-churchill",
-"quote": "Unaided we could never reach the shore. I was not only an easy, but a fast swimmer, having represented my House at Harrow, when our team defeated all comers. I now swam for life.",
-"passage_id": "c671231d27",
-"source": "A Roving Commission - My Early Life (U.S. edition)",
-"year": "1930",
-"url": "https://archive.org/details/rovingcommissino001321mbp"
-},
-{
-"member": "andrew-carnegie",
-"quote": "The man who never makes mistakes never makes anything. The only point the wise man guards is not to make the same mistake twice; the first time never counts with the successful man. He both forgives and forgets that.",
-"passage_id": "5a9e4b300a",
-"source": "James Watt",
-"year": "1905",
-"url": "https://archive.org/details/jameswatt00carnuoft"
-},
-{
-"member": "benjamin-franklin",
-"quote": "Mrs. Franklin has indeed now and then acquainted me of your welfare, which I am always glad to hear of. It is, I fear, partly, if not altogether, my fault, that our correspondence has not been regularly continued.",
-"passage_id": "c708e32525",
-"source": "Complete Works in Philosophy, Politics and Morals",
-"year": "1706-1790 (ed. 1806)",
-"url": "https://www.gutenberg.org/ebooks/48137"
-},
-{
-"member": "charlie-munger",
-"quote": "The reason we didn't is the idea of disappointing a lot of people who had trusted us when we were young under a thing that left us. If we lost three quarters of our money, we were still very rich.",
-"passage_id": "67ea5e525e",
-"source": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-"year": "2023",
-"url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html"
-},
-{
-"member": "elon-musk",
-"quote": "I hope they beat it and they crush it, double it if they can, just because on one hand it’s only going to push me to be better because I’m super competitive. I want other people to push me.",
-"passage_id": "efa9de1f4c",
-"source": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
-"year": "2024",
-"url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/"
-},
-{
-"member": "friedrich-hayek",
-"quote": "Here competition comes in. For regulation of an industry-by government, regulatory agency, or rule-can be defended only if the industry is not regulated by competition. In general, competition will deliver the best attainable outcome.",
-"passage_id": "2793eec885",
-"source": "Denationalisation of Money - The Argument Refined",
-"year": "1976 (3rd ed. 1990)",
-"url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf"
-},
-{
-"member": "j-p-morgan",
-"quote": "The only genuine power which an individual, or a group of individuals, can gain is that arising from the confidence reposed in him or them by the community.",
-"passage_id": "0a2aad9c7c",
-"source": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
-"year": "1913",
-"url": "https://archive.org/details/letterfrommessrs00jpmorich"
-},
-{
-"member": "jensen-huang",
-"quote": "We purposefully decide what kind of things that we want to do, we want to work on. So I try to live a life of purpose and I manage my time accordingly.",
-"passage_id": "aa592fa488",
-"source": "Stripe Sessions 2024 - A Conversation with NVIDIA's Jensen Huang",
-"year": "2024",
-"url": "https://stripe.com/sessions/2024/a-conversation-with-nvidias-jensen-huang"
-},
-{
-"member": "jesus-christ",
-"quote": "Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the trutlL Every one that is of the truth heareth my voice.",
-"passage_id": "b9fd3457c1",
-"source": "Thomas Jefferson - The Life and Morals of Jesus of Nazareth (the Jefferson Bible)",
-"year": "1904",
-"url": "https://archive.org/details/lifemoralsofjesu00jeff"
-},
-{
-"member": "john-d-rockefeller",
-"quote": "Only the uninformed could make such an assertion. It has and always has had, and always will have, hundreds of active competitors; it has lived only because it has managed its affairs well and economically and with great vigour.",
-"passage_id": "f3694917b4",
-"source": "Random Reminiscences of Men and Events",
-"year": "1909",
-"url": "https://www.gutenberg.org/ebooks/17090"
-},
-{
-"member": "julius-caesar",
-"quote": "The number of the people is countless, and their buildings exceedingly numerous, for the most part very like those of the Gauls: the number of cattle is great. They use either brass or iron rings, determined at a certain weight, as their money.",
-"passage_id": "342ad2655c",
-"source": "Commentaries on the Civil War",
-"year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
-"url": "https://www.gutenberg.org/ebooks/10657"
-},
-{
-"member": "leonardo-da-vinci",
-"quote": "Both have been lost in some wholly inexplicable manner. I cannot here enter into the remarkable history of this work; I can only give an account of what has been preserved to us of Leonardo's scheme and preparations for executing it.",
-"passage_id": "7dc5f852cd",
-"source": "The Notebooks of Leonardo da Vinci (Richter)",
-"year": "1888",
-"url": "https://www.gutenberg.org/ebooks/5000"
-},
-{
-"member": "marcus-aurelius",
-"quote": "There is no rule of life contained in the precept that a man should pursue his own happiness. Many men think that they are seeking happiness when they are only seeking the gratification of some particular passion, the strongest that they have.",
-"passage_id": "38fabf613b",
-"source": "Thoughts (Meditations), George Long translation",
-"year": "c. 170-180 (Long tr. 1862)",
-"url": "https://www.gutenberg.org/ebooks/15877"
-},
-{
-"member": "milton-friedman",
-"quote": "We always hear about our obligation to transfer gold to other countries, but we never hear anything about our privilege to make other countries transfer gold to us. Do you know about the gold contracts that we have with other countries, Dr.",
-"passage_id": "7ca5be4674",
-"source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
-"year": "1964",
-"url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
-},
-{
-"member": "murray-rothbard",
-"quote": "Of all the economic problems, money is possibly the most tangled, and perhaps where we most need perspective. Money, moreover, is the economic area most encrusted and entangled with centuries of government meddling. Many people—many economists—usually devoted to the free market stop short at money.",
-"passage_id": "7634611a61",
-"source": "What Has Government Done to Our Money?",
-"year": "1963",
-"url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf"
-},
-{
-"member": "napoleon-bonaparte",
-"quote": "The ailments, the passions of men influence me only when I imagine they may reach you, my dear. May my good genius, which has always preserved me in the midst of great dangers, surround you, enfold you, while I will face my fate unguarded.",
-"passage_id": "ced9da7a34",
-"source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
-"year": "1796-1812 (tr. 1901)",
-"url": "https://www.gutenberg.org/ebooks/37499"
-},
-{
-"member": "nikola-tesla",
-"quote": "Although in those few instances, of which I have retained agreeable memory, my words have met with a generous reception, I never deceived myself, and knew quite well that my success was not due to any excellency in the rhetorical or demonstrative art.",
-"passage_id": "c973f26565",
-"source": "On Electricity",
-"year": "1891",
-"url": "https://en.wikisource.org/wiki/On_Electricity"
-},
-{
-"member": "prophet-muhammad",
-"quote": "O ye people! ye wrong your own souls only for the enjoyment of the life of this world: then to us shall ye return; and we will tell you what ye have done.",
-"passage_id": "9830c7e0f4",
-"source": "The Speeches and Table-Talk of the Prophet Mohammad",
-"year": "1882",
-"url": "https://www.gutenberg.org/ebooks/58426"
-},
-{
-"member": "ray-dalio",
-"quote": "Of course achievement means different things to different people. When I talk about a society that values achievement I imagine one where its people prioritize professional success, creating thriving businesses and building economic security versus other goals like enjoying leisure.",
-"passage_id": "c13f82aa93",
-"source": "Productivity and Structural Reform: Why Countries Succeed and Fail",
-"year": "2013",
-"url": "https://economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf?direct=1"
-},
-{
-"member": "satoshi-nakamoto",
-"quote": "The network timestamps transactions by hashing them into an ongoing chain of hash-based proof-of-work, forming a record that cannot be changed without redoing the proof-of-work.",
-"passage_id": "8290d263a3",
-"source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
-"year": "2008",
-"url": "https://bitcoin.org/bitcoin.pdf"
-},
-{
-"member": "stan-lee",
-"quote": "I wanted to make him as realistic as possible. I hated teenagers in comics because they were always sidekicks. And I always felt if I were a superhero, there's no way I'd pal around with some teenager, you know.",
-"passage_id": "98bbf0b811",
-"source": "Morning Edition - Stan Lee on Realism in the World of Comic Heroes",
-"year": "2006",
-"url": "https://text.npr.org/6684820"
-},
-{
-"member": "steve-jobs",
-"quote": "You know, I’m sure Bill was like me in this way. I mean, I grew up fairly middle-class, lower middle-class, and I never really cared much about money.",
-"passage_id": "c5c56dfdf8",
-"source": "All Things Digital D5 - Bill Gates and Steve Jobs",
-"year": "2007",
-"url": "https://allthingsd.com/20070531/d5-gates-jobs-transcript"
-},
-{
-"member": "sun-tzu",
-"quote": "I am ashamed to say that I only read my ancestor's work from a literary point of view, without comprehending the military technique.",
-"passage_id": "38c8a6368c",
-"source": "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes",
-"year": "c. 500 BC (Giles tr. 1910)",
-"url": "https://archive.org/details/artofwaroldestmi00suntuoft"
-},
-{
-"member": "walt-disney",
-"quote": "When we first came out with Snow White, there were people who felt that it was for children.",
-"passage_id": "aab26f4210",
-"source": "In Walt's Own Words: Adults Seeing Disney Films (Pete Martin interview excerpts)",
-"year": "2014",
-"url": "https://www.waltdisney.org/blog/walts-own-words-adults-seeing-disney-films"
-},
-{
-"member": "warren-buffett",
-"quote": "Altering my behavior is not an easy task (ask my family). I had enjoyed reasonable success without Charlie’s input, so why should I listen to a lawyer who had never spent a day in business school (when – ahem – I had attended three).",
-"passage_id": "62f9f9f319",
-"source": "Berkshire Hathaway Chairman's Letters 2014 (part 1 of 2)",
-"year": "2014",
-"url": "https://www.berkshirehathaway.com/letters/letters.html"
-},
-{
-"member": "winston-churchill",
-"quote": "Even if I could not hit the ball at all and could only hold a stick in my hand, they thought that with my knowledge of the game and of our team-play I should give the best chance of success.",
-"passage_id": "052973d17c",
-"source": "A Roving Commission - My Early Life (U.S. edition)",
-"year": "1930",
-"url": "https://archive.org/details/rovingcommissino001321mbp"
-},
-{
-"member": "andrew-carnegie",
-"quote": "We have before us the work of our own day and generation, and only this can we push forward during our lives. To this it is our duty to devote ourselves, leaving the work of the distant future to our successors.",
-"passage_id": "5089ca9ad2",
-"source": "Problems of To-day: Wealth, Labor, Socialism",
-"year": "1908",
-"url": "https://archive.org/details/problemsoftodayw00carnuoft"
-},
-{
-"member": "benjamin-franklin",
-"quote": "My vanity was flattered by this success; but my father checked my exultation, by ridiculing my productions, and telling me that versifiers were always poor. I thus escaped the misfortune of being a very wretched poet.",
-"passage_id": "3f6e192892",
-"source": "Complete Works in Philosophy, Politics and Morals",
-"year": "1706-1790 (ed. 1806)",
-"url": "https://www.gutenberg.org/ebooks/48136"
-},
-{
-"member": "charlie-munger",
-"quote": "I'm sure Diet Coke shortens my life a little. But I don't give a damn if they – the last week of lying there unconscious is the way It's only the good part of life I want anyway.",
-"passage_id": "c34aefe4cc",
-"source": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-"year": "2023",
-"url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html"
-},
-{
-"member": "elon-musk",
-"quote": "I’ve heard from other people that on lookers, I guess the two girls that pulled me out of the water were two of my best friends.",
-"passage_id": "2736cec085",
-"source": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
-"year": "2024",
-"url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/"
-},
-{
-"member": "friedrich-hayek",
-"quote": "In this sense I will admit that my radical proposal concerning money will probably be practicable only as part of a much more far-reaching change in our political institutions, but an essential part of such a reform which will be recognised as necessary before long.",
-"passage_id": "5efa8d147e",
-"source": "Denationalisation of Money - The Argument Refined",
-"year": "1976 (3rd ed. 1990)",
-"url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf"
-},
-{
-"member": "j-p-morgan",
-"quote": "A great business, well conceived as to interior organization, frequently goes on the rocks for failure to obtain broad and strong financial guidance.",
-"passage_id": "09f341b111",
-"source": "Letter from Messrs. J. P. Morgan & Co. to the Pujo Committee (Feb 25, 1913)",
-"year": "1913",
-"url": "https://archive.org/details/letterfrommessrs00jpmorich"
-},
-{
-"member": "jensen-huang",
-"quote": "There are people in the financing business, and we’d rather work with all the people in the financing business than be a financier ourselves.",
-"passage_id": "a7f903752e",
-"source": "Dwarkesh Patel Podcast - Jensen Huang on TPU competition, China, and NVIDIA's supply-chain moat",
-"year": "2025",
-"url": "https://dwarkesh.com/p/jensen-huang"
-},
-{
-"member": "jesus-christ",
-"quote": "I am a Christian in the only sense in which he wished any one to be; sincerely attached to his doctrines, in preference to all others; ascribing to himself every human excellence, and be- lieving he never claimed any other.",
-"passage_id": "c6c4d4a7b0",
-"source": "Thomas Jefferson - The Life and Morals of Jesus of Nazareth (the Jefferson Bible)",
-"year": "1904",
-"url": "https://archive.org/details/lifemoralsofjesu00jeff"
-},
-{
-"member": "john-d-rockefeller",
-"quote": "If this were true, we should be a nation of money hoarders instead of spenders. Nor do I admit that we are so small-minded a people as to be jealous of the success of others.",
-"passage_id": "c17936f7ad",
-"source": "Random Reminiscences of Men and Events",
-"year": "1909",
-"url": "https://www.gutenberg.org/ebooks/17090"
-},
-{
-"member": "julius-caesar",
-"quote": "At which we have more reason to be surprised than other men; for they can only appreciate the elegance and correctness with which he finished them, while we know with what ease and expedition.",
-"passage_id": "9db9774a01",
-"source": "Commentaries on the Civil War",
-"year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
-"url": "https://www.gutenberg.org/ebooks/10657"
-},
-{
-"member": "leonardo-da-vinci",
-"quote": "Experience never errs; it is only your judgements that err, ye who look to her for effects which our experiments cannot produce. Because given a principle, that which ensues from it is necessarily the true consequence of that principle, unless it be impeded.",
-"passage_id": "492cdcfd5e",
-"source": "Thoughts on Art and Life",
-"year": "1906",
-"url": "https://www.gutenberg.org/ebooks/29904"
-},
-{
-"member": "marcus-aurelius",
-"quote": "Every man should live in such a way as to discharge his duty, and to trouble himself about nothing else. He should live such a life that he shall always be ready for death, and shall depart content when the summons comes.",
-"passage_id": "77c2f945b2",
-"source": "Thoughts (Meditations), George Long translation",
-"year": "c. 170-180 (Long tr. 1862)",
-"url": "https://www.gutenberg.org/ebooks/15877"
-},
-{
-"member": "milton-friedman",
-"quote": "The very essence of a central bank is the money-creating power. The foundation of the money-creating power lies in the fundamental fact of economic life that a central bank can write a check on itself.",
-"passage_id": "9698062843",
-"source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
-"year": "1964",
-"url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
-},
-{
-"member": "murray-rothbard",
-"quote": "Money, after all, can neither be eaten nor used up in production. The money-commodity, functioning as money, can only be used in exchange, in facilitating the transfer of goods and services, and in making economic calculation possible.",
-"passage_id": "6e6209942d",
-"source": "The Case Against the Fed",
-"year": "1994",
-"url": "https://cdn.mises.org/The%20Case%20Against%20the%20Fed_3.pdf"
-},
-{
-"member": "napoleon-bonaparte",
-"quote": "I should be vexed and uneasy to know that you were so miserable and so isolated at Mayence. You must know that I ought, that I can, consider only the success of my enterprise.",
-"passage_id": "0621b3b226",
-"source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
-"year": "1796-1812 (tr. 1901)",
-"url": "https://www.gutenberg.org/ebooks/37499"
-},
-{
-"member": "nikola-tesla",
-"quote": "I soon discovered that my best comfort was attained if I simply went on in my vision farther and farther, getting new impressions all the time, and so I began to travel—of course, in my mind.",
-"passage_id": "17ef76db5e",
-"source": "My Inventions",
-"year": "1919",
-"url": "https://en.wikisource.org/wiki/My_Inventions"
-},
-{
-"member": "prophet-muhammad",
-"quote": "I follow only what is revealed to me: verily I fear if I disobey my Lord the torment of the great Day.",
-"passage_id": "2b1d7e59f5",
-"source": "The Speeches and Table-Talk of the Prophet Mohammad",
-"year": "1882",
-"url": "https://www.gutenberg.org/ebooks/58426"
-},
-{
-"member": "ray-dalio",
-"quote": "Savoring Life Versus Achieving It makes intuitive sense to us that those who value achievement over savoring the fruits of life will be more successful in finding ways to work harder and smarter to become more prosperous.",
-"passage_id": "c13f82aa93",
-"source": "Productivity and Structural Reform: Why Countries Succeed and Fail",
-"year": "2013",
-"url": "https://economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf?direct=1"
-},
-{
-"member": "satoshi-nakamoto",
-"quote": "To modify a past block, an attacker would have to redo the proof-of-work of the block and all blocks after it and then catch up with and surpass the work of the honest nodes.",
-"passage_id": "f589f4f9c0",
-"source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
-"year": "2008",
-"url": "https://bitcoin.org/bitcoin.pdf"
-},
-{
-"member": "stan-lee",
-"quote": "I hated teenagers in comics because they were always sidekicks. And I always felt if I were a superhero, there's no way I'd pal around with some teenager, you know.",
-"passage_id": "98bbf0b811",
-"source": "Morning Edition - Stan Lee on Realism in the World of Comic Heroes",
-"year": "2006",
-"url": "https://text.npr.org/6684820"
-}
+ {
+  "member": "warren-buffett",
+  "quote": "Our goal is more modest: we simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
+  "passage_id": "warren-buffett-06-berkshire-hathaway-chairman-s-letters-1986:00047",
+  "source": "Berkshire Hathaway Chairman's Letters 1986",
+  "year": "1986",
+  "url": "https://www.berkshirehathaway.com/letters/letters.html"
+ },
+ {
+  "member": "warren-buffett",
+  "quote": "In fact, when we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.",
+  "passage_id": "warren-buffett-08-berkshire-hathaway-chairman-s-letters-1988:00045",
+  "source": "Berkshire Hathaway Chairman's Letters 1988",
+  "year": "1988",
+  "url": "https://www.berkshirehathaway.com/letters/letters.html"
+ },
+ {
+  "member": "warren-buffett",
+  "quote": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+  "passage_id": "warren-buffett-09-berkshire-hathaway-chairman-s-letters-1989:00082",
+  "source": "Berkshire Hathaway Chairman's Letters 1989",
+  "year": "1989",
+  "url": "https://www.berkshirehathaway.com/letters/letters.html"
+ },
+ {
+  "member": "warren-buffett",
+  "quote": "Whatever the cost, it would underscore the truth of Ben’s adage: Price is what you pay, value is what you get.",
+  "passage_id": "warren-buffett-32-berkshire-hathaway-chairman-s-letters-2013:00085",
+  "source": "Berkshire Hathaway Chairman's Letters 2013",
+  "year": "2013",
+  "url": "https://www.berkshirehathaway.com/letters/letters.html"
+ },
+ {
+  "member": "steve-jobs",
+  "quote": "But one of the ways that I believe people express their appreciation to the rest of humanity is to make something wonderful and put it out there.",
+  "passage_id": "steve-jobs-07-make-something-wonderful-preface-and:00276",
+  "source": "Make Something Wonderful - Preface and Part I (1976-1985)",
+  "year": "2023",
+  "url": "https://stevejobsarchive.com/publications/download"
+ },
+ {
+  "member": "steve-jobs",
+  "quote": "Your time is limited, so don’t waste it living someone else’s life.",
+  "passage_id": "steve-jobs-07-make-something-wonderful-preface-and:00196",
+  "source": "Make Something Wonderful - Preface and Part I (1976-1985)",
+  "year": "2023",
+  "url": "https://stevejobsarchive.com/publications/download"
+ },
+ {
+  "member": "steve-jobs",
+  "quote": "And the only way to do great work is to love what you do.",
+  "passage_id": "steve-jobs-07-make-something-wonderful-preface-and:00193",
+  "source": "Make Something Wonderful - Preface and Part I (1976-1985)",
+  "year": "2023",
+  "url": "https://stevejobsarchive.com/publications/download"
+ },
+ {
+  "member": "steve-jobs",
+  "quote": "And most impor­tant, have the courage to follow your heart and intuition.",
+  "passage_id": "steve-jobs-07-make-something-wonderful-preface-and:00196",
+  "source": "Make Something Wonderful - Preface and Part I (1976-1985)",
+  "year": "2023",
+  "url": "https://stevejobsarchive.com/publications/download"
+ },
+ {
+  "member": "j-p-morgan",
+  "quote": "Because a man I do not trust could not get money from me on all the bonds in Christendom.",
+  "passage_id": "j-p-morgan-03-testimony-before-the-pujo-committee-money-trust-:00222",
+  "source": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 2 of 2)",
+  "year": "1912",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/money_trust/montru_pt15.pdf"
+ },
+ {
+  "member": "sun-tzu",
+  "quote": "All warfare is based on deception.",
+  "passage_id": "sun-tzu-03-the-art-of-war-complete-giles-1910-edition-with-:00123",
+  "source": "The Art of War, complete Giles 1910 edition with the Chinese commentators and Giles's critical notes",
+  "year": "c. 500 BC (Giles tr. 1910)",
+  "url": "https://archive.org/details/artofwaroldestmi00suntuoft"
+ },
+ {
+  "member": "sun-tzu",
+  "quote": "Hence the saying: If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+  "passage_id": "sun-tzu-02-the-art-of-war-lionel-giles-translation-basic-te:00011",
+  "source": "The Art of War (Lionel Giles translation, basic text)",
+  "year": "c. 500 BC (Giles tr. 1910)",
+  "url": "https://www.gutenberg.org/ebooks/17405"
+ },
+ {
+  "member": "satoshi-nakamoto",
+  "quote": "The root problem with conventional currency is all the trust that's required to make it work.",
+  "passage_id": "satoshi-nakamoto-02-emails-of-satoshi-nakamoto-cryptography-and-bitc:00059",
+  "source": "Emails of Satoshi Nakamoto (cryptography and bitcoin-list mailing lists, and correspondents)",
+  "year": "2008-2011",
+  "url": "https://satoshi.nakamotoinstitute.org/emails/"
+ },
+ {
+  "member": "satoshi-nakamoto",
+  "quote": "Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments.",
+  "passage_id": "satoshi-nakamoto-01-bitcoin-a-peer-to-peer-electronic-cash-system-wh:00003",
+  "source": "Bitcoin - A Peer-to-Peer Electronic Cash System (white paper)",
+  "year": "2008",
+  "url": "https://bitcoin.org/bitcoin.pdf"
+ },
+ {
+  "member": "benjamin-franklin",
+  "quote": "\"One to-day is worth two to-morrows,\" as Poor Richard says, and farther, \"Never leave that till to-morrow, which you can do to-day.\"--If you were a servant, would you not be ashamed that a good master should catch you idle?",
+  "passage_id": "benjamin-franklin-03-the-way-to-wealth-father-abraham-s-speech-from-p:00009",
+  "source": "The Way to Wealth (Father Abraham's Speech, from Poor Richard Improved)",
+  "year": "1758",
+  "url": "https://www.gutenberg.org/ebooks/43855"
+ },
+ {
+  "member": "andrew-carnegie",
+  "quote": "The man who dies thus rich dies disgraced",
+  "passage_id": "andrew-carnegie-06-wealth-the-gospel-of-wealth-north-american-revie:00031",
+  "source": "Wealth (The Gospel of Wealth, North American Review)",
+  "year": "1889",
+  "url": "https://en.wikisource.org/wiki/The_North_American_Review/Volume_148/Issue_391/Wealth"
+ },
+ {
+  "member": "walt-disney",
+  "quote": "I only hope that we never lose sight of one thing - that it was all started by a mouse",
+  "passage_id": "walt-disney-02-walt-disney-family-museum-1954-television-introd:00009",
+  "source": "Walt Disney Family Museum: 1954 television introduction and Snow White Grotto remarks",
+  "year": "1954",
+  "url": "https://www.waltdisney.org/blog/disneyland-quintessential-classics-snow-white"
+ },
+ {
+  "member": "jesus-christ",
+  "quote": "Blessed are the merciful: for they shall obtain mercy.",
+  "passage_id": "jesus-christ-09-words-of-jesus-kjv-red-letter-ebible-usfm:00003",
+  "source": "Words of Jesus, red-letter extract (KJV, eBible USFM)",
+  "year": "1611/1769",
+  "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+  "ref": "Matthew 5:3-10"
+ },
+ {
+  "member": "jesus-christ",
+  "quote": "Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.",
+  "passage_id": "jesus-christ-09-words-of-jesus-kjv-red-letter-ebible-usfm:00024",
+  "source": "Words of Jesus, red-letter extract (KJV, eBible USFM)",
+  "year": "1611/1769",
+  "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+  "ref": "Matthew 7:11-14"
+ },
+ {
+  "member": "jesus-christ",
+  "quote": "No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other.",
+  "passage_id": "jesus-christ-09-words-of-jesus-kjv-red-letter-ebible-usfm:00019",
+  "source": "Words of Jesus, red-letter extract (KJV, eBible USFM)",
+  "year": "1611/1769",
+  "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+  "ref": "Matthew 6:24-26"
+ },
+ {
+  "member": "jesus-christ",
+  "quote": "If ye continue in my word, then are ye my disciples indeed; And ye shall know the truth, and the truth shall make you free.",
+  "passage_id": "jesus-christ-09-words-of-jesus-kjv-red-letter-ebible-usfm:00362",
+  "source": "Words of Jesus, red-letter extract (KJV, eBible USFM)",
+  "year": "1611/1769",
+  "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+  "ref": "John 8:29-36"
+ },
+ {
+  "member": "elon-musk",
+  "quote": "So I think the smart move here is to make life multiplanetary while it’s possible to do so.",
+  "passage_id": "elon-musk-05-lex-fridman-podcast-400-war-ai-aliens-politics-p:00046",
+  "source": "Lex Fridman Podcast 400 - War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
+  "year": "2023",
+  "url": "https://lexfridman.com/elon-musk-4-transcript/"
+ },
+ {
+  "member": "andrew-carnegie",
+  "quote": "The old Arabian proverb, \"That all things fear Time, but Time fears the Pyramids,\" holds good no longer, for \" the tooth of Time \" is slowly but surely disintegrating even these masses.",
+  "passage_id": "andrew-carnegie-02-round-the-world:00619",
+  "source": "Round the World",
+  "year": "1884",
+  "url": "https://archive.org/details/roundworld00carn"
+ },
+ {
+  "member": "andrew-carnegie",
+  "quote": "His life he could give and would give that the nation should live ; that was his duty ; victory might come or defeat, that was not his affair.",
+  "passage_id": "andrew-carnegie-03-triumphant-democracy-or-fifty-years-march-of-the:00127",
+  "source": "Triumphant Democracy; or, Fifty Years' March of the Republic",
+  "year": "1886",
+  "url": "https://archive.org/details/triumphantdemocr00carniala"
+ },
+ {
+  "member": "andrew-carnegie",
+  "quote": "F. non-political work of, 286. power of Supreme Court, Farms, area occupied by, 80, 254, 255. 142. power of, United States and capital invested in, 128.",
+  "passage_id": "andrew-carnegie-03-triumphant-democracy-or-fifty-years-march-of-the:00986",
+  "source": "Triumphant Democracy; or, Fifty Years' March of the Republic",
+  "year": "1886",
+  "url": "https://archive.org/details/triumphantdemocr00carniala"
+ },
+ {
+  "member": "andrew-carnegie",
+  "quote": "Jefferson on, 72. local in Iowa, 69. F. non-political work of, 286. power of Supreme Court, Farms, area occupied by, 80, 254, 255. 142. power of, United States and capital invested in, 128.",
+  "passage_id": "andrew-carnegie-03-triumphant-democracy-or-fifty-years-march-of-the:00986",
+  "source": "Triumphant Democracy; or, Fifty Years' March of the Republic",
+  "year": "1886",
+  "url": "https://archive.org/details/triumphantdemocr00carniala"
+ },
+ {
+  "member": "benjamin-franklin",
+  "quote": "My fine crab-tree walking-stick, with a gold head curiously wrought in the form of the cap of Liberty, I give to my friend, and the friend of mankind, General Washington.",
+  "passage_id": "benjamin-franklin-01-complete-works-in-philosophy-politics-and-morals:00324",
+  "source": "Complete Works in Philosophy, Politics and Morals",
+  "year": "1706-1790 (ed. 1806)",
+  "url": "https://www.gutenberg.org/ebooks/48136"
+ },
+ {
+  "member": "benjamin-franklin",
+  "quote": "I have introduced it here, as being one of the means on which I had to count for success in my business, every member exerting himself to procure work for us.",
+  "passage_id": "benjamin-franklin-01-complete-works-in-philosophy-politics-and-morals:00175",
+  "source": "Complete Works in Philosophy, Politics and Morals",
+  "year": "1706-1790 (ed. 1806)",
+  "url": "https://www.gutenberg.org/ebooks/48136"
+ },
+ {
+  "member": "benjamin-franklin",
+  "quote": "The account we received of his life and character from some old people at Ecton, I remember, struck you as something extraordinary, from its similarity to what you knew of mine.",
+  "passage_id": "benjamin-franklin-04-autobiography-of-benjamin-franklin:00034",
+  "source": "Autobiography of Benjamin Franklin",
+  "year": "1771-1790 (pub. 1791-1868)",
+  "url": "https://www.gutenberg.org/ebooks/20203"
+ },
+ {
+  "member": "benjamin-franklin",
+  "quote": "His lectures were well attended, and gave great satisfaction; and after some time he went thro' the colonies, exhibiting them in every capital town, and pick'd up some money.",
+  "passage_id": "benjamin-franklin-04-autobiography-of-benjamin-franklin:00413",
+  "source": "Autobiography of Benjamin Franklin",
+  "year": "1771-1790 (pub. 1791-1868)",
+  "url": "https://www.gutenberg.org/ebooks/20203"
+ },
+ {
+  "member": "charlie-munger",
+  "quote": "CORT operates at a positive cash Öow. During 2001 it reduced its line-of-credit debt by $32 million and invested an additional $20 million in business expansion through acquisitions of several small businesses.",
+  "passage_id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003:00118",
+  "source": "Wesco Financial Chairman's Letters 1997-2003",
+  "year": "1997-2003",
+  "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html"
+ },
+ {
+  "member": "charlie-munger",
+  "quote": "The foregoing $248-per-share book value approximates liquidation value assuming that all Wesco's non-security assets would liquidate, after taxes, at book value.",
+  "passage_id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003:00025",
+  "source": "Wesco Financial Chairman's Letters 1997-2003",
+  "year": "1997-2003",
+  "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html"
+ },
+ {
+  "member": "charlie-munger",
+  "quote": "Instead, each dollar of book value at Wesco continues plainly to provide much less intrinsic value than a similar dollar of book value at Berkshire Hathaway.",
+  "passage_id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003:00029",
+  "source": "Wesco Financial Chairman's Letters 1997-2003",
+  "year": "1997-2003",
+  "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html"
+ },
+ {
+  "member": "charlie-munger",
+  "quote": "The foregoing $312-per-share book value approximates liquidation value assuming that all Wesco's non-security assets would liquidate, after taxes, at book value.",
+  "passage_id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003:00054",
+  "source": "Wesco Financial Chairman's Letters 1997-2003",
+  "year": "1997-2003",
+  "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html"
+ },
+ {
+  "member": "elon-musk",
+  "quote": "Just to brag on the team a little bit, I work with a lot of exceptional people, and it requires the team being absolutely laser-focused on the user, and what will be the best for them.",
+  "passage_id": "elon-musk-06-lex-fridman-podcast-438-neuralink-and-the-future:00383",
+  "source": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
+  "year": "2024",
+  "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/"
+ },
+ {
+  "member": "elon-musk",
+  "quote": "Just about your own life, what to you is a measure of success in your life?",
+  "passage_id": "elon-musk-06-lex-fridman-podcast-438-neuralink-and-the-future:00077",
+  "source": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
+  "year": "2024",
+  "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/"
+ },
+ {
+  "member": "elon-musk",
+  "quote": "The same way, if you give me a new mouse and I move it, I learn very quickly about its sensitivity, so I learn to move it slower.",
+  "passage_id": "elon-musk-06-lex-fridman-podcast-438-neuralink-and-the-future:00148",
+  "source": "Lex Fridman Podcast 438 - Neuralink and the Future of Humanity",
+  "year": "2024",
+  "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/"
+ },
+ {
+  "member": "friedrich-hayek",
+  "quote": "The 'money illusion', i.e. the belief that money represents a constant value, could arise only because it was useless to worry about changes in the value of money so long as one could not do anything about it.",
+  "passage_id": "friedrich-hayek-03-denationalisation-of-money-the-argument-refined:00250",
+  "source": "Denationalisation of Money - The Argument Refined",
+  "year": "1976 (3rd ed. 1990)",
+  "url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf"
+ },
+ {
+  "member": "friedrich-hayek",
+  "quote": "Money which is current only because people have been forced to accept it is wholly different from money that has come to be accepted because people trust the issuer to keep it stable.",
+  "passage_id": "friedrich-hayek-03-denationalisation-of-money-the-argument-refined:00291",
+  "source": "Denationalisation of Money - The Argument Refined",
+  "year": "1976 (3rd ed. 1990)",
+  "url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf"
+ },
+ {
+  "member": "friedrich-hayek",
+  "quote": "The economic freedom which is the prerequisite of any other freedom cannot be the freedom from economic care which the socialists promise us and which can be obtained only by relieving us of the power of choice.",
+  "passage_id": "friedrich-hayek-01-the-road-to-serfdom-condensed-edition:00109",
+  "source": "The Road to Serfdom (condensed edition)",
+  "year": "1944 (IEA condensed ed.)",
+  "url": "https://cdn.mises.org/Road%20to%20serfdom.pdf"
+ },
+ {
+  "member": "friedrich-hayek",
+  "quote": "Four uses of money (i) Cash purchases (ii) Holding reserves for future payments (iii) Standard of deferred payments (iv) A reliable unit of account XIII WHICH VALUE OF MONEY?",
+  "passage_id": "friedrich-hayek-03-denationalisation-of-money-the-argument-refined:00003",
+  "source": "Denationalisation of Money - The Argument Refined",
+  "year": "1976 (3rd ed. 1990)",
+  "url": "https://cdn.mises.org/Denationalisation%20of%20Money%20The%20Argument%20Refined_5.pdf"
+ },
+ {
+  "member": "j-p-morgan",
+  "quote": "What I say is this, that control is a thing, particularly in money, and you are talking about a money control—now, there is nothing m the world that you can make a trust on money.",
+  "passage_id": "j-p-morgan-03-testimony-before-the-pujo-committee-money-trust-:00125",
+  "source": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 2 of 2)",
+  "year": "1912",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/money_trust/montru_pt15.pdf"
+ },
+ {
+  "member": "j-p-morgan",
+  "quote": "The Mutual Life Insurance Co. had approximately $353,000,000, the Equitable Life Assurance Association had approximately $330,000,000, and the Metropolitan Life Insurance Co. had approximately $75,000,000.",
+  "passage_id": "j-p-morgan-02-testimony-before-the-pujo-committee-money-trust-:00014",
+  "source": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 1 of 2)",
+  "year": "1912",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/money_trust/montru_pt14.pdf"
+ },
+ {
+  "member": "j-p-morgan",
+  "quote": "HOW did its business compare with that of the Xew York Life and the Mutual Life ?",
+  "passage_id": "j-p-morgan-02-testimony-before-the-pujo-committee-money-trust-:00025",
+  "source": "Testimony before the Pujo Committee (Money Trust Investigation), December 18-19, 1912 (part 1 of 2)",
+  "year": "1912",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/money_trust/montru_pt14.pdf"
+ },
+ {
+  "member": "jensen-huang",
+  "quote": "Like it’s an actual thing that brings value, and it brings different kinds of value, different amounts of value to different people with value.",
+  "passage_id": "jensen-huang-09-lex-fridman-podcast-494-nvidia-the-ai-revolution:00101",
+  "source": "Lex Fridman Podcast 494 - NVIDIA, the AI Revolution, and Leadership",
+  "year": "2026",
+  "url": "https://lexfridman.com/jensen-huang-transcript/"
+ },
+ {
+  "member": "jensen-huang",
+  "quote": "The world of tasks doing work—productive, generative AI work, generative intelligent work—that market size is enormous.",
+  "passage_id": "jensen-huang-01-acquired-podcast-nvidia-ceo-jensen-huang:00073",
+  "source": "Acquired Podcast - NVIDIA CEO Jensen Huang",
+  "year": "2023",
+  "url": "https://www.acquired.fm/episodes/jensen-huang"
+ },
+ {
+  "member": "jensen-huang",
+  "quote": "Let’s give some to CoreWeave, let’s give some to Crusoe, let’s give some to Lambda.” Why is it good for Nvidia? First of all, would you agree with this characterization of fracturing the market?",
+  "passage_id": "jensen-huang-05-dwarkesh-patel-podcast-jensen-huang-on-tpu-compe:00045",
+  "source": "Dwarkesh Patel Podcast - Jensen Huang on TPU competition, China, and NVIDIA's supply-chain moat",
+  "year": "2025",
+  "url": "https://dwarkesh.com/p/jensen-huang"
+ },
+ {
+  "member": "jensen-huang",
+  "quote": "What he said to me the last time as he decided to invest in our company, he says, if you lose my money, I’ll kill you.",
+  "passage_id": "jensen-huang-01-acquired-podcast-nvidia-ceo-jensen-huang:00060",
+  "source": "Acquired Podcast - NVIDIA CEO Jensen Huang",
+  "year": "2023",
+  "url": "https://www.acquired.fm/episodes/jensen-huang"
+ },
+ {
+  "member": "john-d-rockefeller",
+  "quote": "The zest of the work is maintained by something better than the mere accumulation of money, and, as I think I have said elsewhere, the standards of business are high and are getting better all the time.",
+  "passage_id": "john-d-rockefeller-04-random-reminiscences-of-men-and-events:00085",
+  "source": "Random Reminiscences of Men and Events",
+  "year": "1909",
+  "url": "https://www.gutenberg.org/ebooks/17090"
+ },
+ {
+  "member": "john-d-rockefeller",
+  "quote": "Let us erect a foundation, a Trust, and engage directors who will make it a life work to manage, with our personal cooeperation, this business of benevolence properly and effectively.",
+  "passage_id": "john-d-rockefeller-04-random-reminiscences-of-men-and-events:00242",
+  "source": "Random Reminiscences of Men and Events",
+  "year": "1909",
+  "url": "https://www.gutenberg.org/ebooks/17090"
+ },
+ {
+  "member": "john-d-rockefeller",
+  "quote": "Flagler as a possible partner, and made him an offer to come with us and give up his commission business.",
+  "passage_id": "john-d-rockefeller-04-random-reminiscences-of-men-and-events:00017",
+  "source": "Random Reminiscences of Men and Events",
+  "year": "1909",
+  "url": "https://www.gutenberg.org/ebooks/17090"
+ },
+ {
+  "member": "john-d-rockefeller",
+  "quote": "My methods of attending to business matters differed from those of most well-conducted merchants of my time and allowed me more freedom.",
+  "passage_id": "john-d-rockefeller-04-random-reminiscences-of-men-and-events:00034",
+  "source": "Random Reminiscences of Men and Events",
+  "year": "1909",
+  "url": "https://www.gutenberg.org/ebooks/17090"
+ },
+ {
+  "member": "john-d-rockefeller",
+  "quote": "About this time I began to go out and solicit business--a branch of work I had never before attempted.",
+  "passage_id": "john-d-rockefeller-04-random-reminiscences-of-men-and-events:00054",
+  "source": "Random Reminiscences of Men and Events",
+  "year": "1909",
+  "url": "https://www.gutenberg.org/ebooks/17090"
+ },
+ {
+  "member": "julius-caesar",
+  "quote": "XXXVII.--The same intelligence was brought to Curio; but for some time he could not give credit to it, because he had so great confidence in his own good fortune.",
+  "passage_id": "julius-caesar-01-commentaries-on-the-civil-war:00768",
+  "source": "Commentaries on the Civil War",
+  "year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
+  "url": "https://www.gutenberg.org/ebooks/10657"
+ },
+ {
+  "member": "julius-caesar",
+  "quote": "A forum which Caesar built out of the products of his last campaign, by way of a present to the Roman people, cost him--for the ground merely on which it stood-- nearly eight hundred thousand pounds.",
+  "passage_id": "julius-caesar-01-commentaries-on-the-civil-war:00016",
+  "source": "Commentaries on the Civil War",
+  "year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
+  "url": "https://www.gutenberg.org/ebooks/10657"
+ },
+ {
+  "member": "julius-caesar",
+  "quote": "Valerius Caburus, a young man of the highest courage and accomplishments (whose father had been presented with the freedom of the city by C.",
+  "passage_id": "julius-caesar-01-commentaries-on-the-civil-war:00118",
+  "source": "Commentaries on the Civil War",
+  "year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
+  "url": "https://www.gutenberg.org/ebooks/10657"
+ },
+ {
+  "member": "julius-caesar",
+  "quote": "Valerius Procillus, the son of C. Valerius Caburus, a young man of the highest courage and accomplishments (whose father had been presented with the freedom of the city by C.",
+  "passage_id": "julius-caesar-01-commentaries-on-the-civil-war:00118",
+  "source": "Commentaries on the Civil War",
+  "year": "c. 49-48 BC (tr. McDevitte and Bohn, 1869)",
+  "url": "https://www.gutenberg.org/ebooks/10657"
+ },
+ {
+  "member": "leonardo-da-vinci",
+  "quote": "Make the rule and give the measurement of each muscle, and give the reasons of all their functions, and in which way they work and what makes them work &c.",
+  "passage_id": "leonardo-da-vinci-02-the-notebooks-of-leonardo-da-vinci-richter:00811",
+  "source": "The Notebooks of Leonardo da Vinci (Richter)",
+  "year": "1888",
+  "url": "https://www.gutenberg.org/ebooks/5000"
+ },
+ {
+  "member": "leonardo-da-vinci",
+  "quote": "Again, it is well that you should often leave off work and take a little relaxation, because, when you come back to it you are a better judge; for sitting too close at work may greatly deceive you.",
+  "passage_id": "leonardo-da-vinci-02-the-notebooks-of-leonardo-da-vinci-richter:00445",
+  "source": "The Notebooks of Leonardo da Vinci (Richter)",
+  "year": "1888",
+  "url": "https://www.gutenberg.org/ebooks/5000"
+ },
+ {
+  "member": "leonardo-da-vinci",
+  "quote": "Just as courage imperils life, fear protects it. Threats alone are the weapons of the threatened man.",
+  "passage_id": "leonardo-da-vinci-02-the-notebooks-of-leonardo-da-vinci-richter:01122",
+  "source": "The Notebooks of Leonardo da Vinci (Richter)",
+  "year": "1888",
+  "url": "https://www.gutenberg.org/ebooks/5000"
+ },
+ {
+  "member": "leonardo-da-vinci",
+  "quote": "Thought, moreover, expressed itself outwardly in proportion to its power over the individual and his time of life.",
+  "passage_id": "leonardo-da-vinci-04-thoughts-on-art-and-life:00011",
+  "source": "Thoughts on Art and Life",
+  "year": "1906",
+  "url": "https://www.gutenberg.org/ebooks/29904"
+ },
+ {
+  "member": "marcus-aurelius",
+  "quote": "Do the things external which fall upon thee distract thee? Give thyself time to learn something new and good, and cease to be whirled around.",
+  "passage_id": "marcus-aurelius-01-thoughts-meditations-george-long-translation:00171",
+  "source": "Thoughts (Meditations), George Long translation",
+  "year": "c. 170-180 (Long tr. 1862)",
+  "url": "https://www.gutenberg.org/ebooks/15877"
+ },
+ {
+  "member": "marcus-aurelius",
+  "quote": "A black character, a womanish character, a stubborn character, bestial, childish, animal, stupid, counterfeit, scurrilous, fraudulent, tyrannical.",
+  "passage_id": "marcus-aurelius-01-thoughts-meditations-george-long-translation:00214",
+  "source": "Thoughts (Meditations), George Long translation",
+  "year": "c. 170-180 (Long tr. 1862)",
+  "url": "https://www.gutenberg.org/ebooks/15877"
+ },
+ {
+  "member": "marcus-aurelius",
+  "quote": "The statue of Antoninus was placed on the capital of the column, but it was removed at some time unknown, and a bronze statue of St.",
+  "passage_id": "marcus-aurelius-01-thoughts-meditations-george-long-translation:00017",
+  "source": "Thoughts (Meditations), George Long translation",
+  "year": "c. 170-180 (Long tr. 1862)",
+  "url": "https://www.gutenberg.org/ebooks/15877"
+ },
+ {
+  "member": "marcus-aurelius",
+  "quote": "According to Melito's testimony, Christians had only been punished for their religion in the time of Nero and Domitian, and the persecutions began again in the time of M.",
+  "passage_id": "marcus-aurelius-01-thoughts-meditations-george-long-translation:00042",
+  "source": "Thoughts (Meditations), George Long translation",
+  "year": "c. 170-180 (Long tr. 1862)",
+  "url": "https://www.gutenberg.org/ebooks/15877"
+ },
+ {
+  "member": "marcus-aurelius",
+  "quote": "Our extant ecclesiastical histories are manifestly falsified, and what truth they contain is grossly exaggerated; but the fact is certain that in the time of M.",
+  "passage_id": "marcus-aurelius-01-thoughts-meditations-george-long-translation:00043",
+  "source": "Thoughts (Meditations), George Long translation",
+  "year": "c. 170-180 (Long tr. 1862)",
+  "url": "https://www.gutenberg.org/ebooks/15877"
+ },
+ {
+  "member": "milton-friedman",
+  "quote": "T h a t is, when we trade non-interest-bearing Federal debt—Federal Reserve debt—for interest-bearing Federal debt, we are in effect canceling that portion of the debt.",
+  "passage_id": "milton-friedman-02-statement-and-testimony-the-federal-reserve-syst:00488",
+  "source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
+  "year": "1964",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
+ },
+ {
+  "member": "milton-friedman",
+  "quote": "I n 1913 the policy was to give the people an adequate money supply, available to all of the people under reasonable conditions and terms and at a reasonable cost.",
+  "passage_id": "milton-friedman-02-statement-and-testimony-the-federal-reserve-syst:00821",
+  "source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
+  "year": "1964",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
+ },
+ {
+  "member": "milton-friedman",
+  "quote": "My feeling is that the Open Market Committee is a Committee that has tremendous power over the Nation's supply of money, its price level, its level of employment, its foreign trade position, its rate of economic growth.",
+  "passage_id": "milton-friedman-02-statement-and-testimony-the-federal-reserve-syst:01972",
+  "source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
+  "year": "1964",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
+ },
+ {
+  "member": "milton-friedman",
+  "quote": "The higher price is paid by car borrowers and homebuyers and the small business people whose cash reserves, unlike those of large corporations, do not allow them to escape the effects of expensive money rates.",
+  "passage_id": "milton-friedman-02-statement-and-testimony-the-federal-reserve-syst:02013",
+  "source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
+  "year": "1964",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
+ },
+ {
+  "member": "milton-friedman",
+  "quote": "I n another sense, we use \"money\" to mean \"credit\" as when we refer to the money market.",
+  "passage_id": "milton-friedman-02-statement-and-testimony-the-federal-reserve-syst:00782",
+  "source": "Statement and testimony, The Federal Reserve System After Fifty Years (House Banking Subcommittee)",
+  "year": "1964",
+  "url": "https://fraser.stlouisfed.org/files/docs/historical/house/1964_house_fed50_v2.pdf"
+ },
+ {
+  "member": "murray-rothbard",
+  "quote": "Similarly, in the case of money, “demand” means the various goods oﬀered in exchange for money, plus the money retained in cash and not spent over a certain time period.",
+  "passage_id": "murray-rothbard-01-what-has-government-done-to-our-money:00045",
+  "source": "What Has Government Done to Our Money?",
+  "year": "1963",
+  "url": "https://cdn.mises.org/What%20Has%20Government%20Done%20to%20Our%20Money_2.pdf"
+ },
+ {
+  "member": "murray-rothbard",
+  "quote": "The demand for money, for whatever reason, increases from D to D′. This means that, whatever the price level, the amount of money that people in the aggregate wish to keep in their cash balances will increase.",
+  "passage_id": "murray-rothbard-03-the-mystery-of-banking:00099",
+  "source": "The Mystery of Banking",
+  "year": "1983 (2nd ed. 2008)",
+  "url": "https://cdn.mises.org/Mystery%20of%20Banking_2.pdf"
+ },
+ {
+  "member": "murray-rothbard",
+  "quote": "The same money supply, M, is once again satisfactory despite the fall in the demand for money, because the same M must do more cash balance work at the new, higher price level.",
+  "passage_id": "murray-rothbard-03-the-mystery-of-banking:00101",
+  "source": "The Mystery of Banking",
+  "year": "1983 (2nd ed. 2008)",
+  "url": "https://cdn.mises.org/Mystery%20of%20Banking_2.pdf"
+ },
+ {
+  "member": "murray-rothbard",
+  "quote": "Rather than hold on to its money to wait for price declines, the public will spend its money faster, will draw down cash balances to make purchases ahead of price increases.",
+  "passage_id": "murray-rothbard-03-the-mystery-of-banking:00162",
+  "source": "The Mystery of Banking",
+  "year": "1983 (2nd ed. 2008)",
+  "url": "https://cdn.mises.org/Mystery%20of%20Banking_2.pdf"
+ },
+ {
+  "member": "napoleon-bonaparte",
+  "quote": "The most decisive battles lose half their value to the conqueror, when the want of cavalry prevents him from following up his success, and depriving the enemy of the power of rallying.",
+  "passage_id": "napoleon-bonaparte-03-napoleon-s-maxims-of-war-the-78-maxims-only-edit:00119",
+  "source": "Napoleon's Maxims of War (the 78 maxims only, editor's notes removed)",
+  "year": "1831 (tr.)",
+  "url": "https://www.gutenberg.org/ebooks/50750"
+ },
+ {
+  "member": "napoleon-bonaparte",
+  "quote": "What consoles me sometimes is to think that it is in the power of destiny to make you ill; but it is in the power of no one to make me survive you.",
+  "passage_id": "napoleon-bonaparte-01-napoleon-s-letters-to-josephine-tr-henry-foljamb:00068",
+  "source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
+  "year": "1796-1812 (tr. 1901)",
+  "url": "https://www.gutenberg.org/ebooks/37499"
+ },
+ {
+  "member": "napoleon-bonaparte",
+  "quote": "Good heavens! tell me, you who know so well how to make others love you without being in love yourself, do you know how to cure me of love??? I will give a good price for that remedy.",
+  "passage_id": "napoleon-bonaparte-01-napoleon-s-letters-to-josephine-tr-henry-foljamb:00071",
+  "source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
+  "year": "1796-1812 (tr. 1901)",
+  "url": "https://www.gutenberg.org/ebooks/37499"
+ },
+ {
+  "member": "napoleon-bonaparte",
+  "quote": "What business of such importance robs you of the time to write to your very kind lover?",
+  "passage_id": "napoleon-bonaparte-01-napoleon-s-letters-to-josephine-tr-henry-foljamb:00096",
+  "source": "Napoleon's Letters to Josephine (tr. Henry Foljambe Hall)",
+  "year": "1796-1812 (tr. 1901)",
+  "url": "https://www.gutenberg.org/ebooks/37499"
+ },
+ {
+  "member": "nikola-tesla",
+  "quote": "The development and wealth of a city, the success of a nation, the progress of the whole human race, is regulated by the power available.",
+  "passage_id": "nikola-tesla-05-on-electricity:00029",
+  "source": "On Electricity",
+  "year": "1891",
+  "url": "https://en.wikisource.org/wiki/On_Electricity"
+ },
+ {
+  "member": "nikola-tesla",
+  "quote": "I i-ead it t)nly once in my life — that time — yet every detail ab(»nt that charm- ing work I can reniend)er to this day.",
+  "passage_id": "nikola-tesla-11-the-inventions-researches-and-writings-of-nikola:00510",
+  "source": "The Inventions, Researches and Writings of Nikola Tesla",
+  "year": "1894",
+  "url": "https://archive.org/details/inventionsresear00martuoft"
+ },
+ {
+  "member": "nikola-tesla",
+  "quote": "My father led an exemplary life and could not excuse the senseless waste of time and money in which I indulged.",
+  "passage_id": "nikola-tesla-22-my-inventions:00028",
+  "source": "My Inventions",
+  "year": "1919",
+  "url": "https://en.wikisource.org/wiki/My_Inventions"
+ },
+ {
+  "member": "nikola-tesla",
+  "quote": "The efficiency might be great, but is has the disadvantage that about the same current flows for no work and maximum work, so for light loads the efficiency can hardly be very high.",
+  "passage_id": "nikola-tesla-02-the-tesla-alternate-current-motor:00004",
+  "source": "The Tesla Alternate Current Motor",
+  "year": "1888",
+  "url": "https://en.wikisource.org/wiki/The_Tesla_Alternate_Current_Motor"
+ },
+ {
+  "member": "nikola-tesla",
+  "quote": "Experiment alone can determine its value, and one properly conducted and interpreted set of experiments should enable us to judge both the merit of the invention and its best possible form.",
+  "passage_id": "nikola-tesla-02-the-tesla-alternate-current-motor:00005",
+  "source": "The Tesla Alternate Current Motor",
+  "year": "1888",
+  "url": "https://en.wikisource.org/wiki/The_Tesla_Alternate_Current_Motor"
+ },
+ {
+  "member": "prophet-muhammad",
+  "quote": "O my people, the life of this world is but a passing joy; but the life to come, that is the abode imperishable.",
+  "passage_id": "prophet-muhammad-03-the-speeches-and-table-talk-of-the-prophet-moham:00170",
+  "source": "The Speeches and Table-Talk of the Prophet Mohammad",
+  "year": "1882",
+  "url": "https://www.gutenberg.org/ebooks/58426"
+ },
+ {
+  "member": "prophet-muhammad",
+  "quote": "God is lavish with provision to whom He pleaseth, or He stinteth it. And they rejoice in the life of this world; but the life of this world is but a passing joy to the life to come.",
+  "passage_id": "prophet-muhammad-03-the-speeches-and-table-talk-of-the-prophet-moham:00205",
+  "source": "The Speeches and Table-Talk of the Prophet Mohammad",
+  "year": "1882",
+  "url": "https://www.gutenberg.org/ebooks/58426"
+ },
+ {
+  "member": "prophet-muhammad",
+  "quote": "Is he who guideth to the truth the worthier to be followed, or he who guideth not except he be guided? What is in you so to judge?",
+  "passage_id": "prophet-muhammad-03-the-speeches-and-table-talk-of-the-prophet-moham:00185",
+  "source": "The Speeches and Table-Talk of the Prophet Mohammad",
+  "year": "1882",
+  "url": "https://www.gutenberg.org/ebooks/58426"
+ },
+ {
+  "member": "prophet-muhammad",
+  "quote": "Else any city had believed, and its faith had benefited it:--save the people of JONAH; when they believed, we took away from them the torment of shame in the life of this world, and provided for them awhile.",
+  "passage_id": "prophet-muhammad-03-the-speeches-and-table-talk-of-the-prophet-moham:00196",
+  "source": "The Speeches and Table-Talk of the Prophet Mohammad",
+  "year": "1882",
+  "url": "https://www.gutenberg.org/ebooks/58426"
+ },
+ {
+  "member": "ray-dalio",
+  "quote": "A small group had concentrated into their own hands an almost complete control over other people's property, other people's money, other people's labor, other people's lives.",
+  "passage_id": "ray-dalio-03-populism-the-phenomenon:00030",
+  "source": "Populism: The Phenomenon",
+  "year": "2017",
+  "url": "https://economicprinciples.org/downloads/bw-populism-the-phenomenon.pdf?direct=1"
+ },
+ {
+  "member": "ray-dalio",
+  "quote": "A country’s competitiveness is driven by the value of all that it offers relative to the value of what others offer—most importantly the value of its people relative to their cost.",
+  "passage_id": "ray-dalio-10-the-great-powers-index-2024:00610",
+  "source": "The Great Powers Index: 2024",
+  "year": "2024",
+  "url": "https://economicprinciples.org/downloads/DalioRay_Power_Index_Appendix.pdf?direct=1"
+ },
+ {
+  "member": "ray-dalio",
+  "quote": "Of course, barriers to the flow of trade and capital (like China’s closed door policies until the early 1980s, geographic isolation, etc.) can stand in the way of people, companies, and countries being allowed to compete.",
+  "passage_id": "ray-dalio-01-productivity-and-structural-reform-why-countries:00013",
+  "source": "Productivity and Structural Reform: Why Countries Succeed and Fail",
+  "year": "2013",
+  "url": "https://economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf?direct=1"
+ },
+ {
+  "member": "ray-dalio",
+  "quote": "India also seems to value achieving a bit more than savoring— again, its work ethic is somewhat strong, and surveys suggest that its people value accomplishment and achievement.",
+  "passage_id": "ray-dalio-01-productivity-and-structural-reform-why-countries:00066",
+  "source": "Productivity and Structural Reform: Why Countries Succeed and Fail",
+  "year": "2013",
+  "url": "https://economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf?direct=1"
+ },
+ {
+  "member": "satoshi-nakamoto",
+  "quote": "A rational market price for something that is expected to increase in value will already reflect the present value of the expected future increases.",
+  "passage_id": "satoshi-nakamoto-06-forum-posts-of-satoshi-nakamoto-2010-12-10-to-20:00078",
+  "source": "Forum posts of Satoshi Nakamoto, 2010-12-10 to 2014-03-07 (part 4 of 4)",
+  "year": "2010-2014",
+  "url": "https://satoshi.nakamotoinstitute.org/posts/"
+ },
+ {
+  "member": "satoshi-nakamoto",
+  "quote": "Once each general receives whatever attack time he hears first, he sets his computer to solve an extremely difficult proof-of-work problem that includes the attack time in its hash.",
+  "passage_id": "satoshi-nakamoto-02-emails-of-satoshi-nakamoto-cryptography-and-bitc:00021",
+  "source": "Emails of Satoshi Nakamoto (cryptography and bitcoin-list mailing lists, and correspondents)",
+  "year": "2008-2011",
+  "url": "https://satoshi.nakamotoinstitute.org/emails/"
+ },
+ {
+  "member": "stan-lee",
+  "quote": "A few months ago, Lee's own business venture, StanLee.Net, experienced a complete scandal and bankruptcy when Lee's partner in the business betrayed him, taking much of the companies financial holdings and fleeing the country.",
+  "passage_id": "stan-lee-05-cbr-stan-lee-purveyor-of-wonder:00008",
+  "source": "CBR - Stan Lee, Purveyor of Wonder",
+  "year": "2002",
+  "url": "https://www.cbr.com/stan-lee-purveyor-of-wonder/"
+ },
+ {
+  "member": "stan-lee",
+  "quote": "Learn the language, learn how to use it. If you want to be an artist, you've got to study the best artists in the business and try to draw as well as they do.",
+  "passage_id": "stan-lee-08-the-guardian-stan-lee-i-have-no-idea-how-games-a:00004",
+  "source": "The Guardian - Stan Lee: I have no idea how games are made",
+  "year": "2009",
+  "url": "https://www.theguardian.com/technology/gamesblog/2009/sep/25/stan-lee-interview-marvel-alliance"
+ },
+ {
+  "member": "stan-lee",
+  "quote": "Of course, I'm dealing with people who are creative writers, and I try to get the best work out of them.",
+  "passage_id": "stan-lee-03-hello-culture-lovers-stan-lee-at-james-madison-u:00034",
+  "source": "Hello, Culture Lovers - Stan Lee at James Madison University (The Comics Journal)",
+  "year": "1978",
+  "url": "https://www.tcj.com/hello-culture-lovers-stan-the-man-raps-with-marvel-maniacs-at-james-madison-university/"
+ },
+ {
+  "member": "stan-lee",
+  "quote": "You just erupted into scads of titles, and people who had been doing inking suddenly started penciling for you, and, simultaneously with this, some people like Neal Adams and Jim Steranko left.",
+  "passage_id": "stan-lee-03-hello-culture-lovers-stan-lee-at-james-madison-u:00040",
+  "source": "Hello, Culture Lovers - Stan Lee at James Madison University (The Comics Journal)",
+  "year": "1978",
+  "url": "https://www.tcj.com/hello-culture-lovers-stan-the-man-raps-with-marvel-maniacs-at-james-madison-university/"
+ },
+ {
+  "member": "sun-tzu",
+  "quote": "Yin is the masculine, active, or light principle, and Yang is the feminine, passive, or dark principle.",
+  "passage_id": "sun-tzu-01-the-book-of-war-ca:00014",
+  "source": "The Book of War: Captain E. F. Calthrop's translation of Sun Tzu (Sonshi) and Wu Tzu, 1908",
+  "year": "c. 500 BC (Calthrop tr. 1908)",
+  "url": "https://archive.org/details/bookofwarmilitar00suntuoft"
+ },
+ {
+  "member": "sun-tzu",
+  "quote": "Further- more, dignity, virtue, benevolence, courage, are needed to lead the troops, to calm the multitude, to put fear in the enemy, to remove doubts.",
+  "passage_id": "sun-tzu-01-the-book-of-war-ca:00097",
+  "source": "The Book of War: Captain E. F. Calthrop's translation of Sun Tzu (Sonshi) and Wu Tzu, 1908",
+  "year": "c. 500 BC (Calthrop tr. 1908)",
+  "url": "https://archive.org/details/bookofwarmilitar00suntuoft"
+ },
+ {
+  "member": "walt-disney",
+  "quote": "We want to know what strategic positions in the industry have been captured by these elements, whose loyalty is pledged in word and deed to the interests of a foreign power.",
+  "passage_id": "walt-disney-01-testimony-of-walter-e-disney-before-the-house-co:00008",
+  "source": "Testimony of Walter E. Disney before the House Committee on Un-American Activities, 24 October 1947",
+  "year": "1947",
+  "url": "https://www.govinfo.gov/content/pkg/GOVPUB-Y1_2-ac427e66cdd2ff1a0945ec0810c70859/html/GOVPUB-Y1_2-ac427e66cdd2ff1a0945ec0810c70859.htm"
+ },
+ {
+  "member": "winston-churchill",
+  "quote": "The writer seemed to imagine that the tribesmen consisted of a regular army, who fought, and a peaceful, law-abiding population, who remained at their business, and perhaps protested against the excessive military expenditure from time to time.",
+  "passage_id": "winston-churchill-01-the-story-of-the-malakand-field-force:00422",
+  "source": "The Story of the Malakand Field Force",
+  "year": "1898",
+  "url": "https://www.gutenberg.org/ebooks/9404"
+ },
+ {
+  "member": "winston-churchill",
+  "quote": "The healthy, open-air life, the vivid incidents, the excitement, not only of realisation, but of anticipation, the generous and cheery friendships, the chances of distinction which are open to all, invest life with keener interests and rarer pleasures.",
+  "passage_id": "winston-churchill-01-the-story-of-the-malakand-field-force:00446",
+  "source": "The Story of the Malakand Field Force",
+  "year": "1898",
+  "url": "https://www.gutenberg.org/ebooks/9404"
+ },
+ {
+  "member": "winston-churchill",
+  "quote": "The predominance of Russian influence in these territories would give them the power to invade India at their discretion, with what chances of success need not be here discussed.",
+  "passage_id": "winston-churchill-01-the-story-of-the-malakand-field-force:00539",
+  "source": "The Story of the Malakand Field Force",
+  "year": "1898",
+  "url": "https://www.gutenberg.org/ebooks/9404"
+ },
+ {
+  "member": "winston-churchill",
+  "quote": "Wild peoples, ignorant of their barbarism, callous of suffering, careless of life but tenacious of liberty, are seen to resist with fury the philanthropic invaders, and to perish in thousands before they are convinced of their mistake.",
+  "passage_id": "winston-churchill-02-the-river-war:00026",
+  "source": "The River War",
+  "year": "1899",
+  "url": "https://www.gutenberg.org/ebooks/4943"
+ },
+ {
+  "member": "winston-churchill",
+  "quote": "I seek not to deprive them of the credit, but the truth is that the bribery market in the Transvaal has been spoiled by the millionaires.",
+  "passage_id": "winston-churchill-03-london-to-ladysmith-via-pretoria:00205",
+  "source": "London to Ladysmith via Pretoria",
+  "year": "1900",
+  "url": "https://www.gutenberg.org/ebooks/14426"
+ }
 ]

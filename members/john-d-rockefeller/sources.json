@@ -88,13 +88,14 @@
    "type": "Official foundation report and letters",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1914",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1913-1914-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The Foundation's first official report, including Rockefeller's letters of gift and deed of trust language in his own name, plus the record of the May 1913 organizing meeting he addressed by letter.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Only letters of gift signed John D. Rockefeller (not Junior or staff) are used as his words.",
+   "quotable": true
   },
   {
    "id": "john-d-rockefeller-07-the-rockefeller-foundation-annual-report-1915",
@@ -104,13 +105,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1915",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/RF-Annual-Report-1915-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1915 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only.",
+   "quotable": false
   },
   {
    "id": "john-d-rockefeller-08-the-rockefeller-foundation-annual-report-1916",
@@ -120,13 +122,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1916",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1916-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1916 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Only letters of gift signed John D. Rockefeller (not Junior or staff) are used as his words.",
+   "quotable": true
   },
   {
    "id": "john-d-rockefeller-09-the-rockefeller-foundation-annual-report-1917",
@@ -136,13 +139,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1917",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1917-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1917 annual report of the Foundation Rockefeller endowed and served as a trustee, recording the Foundation's wartime and public-health work and the formal 1917 statements issued in his lifetime.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Only letters of gift signed John D. Rockefeller (not Junior or staff) are used as his words.",
+   "quotable": true
   },
   {
    "id": "john-d-rockefeller-10-the-rockefeller-foundation-annual-report-1918",
@@ -152,13 +156,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1918",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1918-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1918 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "quotable": false,
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only."
   },
   {
    "id": "john-d-rockefeller-11-the-rockefeller-foundation-annual-report-1919",
@@ -168,13 +173,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1919",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1919-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1919 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only.",
+   "quotable": false
   },
   {
    "id": "john-d-rockefeller-12-the-rockefeller-foundation-annual-report-1920",
@@ -184,13 +190,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1920",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1920-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1920 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "quotable": false,
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only."
   },
   {
    "id": "john-d-rockefeller-13-the-rockefeller-foundation-annual-report-1921",
@@ -200,13 +207,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1921",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1921-2.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1921 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "quotable": false,
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only."
   },
   {
    "id": "john-d-rockefeller-14-the-rockefeller-foundation-annual-report-1922",
@@ -216,13 +224,14 @@
    "type": "Official foundation report",
    "role": "own-words",
    "access": "public-domain",
-   "url": "https://archive.org/details/the-rockefeller-foundation-annual-report-1922",
+   "url": "https://www.rockefellerfoundation.org/wp-content/uploads/Annual-Report-1922-1.pdf",
    "alt_urls": [],
-   "host": "archive.org",
-   "fetch": "manual",
+   "host": "www.rockefellerfoundation.org",
+   "fetch": "pdf",
    "partial": false,
    "description": "The official 1922 report of the Foundation Rockefeller endowed and served as a trustee.",
-   "note": "Automatic download failed on 2026-12-01 (HTTP Error 404). Add the text by hand or find a working copy."
+   "quotable": false,
+   "note": "Official Foundation report (public domain). No letter clearly in John D. Rockefeller's own name was extracted, so it is listed as a pointer only."
   }
  ]
 }

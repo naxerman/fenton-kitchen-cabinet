@@ -37,7 +37,7 @@
      "^The Acts of the Apostles$"
     ]
    },
-   "note": "Only the four Gospels are used. Narration is included, so quote cards from this text are labelled by their source, not as red-letter speech."
+   "note": "The four Gospels including narration. Prefer the red-letter extract (source jesus-christ-09) for spoken lines."
   },
   {
    "id": "jesus-christ-02-thomas-jefferson-the-life-and-morals-of-jesus-of",
@@ -67,7 +67,9 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
   },
   {
    "id": "jesus-christ-04-words-of-jesus-john-world-english-bible-red-lett",
@@ -82,7 +84,9 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
   },
   {
    "id": "jesus-christ-05-words-of-jesus-luke-world-english-bible-red-lett",
@@ -97,7 +101,9 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
   },
   {
    "id": "jesus-christ-06-words-of-jesus-mark-world-english-bible-red-lett",
@@ -112,7 +118,9 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
   },
   {
    "id": "jesus-christ-07-words-of-jesus-matthew-world-english-bible-red-l",
@@ -127,7 +135,9 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
   },
   {
    "id": "jesus-christ-08-words-of-jesus-revelation-world-english-bible-re",
@@ -142,7 +152,45 @@
    "host": "ebible.org",
    "fetch": "manual",
    "partial": true,
-   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography."
+   "description": "Only the words the Gospel writers attribute to Jesus, each with chapter:verse, so retrieval returns his sayings rather than narrative or 19th-century biography.",
+   "quotable": false,
+   "note": "Superseded by the complete World English Bible red-letter extract (source jesus-christ-10), built from the same eBible USFM markup."
+  },
+  {
+   "id": "jesus-christ-09-words-of-jesus-kjv-red-letter-ebible-usfm",
+   "title": "Words of Jesus, red-letter extract (KJV, eBible USFM)",
+   "author": "King James Version (eBible USFM, 1769 text)",
+   "year": "1611/1769",
+   "type": "Scripture (spoken lines)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/Scriptures/eng-kjv_usfm.zip",
+   "alt_urls": [
+    "https://ebible.org/find/details.php?id=eng-kjv"
+   ],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "format": "verses",
+   "description": "Spoken lines only, with verse citations, taken from eBible's own words-of-Jesus markup in the 1769 KJV USFM. Entries outside the Gospels are flagged in_gospels:false."
+  },
+  {
+   "id": "jesus-christ-10-words-of-jesus-web-red-letter-ebible-usfm",
+   "title": "Words of Jesus, red-letter extract (World English Bible, eBible USFM)",
+   "author": "World English Bible (eBible USFM)",
+   "year": "2000",
+   "type": "Scripture (spoken lines)",
+   "role": "own-words",
+   "access": "public-domain",
+   "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+   "alt_urls": [
+    "https://ebible.org/find/details.php?id=eng-web"
+   ],
+   "host": "ebible.org",
+   "fetch": "manual",
+   "partial": true,
+   "format": "verses",
+   "description": "Spoken lines only, with verse citations, taken from eBible's own words-of-Jesus markup in the World English Bible USFM. Entries outside the Gospels are flagged in_gospels:false."
   }
  ]
 }

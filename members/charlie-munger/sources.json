@@ -1,54 +1,56 @@
 {
-  "member": "Charlie Munger",
-  "slug": "charlie-munger",
-  "panels": [
-    "Money & Deals"
-  ],
-  "sources": [
-    {
-      "id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003",
-      "title": "Wesco Financial Chairman's Letters 1997-2003",
-      "author": "Charles T. Munger",
-      "year": "1997-2003",
-      "type": "Shareholder letters",
-      "role": "own-words",
-      "access": "free-official",
-      "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html",
-      "alt_urls": [],
-      "host": "www.berkshirehathaway.com",
-      "fetch": "manual",
-      "partial": false,
-      "description": "Munger's own annual letters as Wesco chairman: capital allocation, valuation, incentives, folly avoidance."
-    },
-    {
-      "id": "charlie-munger-02-wesco-financial-chairman-s-letters-2004-2009",
-      "title": "Wesco Financial Chairman's Letters 2004-2009",
-      "author": "Charles T. Munger",
-      "year": "2004-2009",
-      "type": "Shareholder letters",
-      "role": "own-words",
-      "access": "free-official",
-      "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html",
-      "alt_urls": [],
-      "host": "www.berkshirehathaway.com",
-      "fetch": "manual",
-      "partial": false,
-      "description": "Munger's own annual letters as Wesco chairman: capital allocation, valuation, incentives, folly avoidance."
-    },
-    {
-      "id": "charlie-munger-03-cnbc-charlie-munger-a-life-of-wit-and-wisdom-bec",
-      "title": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
-      "author": "Charlie Munger",
-      "year": "2023",
-      "type": "Interview (full transcript)",
-      "role": "own-words",
-      "access": "free-official",
-      "url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html",
-      "alt_urls": [],
-      "host": "www.cnbc.com",
-      "fetch": "html",
-      "partial": false,
-      "description": "Munger's own words, verbatim transcript or published text, on decisions, mental models, risk, people, money, ethics and business. His last interview."
-    }
-  ]
+ "member": "Charlie Munger",
+ "slug": "charlie-munger",
+ "panels": [
+  "Money & Deals"
+ ],
+ "sources": [
+  {
+   "id": "charlie-munger-01-wesco-financial-chairman-s-letters-1997-2003",
+   "title": "Wesco Financial Chairman's Letters 1997-2003",
+   "author": "Charles T. Munger",
+   "year": "1997-2003",
+   "type": "Shareholder letters",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html",
+   "alt_urls": [],
+   "host": "www.berkshirehathaway.com",
+   "fetch": "pdf",
+   "partial": false,
+   "description": "Munger's own annual letters as Wesco chairman: capital allocation, valuation, incentives, folly avoidance.",
+   "note": "Fetched official letters for 1997, 1998, 1999, 2000, 2001, 2002, 2003 from berkshirehathaway.com/wesco/cmYYYY.pdf"
+  },
+  {
+   "id": "charlie-munger-02-wesco-financial-chairman-s-letters-2004-2009",
+   "title": "Wesco Financial Chairman's Letters 2004-2009",
+   "author": "Charles T. Munger",
+   "year": "2004-2009",
+   "type": "Shareholder letters",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.berkshirehathaway.com/wesco/WescoHome.html",
+   "alt_urls": [],
+   "host": "www.berkshirehathaway.com",
+   "fetch": "pdf",
+   "partial": false,
+   "description": "Munger's own annual letters as Wesco chairman: capital allocation, valuation, incentives, folly avoidance.",
+   "note": "Fetched official letters for 2004, 2005, 2006, 2007, 2008, 2009 from berkshirehathaway.com/wesco/cmYYYY.pdf"
+  },
+  {
+   "id": "charlie-munger-03-cnbc-charlie-munger-a-life-of-wit-and-wisdom-bec",
+   "title": "CNBC: Charlie Munger, A Life of Wit and Wisdom (Becky Quick interview, November 14, 2023)",
+   "author": "Charlie Munger",
+   "year": "2023",
+   "type": "Interview (full transcript)",
+   "role": "own-words",
+   "access": "free-official",
+   "url": "https://www.cnbc.com/2023/11/30/full-transcript-from-cnbcs-charlie-munger-a-life-of-wit-and-wisdom-.html",
+   "alt_urls": [],
+   "host": "www.cnbc.com",
+   "fetch": "html",
+   "partial": false,
+   "description": "Munger's own words, verbatim transcript or published text, on decisions, mental models, risk, people, money, ethics and business. His last interview."
+  }
+ ]
 }
